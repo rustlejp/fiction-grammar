@@ -1,5 +1,73 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "年長者の活躍と現代劇に混じる古い仕様を追加",
+    "summary": "若手を後押しする年長者の見せ場と、時代のずれに見えた細部が進展の鍵になる反転を収録しました。",
+    "entry_ids": [
+      "elder-outshines-young-and-encourages-them",
+      "outdated-details-in-contemporary-setting"
+    ],
+    "entry_titles": [
+      "老骨が若手を上回る活躍を見せ、若手と観客を盛り上げる",
+      "現代劇に古い時代の仕様が混じる"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "主人公を動かす人物への憧れを追加",
+    "summary": "きっかけや解放を与える振る舞いの魅力と、開花した主人公のさらに先を見せる反転を収録しました。",
+    "entry_ids": [
+      "inspiring-protagonist-as-admirable-character"
+    ],
+    "entry_titles": [
+      "主人公にきっかけを与える振る舞いが、受け手の憧れになる"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "匂いや音の手掛かりに気付かない描写を追加",
+    "summary": "画面に出ない感覚情報と作中人物の反応のずれ、姿を見る前の気付きによる展開を収録しました。",
+    "entry_ids": [
+      "characters-miss-offscreen-smells-and-sounds"
+    ],
+    "entry_titles": [
+      "匂いや音で気付きそうな状況でも気付かない"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "title": "何気ない日常が鍛錬になっていた過去を追加",
+    "summary": "無意識の練習や独特な生活から能力を期待させる型と、その経験が別の方向に発揮されるコントの種を収録しました。",
+    "entry_ids": [
+      "ordinary-past-was-unwitting-training"
+    ],
+    "entry_titles": [
+      "何気ない日常や習慣が、知らないうちに鍛錬になっていた"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "自由な敵側キャラクターが味方になる型を追加",
+    "summary": "自分の意思による加入や独立、外見の変化、仲間になりそうでならない反転を収録しました。",
+    "entry_ids": [
+      "free-spirited-enemy-girl-becomes-ally"
+    ],
+    "entry_titles": [
+      "敵側のぶっきらぼうで自由な女子が、自分の意思で味方になる"
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "title": "格好よい活躍に先立つ無様な初登場を追加",
+    "summary": "初登場との落差や敵の油断を作る機能と、実力者らしい前振りだけが見事なコントの種を収録しました。",
+    "entry_ids": [
+      "uncool-entrance-before-impressive-reveal"
+    ],
+    "entry_titles": [
+      "後で格好よく活躍する人物が、最初は無様に登場する"
+    ]
+  },
+  {
     "date": "2026-11-19",
     "title": "崖の途中に落ちた大切な物を取りに行く演出を追加",
     "summary": "危険を冒す意志で物の大切さを示す型と、安全に回収できない理由、淡々と説得するコントの種を収録しました。",
