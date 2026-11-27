@@ -58,3 +58,16 @@ html:root{--paper:#f4f0e7;--surface:#fffdf7;--ink:#222a27;--muted:#59635d;--line
 :root .entry-card:hover{background:transparent}
 :root .entry-card:hover::before,
 :root .entry-card:focus-within::before{background:var(--surface)}
+
+/* Dictionary thumb index: in-flow on small screens, beside the page on wide screens. */
+.category-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 24px;padding:0;}
+.category-tabs[hidden]{display:none}
+.category-tab{flex:1 1 110px;min-height:44px;border:1px solid var(--line);border-bottom:3px solid var(--accent);border-radius:3px 3px 0 0;padding:10px 12px;background:var(--surface);color:var(--accent);font-size:.9375rem;font-weight:700;white-space:nowrap;}
+.category-tab:hover{background:var(--accent-soft)}
+.category-tab[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent);}
+#resultsTitle{scroll-margin-top:24px}
+@media(min-width:1360px){
+ .category-tabs{position:fixed;right:max(16px,calc((100vw - 1320px)/2));top:24vh;width:88px;max-height:70vh;overflow-y:auto;display:flex;flex-direction:column;flex-wrap:nowrap;gap:5px;margin:0;z-index:10;padding:5px;}
+ .category-tab{flex:0 0 auto;min-height:54px;padding:12px 6px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 5px 5px 0;font-size:.875rem;}
+}
+@media(max-width:560px){.category-tab{flex-basis:calc(33.333% - 6px);padding:10px 6px;font-size:.875rem}}
