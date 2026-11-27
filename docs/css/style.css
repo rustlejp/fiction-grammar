@@ -32,3 +32,29 @@
   .waystation > .primary-button { grid-column: 1; grid-row: 2; justify-self: start; }
   #randomEntry { grid-column: 1; grid-row: 3; }
 }
+
+/* Adopted editorial design: warm paper, forest green, restrained grain. */
+
+:root{--paper:#faf9f6;--surface:#fff;--ink:#292925;--muted:#565650;--line:#cecec5;--accent:#8c3330;--accent-soft:#f3e9e6;--warm:#8c3330;--shadow:none;font-family:'Yu Gothic','Meiryo',sans-serif}
+body{line-height:1.85}.site-header{border-bottom:2px solid var(--ink);padding-top:25px;padding-bottom:25px}.brand{font-family:'Yu Mincho',serif;font-size:1.4rem;letter-spacing:.13em}.site-header nav a{font-size:.875rem;color:var(--ink)}main{padding-top:48px}.hero{max-width:none;position:relative;padding-bottom:28px;border-bottom:1px solid var(--line)}.hero .hero-title{font-family:'Yu Mincho',serif;line-height:1.4;letter-spacing:.06em;font-size:clamp(2rem,5vw,4rem);margin:20px 0 25px}.hero>p:not(.eyebrow){max-width:760px;font-size:1rem}.hero .note{font-size:.875rem!important}.eyebrow,.section-kicker{font-size:.75rem;letter-spacing:.14em}.waystation{border-radius:0;background:transparent;color:var(--ink);border-top:3px solid var(--accent);border-bottom:1px solid var(--line);padding:25px 0;gap:18px}.waystation .section-kicker{color:var(--accent)}.waystation a{color:var(--accent)}.waystation h2{font-size:1.6rem}.waystation h3{font-size:1.3rem}.waystation p{margin-top:6px}.primary-button{border-radius:3px;color:var(--accent);background:var(--surface);font-size:.875rem}.search-panel{border-radius:0;padding:24px;background:var(--surface)}.search-box input{font-family:inherit;font-size:1.125rem}.filter-disclosure{border-radius:3px;background:var(--paper)}.filter-disclosure summary{font-size:.9375rem}.category-button{border-radius:3px}.section-heading{border-bottom:2px solid var(--ink);padding-bottom:15px}.section-heading h2{font-size:1.75rem}.entry-card{border-radius:0;padding:24px;border:0;border-top:1px solid var(--line);background:transparent}.entry-card h3{font-family:'Yu Mincho',serif;font-size:1.4rem;line-height:1.6}.entry-card .summary{font-size:1rem;color:var(--muted)}.entry-grid{gap:0 24px}.category-label{font-size:.8125rem}.tag-chip{border-radius:3px;font-size:.875rem;padding:3px 8px}.badge{font-size:.8125rem;background:var(--accent-soft);border-radius:2px}.detail-card{border:0;border-top:3px solid var(--accent);border-radius:0;box-shadow:none}.detail-card h1{font-family:'Yu Mincho',serif;line-height:1.5;font-size:clamp(1.8rem,5vw,3rem)}.detail-section h2{font-size:1rem}.detail-callout{border-radius:0}.entry-card:hover{background:var(--surface)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.search-box:focus-within{outline:3px solid var(--accent);outline-offset:5px}button:hover{filter:brightness(.95)}
+html:root{--paper:#f4f0e7;--surface:#fffdf7;--ink:#222a27;--muted:#59635d;--line:#d9d4c8;--accent:#315e50;--accent-soft:#dce9df;--warm:#a6633f;background-color:var(--paper);background-image:url("paper-grain-v3.svg");background-size:192px 192px}
+:root .site-header{border-top:8px solid var(--accent);border-bottom:1px solid var(--ink)}:root .brand{font-family:inherit;font-weight:900;letter-spacing:-.04em;font-size:1.5rem}:root .hero{padding:26px 30px 25px;background-color:var(--surface);border:0;box-shadow:9px 9px 0 var(--accent);margin-right:9px;margin-bottom:49px}:root .hero .hero-title{font-family:inherit;font-weight:900;letter-spacing:-.04em;line-height:1.35}:root .eyebrow{color:var(--warm)}:root .hero .note{border-color:var(--accent);color:var(--muted)}:root .waystation{border-top:3px solid var(--accent);border-bottom:3px solid var(--accent)}:root .waystation h2{font-family:inherit;font-weight:900}:root .primary-button{background:var(--accent);color:#fff;border-color:var(--accent);border-radius:0}:root .search-panel{border:2px solid var(--accent)}:root .section-heading h2{font-family:inherit;font-weight:900}:root .entry-card{border-top:3px solid var(--ink);padding-left:0;padding-right:0}:root .entry-card h3{font-family:inherit;font-weight:800}:root .category-label{border-left:5px solid var(--accent);padding-left:8px}:root .detail-card{border-top:6px solid var(--accent)}
+@media(max-width:560px){main{padding-top:30px}.site-header{padding:18px}.brand{font-size:1.125rem}.site-header nav a{font-size:.875rem}.hero .hero-title{font-size:2rem}.hero>p:not(.eyebrow){font-size:1rem}.search-panel{padding:20px 16px}.entry-card{padding:22px 0}:root .hero{padding:20px 18px}.detail-card{padding:24px 18px}.tag-chip{font-size:.875rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Fine paper grain on the page only; panels remain smooth. */
+:root .hero,:root .search-panel,:root .detail-card{background-image:none}
+
+/* Extend only the highlight; preserve text width, grid geometry and rules. */
+:root .entry-card{position:relative;isolation:isolate}
+:root .entry-card::before{
+  content:"";
+  position:absolute;
+  inset:0 -12px;
+  z-index:-1;
+  pointer-events:none;
+  background:transparent;
+}
+:root .entry-card:hover{background:transparent}
+:root .entry-card:hover::before,
+:root .entry-card:focus-within::before{background:var(--surface)}
