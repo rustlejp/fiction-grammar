@@ -71,3 +71,8 @@ html:root{--paper:#f4f0e7;--surface:#fffdf7;--ink:#222a27;--muted:#59635d;--line
  .category-tab{flex:0 0 auto;min-height:54px;padding:12px 6px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 5px 5px 0;font-size:.875rem;}
 }
 @media(max-width:560px){.category-tab{flex-basis:calc(33.333% - 6px);padding:10px 6px;font-size:.875rem}}
+
+.read-mark { color: var(--muted, #67635d); font-size: .75rem; font-weight: normal; }
+.entry-pager { display: flex; gap: 1rem; margin-top: 1rem; }
+.entry-pager a { padding: .65rem 1rem; border: 1px solid currentColor; border-radius: .4rem; }
+.entry-pager [rel="next"] { margin-inline-start: auto; }

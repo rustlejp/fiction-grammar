@@ -15,6 +15,8 @@
     if (!entry) throw new Error("指定された公開項目は見つかりませんでした。");
 
     host.replaceChildren(DictionaryRender.entryDetail(entry));
+    DictionaryReading.visit(id);
+    DictionaryReading.navigate(host, entries, id);
     if (hasAdmin) {
       host.querySelector("h1").after(DictionaryLocalAdmin.editLink(entry, "この語を編集"));
     }
@@ -37,6 +39,7 @@
         return card;
       });
       document.getElementById("relatedEntries").append(...cards);
+      DictionaryReading.refresh();
       document.getElementById("relatedSection").hidden = false;
     }
   } catch (error) {

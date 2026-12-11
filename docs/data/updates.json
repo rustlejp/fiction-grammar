@@ -1,5 +1,257 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "107項目の本文を改稿",
+    "summary": "典型パターンから現実に寄せた描き方まで、各項目の場面や人物に即して加筆しました。",
+    "entry_ids": [
+      "counter-after-one-look",
+      "shared-dream",
+      "family-tribunal"
+    ],
+    "entry_titles": [
+      "必殺技を一度見ただけで攻略される",
+      "全員が同じ夢を見ていた",
+      "家族会議が裁判のようになる"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "107項目の冒頭解説を改稿",
+    "summary": "各項目の典型的な状況と、その描写が物語で果たす役割を加筆しました。",
+    "entry_ids": [
+      "counter-after-one-look",
+      "one-extra-person",
+      "guide-turns-back"
+    ],
+    "entry_titles": [
+      "必殺技を一度見ただけで攻略される",
+      "人数を数えると、一人多い",
+      "道案内の人物が、肝心な場所の手前で帰る"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "空振りの場面を横切る一枚の葉っぱを追加",
+    "summary": "葉が一回転する間と、作品をまたいでその葉を集める「悲しい葉っぱ大辞典」を収録しました。",
+    "entry_ids": [
+      "lone-leaf-loops-past"
+    ],
+    "entry_titles": [
+      "人も反応もないところを、葉っぱが一枚くるりと回って通り過ぎる"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "title": "台詞の後も開きっぱなしの笑い口を追加",
+    "summary": "笑顔の形と、アニメでその形が無言のまま続く時間を扱います。",
+    "entry_ids": [
+      "smile-stays-open-after-speaking"
+    ],
+    "entry_titles": [
+      "台詞が終わると、笑顔の口が開きっぱなしになる"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "title": "物語の作り手が登場人物だったと明かす結末を追加",
+    "summary": "最後の署名によって、誰がどの場面を覚えていたのかが見えてくる結末を収録しました。",
+    "entry_ids": [
+      "participant-created-the-story"
+    ],
+    "entry_titles": [
+      "この物語の作り手が、実はそれを経験した登場人物だった"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "露骨ないじめが続いても周囲が介入した気配がない描写を追加",
+    "summary": "被害の跡や目撃者が残っても、次の場面で周囲や加害者の振る舞いが変わらない描写を扱います。",
+    "entry_ids": [
+      "visible-bullying-without-intervention"
+    ],
+    "entry_titles": [
+      "露骨で凄惨ないじめが続いても、教師や周囲が介入した気配がない"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "捕らわれた人々が大きな歯車を回し続ける光景を追加",
+    "summary": "何を生んでいるのか見えない労働と、同じ装置を採用面接で回すコント案を収録しました。",
+    "entry_ids": [
+      "captives-turn-a-giant-wheel"
+    ],
+    "entry_titles": [
+      "捕らわれた人々が大きな歯車を回し続ける"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "title": "「顔に書いてあるぞ」を文字どおりに見せる表現を追加",
+    "summary": "本音が顔に表示される一コマと、顔を道案内のモニターに使う反転を収録しました。",
+    "entry_ids": [
+      "literally-written-on-your-face"
+    ],
+    "entry_titles": [
+      "「顔に書いてあるぞ」と言われたら、本当に顔に書いてある"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "title": "口元と台詞の滑舌を追加",
+    "summary": "舌を出した表情を保ちながら、発音をどこまで台詞に乗せるかを扱います。",
+    "entry_ids": [
+      "speech-with-tongue-out"
+    ],
+    "entry_titles": [
+      "舌を出したままの口元に、台詞の滑舌を合わせる・合わせない"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "見られたくないものの置き方を追加",
+    "summary": "何がどこまで見えるかで変わる秘密の伝わり方と、主役まで隠す側に回るサプライズを収録しました。",
+    "entry_ids": [
+      "secret-left-in-plain-view"
+    ],
+    "entry_titles": [
+      "見られたくないものが、見える状態で置いてある"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "title": "陰で努力する弟子を見た師匠の心変わりを追加",
+    "summary": "翌日から変わる教え方と、師弟が互いの陰稽古を見てしまう反転を収録しました。",
+    "entry_ids": [
+      "mentor-witnesses-private-practice"
+    ],
+    "entry_titles": [
+      "陰で努力する弟子を見て、師匠が指導に本腰を入れる"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "恋愛・学園・冒険・怪談などの創作文法を107件追加",
+    "summary": "以前の候補集から、未収録だった107件に場面の流れとコント・反転利用を収録しました。各ジャンルから一件ずつ紹介します。",
+    "entry_ids": [
+      "mistaken-embrace",
+      "student-council-rule",
+      "treasure-collapse",
+      "one-at-a-time",
+      "knows-culprit-exits",
+      "mirror-behind-you",
+      "self-destruct-announcement",
+      "final-only-rivals",
+      "instant-arrangement",
+      "pretend-couple",
+      "family-tribunal",
+      "seat-lottery",
+      "new-hire-asks",
+      "healing-exception",
+      "map-missing-road",
+      "armed-standoff-dialogue",
+      "caller-can-see-you",
+      "one-extra-person",
+      "copy-claims-original",
+      "opposing-fans-applaud",
+      "audience-of-one"
+    ],
+    "entry_titles": [
+      "抱き合っているように見える瞬間だけ目撃する",
+      "生徒会が学校のあらゆることを決められる",
+      "宝を取った瞬間に遺跡が崩れ始める",
+      "敵が一人ずつ順番に襲ってくる",
+      "「犯人が分かった」と言った人物が、名前を伝える前に退場する",
+      "鏡を閉じる・振り返ると、背後に何かいる",
+      "自爆装置に、施設中へ知らせる音声案内がある",
+      "対戦表を見た瞬間、因縁の相手とは決勝まで当たらない",
+      "即興なのに全員が同じ編曲や振り付けで合わせられる",
+      "偽の恋人を演じているうちに本当に好きになる",
+      "家族会議が裁判のようになる",
+      "席替えで好きな人の隣になるかが一大勝負になる",
+      "新入りだけが、誰も触れなかった問題を指摘する",
+      "回復魔法はあるが、古傷や特定の傷だけ治らない",
+      "地図にはあるが、現地には道がない",
+      "銃を突きつけ合ったまま、長い交渉をする",
+      "電話の相手が、こちらの行動を今まさに見ている",
+      "人数を数えると、一人多い",
+      "本人の複製が、自分こそ本物だと主張する",
+      "敵チームの応援席まで、主人公のプレーに見入る",
+      "観客が一人だけでも、本番として演じ切る"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "白衣を羽織った若い保健室の先生を追加",
+    "summary": "生徒の相談相手から重要人物へ広がる型と、鋭そうな見立てが外れるコント案を収録しました。",
+    "entry_ids": [
+      "young-white-coated-school-nurse"
+    ],
+    "entry_titles": [
+      "保健室の先生は白衣を羽織った若い美男美女"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "創作の語尾「デース」と「アル」を追加",
+    "summary": "文の形を問わず付く語尾と、カタコトを表すデフォルメを収録しました。",
+    "entry_ids": [
+      "foreign-character-ends-sentences-with-deesu",
+      "chinese-character-ends-sentences-with-aru"
+    ],
+    "entry_titles": [
+      "カタコトの日本語を話す外国人キャラは語尾が「デース」",
+      "カタコトの日本語を話す中国人キャラは語尾が「アル」"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "記憶を持ち越すやり直しで危機が難しくなる型を追加",
+    "summary": "前の記憶より厳しい展開になる定番と、視点や次元の変化から問題の意味を捉え直す反転を収録しました。",
+    "entry_ids": [
+      "redo-with-memories-raises-the-stakes"
+    ],
+    "entry_titles": [
+      "記憶を持ったままやり直すと、その世界はハードルが上がっている"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "title": "学校行事で親が来るかどうかをめぐる型を追加",
+    "summary": "来られない落胆と、来てほしくない恥ずかしさから気持ちが変わる展開を収録しました。",
+    "entry_ids": [
+      "parents-attendance-at-school-event"
+    ],
+    "entry_titles": [
+      "授業参観や運動会に親が来られない、あるいは来てほしくない"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "お弁当をめぐる二つの型と、再会での容姿の変化を追加",
+    "summary": "茶色いお弁当のドラマ、何段ものお重、幼い頃の印象が覆る再会を収録しました。",
+    "entry_ids": [
+      "brown-lunchbox-starts-school-drama",
+      "wealthy-child-brings-tiered-lunchbox",
+      "cute-childhood-friend-returns-burly"
+    ],
+    "entry_titles": [
+      "茶色いお弁当が話の起点になる",
+      "お金持ちの子は何段ものお重を持ってくる",
+      "幼い頃に可愛かった人物が、大人になるとゴツくなっている"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "title": "容姿のパターン化を追加",
+    "summary": "目や鼻、髪色を少数の型にまとめる機能と、型から外れた描き分けが真相の手掛かりになる使い方を収録しました。",
+    "entry_ids": [
+      "appearance-features-condensed-into-patterns"
+    ],
+    "entry_titles": [
+      "容姿のパターン化"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "title": "年長者の活躍と現代劇に混じる古い仕様を追加",
     "summary": "若手を後押しする年長者の見せ場と、時代のずれに見えた細部が進展の鍵になる反転を収録しました。",
@@ -293,8 +545,12 @@
     "date": "2026-11-06",
     "title": "作中人物が創作あるあるに気付かない前提を追加",
     "summary": "受け手と人物の知識の差、世界内で共有される定番との整合、複数のあるあるを知るがゆえの混乱による発展案を収録しました。",
-    "entry_ids": ["characters-unaware-of-fictional-conventions"],
-    "entry_titles": ["創作世界のキャラクターは創作あるあるを知らない・気付かない"]
+    "entry_ids": [
+      "characters-unaware-of-fictional-conventions"
+    ],
+    "entry_titles": [
+      "創作世界のキャラクターは創作あるあるを知らない・気付かない"
+    ]
   },
   {
     "date": "2026-11-06",
@@ -1228,8 +1484,12 @@
     "date": "2026-10-04",
     "title": "猫とブランデーグラスの所作の説明を補正",
     "summary": "下から支える持ち方で体温が伝わる点と、別のお酒へ見た目だけを移すと器や所作が噛み合わなくなる観察を中心に整理しました。",
-    "entry_ids": ["wealthy-villain-pets-cat-with-brandy-glass"],
-    "entry_titles": ["猫を撫でながらブランデーグラスを揺らす金持ち・悪役"]
+    "entry_ids": [
+      "wealthy-villain-pets-cat-with-brandy-glass"
+    ],
+    "entry_titles": [
+      "猫を撫でながらブランデーグラスを揺らす金持ち・悪役"
+    ]
   },
   {
     "date": "2026-10-04",
@@ -1279,8 +1539,12 @@
     "date": "2026-10-04",
     "title": "「これは……！」の説明的な発話を補正",
     "summary": "説明する意図のない驚きの瞬間に、誰かへ聞かせる形の言葉が入る不自然さを中心に整理しました。",
-    "entry_ids": ["korewa-dramatic-discovery"],
-    "entry_titles": ["「これは……！」"]
+    "entry_ids": [
+      "korewa-dramatic-discovery"
+    ],
+    "entry_titles": [
+      "「これは……！」"
+    ]
   },
   {
     "date": "2026-10-04",
@@ -1328,406 +1592,690 @@
     "date": "2026-09-30",
     "title": "創作世界で眼鏡をかける人物の少なさを追加",
     "summary": "眼鏡を識別記号にする人物配置と背景の省略、眼鏡だけで本人を判断してしまうコントを収録しました。",
-    "entry_ids": ["few-glasses-wearers-in-fiction"],
-    "entry_titles": ["創作世界のメガネ率が低い"]
+    "entry_ids": [
+      "few-glasses-wearers-in-fiction"
+    ],
+    "entry_titles": [
+      "創作世界のメガネ率が低い"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "試合中に続く長い会話を追加",
     "summary": "短い声かけと長い対話の違い、競技の進行やマナーとの関係、運営が普通に注意するコントを収録しました。",
-    "entry_ids": ["long-conversations-during-competition"],
-    "entry_titles": ["試合中に長い会話をする"]
+    "entry_ids": [
+      "long-conversations-during-competition"
+    ],
+    "entry_titles": [
+      "試合中に長い会話をする"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "長い台詞で巨大に見えるスポーツのフィールドを追加",
     "summary": "発話や心の声の長さと走行距離のずれ、静止・スローなどの調整、語る間にゴールを通り過ぎるコントを収録しました。",
-    "entry_ids": ["long-dialogue-makes-sports-field-enormous"],
-    "entry_titles": ["長い台詞の間も走るので、スポーツのフィールドが巨大に見える"]
+    "entry_ids": [
+      "long-dialogue-makes-sports-field-enormous"
+    ],
+    "entry_titles": [
+      "長い台詞の間も走るので、スポーツのフィールドが巨大に見える"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "証拠を求める台詞が犯人らしく聞こえる逆転を追加",
     "summary": "犯人の最後の抵抗という定番と、無実でも口にしにくくなる印象、台詞だけで疑う側を笑うコントを収録しました。",
-    "entry_ids": ["asking-for-evidence-sounds-guilty"],
-    "entry_titles": ["「証拠はあるんですか？」と言うと犯人扱いされる"]
+    "entry_ids": [
+      "asking-for-evidence-sounds-guilty"
+    ],
+    "entry_titles": [
+      "「証拠はあるんですか？」と言うと犯人扱いされる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "茶柱の吉兆と道具の条件を追加",
     "summary": "茶柱を幸運の前触れとする古典と、茎が湯呑みに入る条件、入れないはずの茎を使った小さなイリュージョンのコントを収録しました。",
-    "entry_ids": ["upright-tea-stalk-means-good-luck"],
-    "entry_titles": ["茶柱が立つと良いことがある"]
+    "entry_ids": [
+      "upright-tea-stalk-means-good-luck"
+    ],
+    "entry_titles": [
+      "茶柱が立つと良いことがある"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "仲間の不良に託される人情の厚さを追加",
     "summary": "荒っぽさと情の深さのギャップ、敵役の不良との描き分け、義理や上下関係を背景にした人物設定を収録しました。",
-    "entry_ids": ["delinquent-friend-is-big-hearted"],
-    "entry_titles": ["仲間の不良キャラは人情に厚い"]
+    "entry_ids": [
+      "delinquent-friend-is-big-hearted"
+    ],
+    "entry_titles": [
+      "仲間の不良キャラは人情に厚い"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "眼鏡を外すと美男美女になるギャップを追加",
     "summary": "目元の省略と前振りによる素顔の開示、古典ゆえの先読み、最初からスタイリッシュな眼鏡姿との違いを収録しました。",
-    "entry_ids": ["glasses-off-reveals-beauty"],
-    "entry_titles": ["眼鏡を外すと美男美女"]
+    "entry_ids": [
+      "glasses-off-reveals-beauty"
+    ],
+    "entry_titles": [
+      "眼鏡を外すと美男美女"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "「犯人はお前だ！」という断定と呼称を追加",
     "summary": "推理を対決へ変える決め台詞の働き、相手への敬意と誤認の問題、過剰に丁重なコントへの反転を収録しました。",
-    "entry_ids": ["the-culprit-is-you"],
-    "entry_titles": ["「犯人はお前だ！」"]
+    "entry_ids": [
+      "the-culprit-is-you"
+    ],
+    "entry_titles": [
+      "「犯人はお前だ！」"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "幸福な帰還後の予定が死亡フラグになる型を追加",
     "summary": "失われる未来を先に示す悲劇の下準備と、メタ発言や生還による反転、死亡フラグ大喜利への展開を収録しました。",
-    "entry_ids": ["happy-homecoming-plans-signal-death"],
-    "entry_titles": ["幸せな帰る理由を語ると死亡フラグになる"]
+    "entry_ids": [
+      "happy-homecoming-plans-signal-death"
+    ],
+    "entry_titles": [
+      "幸せな帰る理由を語ると死亡フラグになる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "地球のために人類を排除する敵の思想を追加",
     "summary": "AIの人類排除や自分たちだけを残す新世界計画を、環境への問題意識、極端な結論、自己特権化に分けて収録しました。",
-    "entry_ids": ["humanity-is-earths-unnecessary-species"],
-    "entry_titles": ["人間こそ地球に不要だと断じる敵"]
+    "entry_ids": [
+      "humanity-is-earths-unnecessary-species"
+    ],
+    "entry_titles": [
+      "人間こそ地球に不要だと断じる敵"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "王との会話を高い玉座からの謁見にまとめる型を追加",
     "summary": "上下関係を素早く伝える演出の利点と、国・時代・宮廷、面会の目的による場の描き分けを収録しました。",
-    "entry_ids": ["every-royal-conversation-is-a-throne-audience"],
-    "entry_titles": ["王との会話が、何でも高い玉座からの謁見になる"]
+    "entry_ids": [
+      "every-royal-conversation-is-a-throne-audience"
+    ],
+    "entry_titles": [
+      "王との会話が、何でも高い玉座からの謁見になる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "交通事故の定番として描かれる大型トラックを追加・補正",
     "summary": "転生に限定せず、それ以前からの恋愛漫画や実写ドラマの事故表現として整理しました。車種変更による印象の差と、実在の車両や職業への配慮も収録しています。",
-    "entry_ids": ["reincarnation-accident-is-a-large-truck"],
-    "entry_titles": ["交通事故で迫ってくる車は大型トラック"]
+    "entry_ids": [
+      "reincarnation-accident-is-a-large-truck"
+    ],
+    "entry_titles": [
+      "交通事故で迫ってくる車は大型トラック"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "無能力判定から最強へ反転する導入を追加",
     "summary": "測定限界や無効化能力による誤判定と、展開の意外性より能力の発想や使い方を楽しませる構成を収録しました。",
-    "entry_ids": ["judged-powerless-actually-strongest"],
-    "entry_titles": ["能力なしと判定された人物が、実は最強"]
+    "entry_ids": [
+      "judged-powerless-actually-strongest"
+    ],
+    "entry_titles": [
+      "能力なしと判定された人物が、実は最強"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "少年・少女の思い込みが覆る定番を追加",
     "summary": "予想されやすい開示とその外し方、隠す事情や感情で読ませる構成、本人の偽装と周囲の誤認の違いを収録しました。",
-    "entry_ids": ["assumed-boy-revealed-as-girl-and-reverse"],
-    "entry_titles": ["少年だと思ったら少女、少女だと思ったら少年"]
+    "entry_ids": [
+      "assumed-boy-revealed-as-girl-and-reverse"
+    ],
+    "entry_titles": [
+      "少年だと思ったら少女、少女だと思ったら少年"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "塀の上で出会う猫の配置を追加",
     "summary": "猫と人物の高さや視線を使う演出、塀の連続性や隠れ場所との関係、人を弄ぶ猫への応用を収録しました。",
-    "entry_ids": ["outdoor-cat-on-top-of-wall"],
-    "entry_titles": ["外で出会う猫は塀の上にいる"]
+    "entry_ids": [
+      "outdoor-cat-on-top-of-wall"
+    ],
+    "entry_titles": [
+      "外で出会う猫は塀の上にいる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "「まだぜんぜん酔ってない」の自己認識のずれを追加",
     "summary": "本人と周囲の基準の違いを伝える定番の台詞と、現実との重なり、演技・大喜利・モノマネへの広がりを収録しました。",
-    "entry_ids": ["im-not-drunk-yet"],
-    "entry_titles": ["「まだぜんぜん酔ってない」"]
+    "entry_ids": [
+      "im-not-drunk-yet"
+    ],
+    "entry_titles": [
+      "「まだぜんぜん酔ってない」"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "敗北した悪役が酒を飲む所作を追加",
     "summary": "格下にしてやられた悪役の怒りや余裕を一杯の酒で見せる演技と、やられ方の美学、コントでの外し方を収録しました。",
-    "entry_ids": ["outwitted-villain-drinks-at-desk"],
-    "entry_titles": ["してやられた悪役が、机の蒸留酒を飲む"]
+    "entry_ids": [
+      "outwitted-villain-drinks-at-desk"
+    ],
+    "entry_titles": [
+      "してやられた悪役が、机の蒸留酒を飲む"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "奇行で非凡さを示す天才像を追加",
     "summary": "日常のずれによって天才を伝える古典的な造形と、知性・性格・生活習慣を同一視しないための注意点を収録しました。",
-    "entry_ids": ["eccentric-behavior-signals-genius"],
-    "entry_titles": ["飛び抜けた天才は普段から奇行が目立つ"]
+    "entry_ids": [
+      "eccentric-behavior-signals-genius"
+    ],
+    "entry_titles": [
+      "飛び抜けた天才は普段から奇行が目立つ"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "バイクアクションと左右の操作系のずれを追加",
     "summary": "右手に武器を持つ構図とスロットル操作の関係、惰性走行との区別、車種ごとの機構を確認する重要性を収録しました。",
-    "entry_ids": ["motorcycle-action-ignores-throttle-hand"],
-    "entry_titles": ["バイクで武器を持つとき、左手だけで運転する"]
+    "entry_ids": [
+      "motorcycle-action-ignores-throttle-hand"
+    ],
+    "entry_titles": [
+      "バイクで武器を持つとき、左手だけで運転する"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "「もう食べられないよ」という定番の寝言を追加",
     "summary": "食いしん坊の幸福な夢を一言で伝える働きと、古典の言い換えが大喜利やコントになる可能性を収録しました。",
-    "entry_ids": ["cant-eat-another-bite-sleep-talk"],
-    "entry_titles": ["「もう食べられないよ」という寝言"]
+    "entry_ids": [
+      "cant-eat-another-bite-sleep-talk"
+    ],
+    "entry_titles": [
+      "「もう食べられないよ」という寝言"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "万能なハッカーと派手な端末画面を追加",
     "summary": "機密システムや未知の端末にも通用する技能と、観客に作業を見せるグラフィカルなUIを、別々の創作文法として収録しました。",
-    "entry_ids": ["hacker-can-access-any-secret-system", "hacker-terminals-have-flashy-interfaces"],
-    "entry_titles": ["ハッカーはどんな秘密機関のシステムにも入れる", "ハッカーや秘密機関の端末はやたらグラフィカル"]
+    "entry_ids": [
+      "hacker-can-access-any-secret-system",
+      "hacker-terminals-have-flashy-interfaces"
+    ],
+    "entry_titles": [
+      "ハッカーはどんな秘密機関のシステムにも入れる",
+      "ハッカーや秘密機関の端末はやたらグラフィカル"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "美味しさを非現実的な心象風景にする表現を追加",
     "summary": "飛翔や変身などで味を伝える働きと、リアクションの大喜利化による難しさ、心象を物理的に再現するコントを収録しました。",
-    "entry_ids": ["delicious-food-triggers-fantastic-inner-scenes"],
-    "entry_titles": ["美味しさで非現実的な心象風景が始まる"]
+    "entry_ids": [
+      "delicious-food-triggers-fantastic-inner-scenes"
+    ],
+    "entry_titles": [
+      "美味しさで非現実的な心象風景が始まる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "長年の情報屋が本編で最期を迎える型を追加",
     "summary": "長い付き合いと登場後の短い余命の落差、事件の危険を伝える働き、死にそうで死なない情報屋への反転を収録しました。",
-    "entry_ids": ["longtime-informant-dies-in-the-story"],
-    "entry_titles": ["長年の付き合いの情報屋が、作中で死ぬ"]
+    "entry_ids": [
+      "longtime-informant-dies-in-the-story"
+    ],
+    "entry_titles": [
+      "長年の付き合いの情報屋が、作中で死ぬ"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "時限爆弾の直前解決と定番化した裏切りを追加",
     "summary": "ゼロ寸前の停止と、時間の急減、偽の表示や装置、不発の罠など、外し方まで古典になった展開を収録しました。",
-    "entry_ids": ["time-bomb-stops-at-last-second"],
-    "entry_titles": ["時限爆弾は残り時間ぎりぎりで止まる"]
+    "entry_ids": [
+      "time-bomb-stops-at-last-second"
+    ],
+    "entry_titles": [
+      "時限爆弾は残り時間ぎりぎりで止まる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "戻らない外出者と期待される再会を追加",
     "summary": "偵察や物資調達に出た人物の役割による生還予想と、お約束を知って再会を楽しむ見方、期待を活かした裏切りを収録しました。",
-    "entry_ids": ["missing-scouts-return-by-character-importance"],
-    "entry_titles": ["偵察や物資調達から戻らない脇役、後で再会する主要人物"]
+    "entry_ids": [
+      "missing-scouts-return-by-character-importance"
+    ],
+    "entry_titles": [
+      "偵察や物資調達から戻らない脇役、後で再会する主要人物"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "悲しみの雨から風邪へ進む定番を追加",
     "summary": "傘もささず雨に打たれた後に寝込む進行と、心身の弱りを重ねる働き、定番すぎてコントに見える可能性を収録しました。",
-    "entry_ids": ["sorrowful-rain-leads-to-a-cold"],
-    "entry_titles": ["悲しみの中で雨に打たれると風邪を引く"]
+    "entry_ids": [
+      "sorrowful-rain-leads-to-a-cold"
+    ],
+    "entry_titles": [
+      "悲しみの中で雨に打たれると風邪を引く"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "興奮を鼻血で伝えるギャグ表現を追加",
     "summary": "少量から噴出までの誇張、視線の先を描かない間接表現、実際の鼻血の原因との区別を収録しました。",
-    "entry_ids": ["nosebleed-from-sexy-sights"],
-    "entry_titles": ["セクシーな場面で鼻血が出る"]
+    "entry_ids": [
+      "nosebleed-from-sexy-sights"
+    ],
+    "entry_titles": [
+      "セクシーな場面で鼻血が出る"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "頭を撫でる親愛表現と文化差を追加",
     "summary": "かわいがる意図と相手の受け止め方のずれ、接触への意思確認、異世界の禁忌を通じた文化差の描写を収録しました。",
-    "entry_ids": ["head-patting-as-universal-affection"],
-    "entry_titles": ["かわいい相手の頭を撫でる"]
+    "entry_ids": [
+      "head-patting-as-universal-affection"
+    ],
+    "entry_titles": [
+      "かわいい相手の頭を撫でる"
+    ]
   },
   {
     "date": "2026-09-30",
     "title": "写真に魂を抜かれるという恐怖の定番を追加",
     "summary": "史実の普及とは区別した古典的な反応、コメディとシリアスでの扱い、本当に魂を奪う設定への反転を収録しました。",
-    "entry_ids": ["photographs-steal-the-soul"],
-    "entry_titles": ["写真を撮られると魂を抜かれる"]
+    "entry_ids": [
+      "photographs-steal-the-soul"
+    ],
+    "entry_titles": [
+      "写真を撮られると魂を抜かれる"
+    ]
   },
   {
     "date": "2026-09-29",
     "title": "額の中央への着弾という死亡表現を追加",
     "summary": "死亡を明快に伝える整った着弾位置と、微妙にずらした位置で生々しさを出す描写の違いを収録しました。",
-    "entry_ids": ["bullet-hits-center-of-forehead"],
-    "entry_titles": ["銃弾が額のど真ん中に当たる"]
+    "entry_ids": [
+      "bullet-hits-center-of-forehead"
+    ],
+    "entry_titles": [
+      "銃弾が額のど真ん中に当たる"
+    ]
   },
   {
     "date": "2026-09-29",
     "title": "関係の積み重ねを飛び越えるハレムを追加",
     "summary": "感謝から強い愛情への飛躍、好意を報酬として重ねる進行、多角関係の維持と読者による受け止め方の違いを収録しました。",
-    "entry_ids": ["harem-without-relationship-buildup"],
-    "entry_titles": ["関係の積み重ねなく主人公が好かれるハレム"]
+    "entry_ids": [
+      "harem-without-relationship-buildup"
+    ],
+    "entry_titles": [
+      "関係の積み重ねなく主人公が好かれるハレム"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "物語の外側へ語りかけるメタ発言を追加",
     "summary": "読者や視聴者への呼びかけ、創作物としての自覚が生む笑いと、リアルな作風での没入感への影響を収録しました。",
-    "entry_ids": ["meta-remarks-to-the-audience"],
-    "entry_titles": ["メタ発言"]
+    "entry_ids": [
+      "meta-remarks-to-the-audience"
+    ],
+    "entry_titles": [
+      "メタ発言"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "顔の構造を越えて感情を伝えるデフォルメを追加",
     "summary": "目や舌が飛び出し、眉が顔の外へ動く古典的なギャグ表現と、誇張を自然に読ませる作画の難しさを収録しました。",
-    "entry_ids": ["facial-features-leap-out-for-emotion"],
-    "entry_titles": ["目や舌が飛び出し、眉が顔の外に出る"]
+    "entry_ids": [
+      "facial-features-leap-out-for-emotion"
+    ],
+    "entry_titles": [
+      "目や舌が飛び出し、眉が顔の外に出る"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "異世界で共有される日本式の礼と謝罪を追加",
     "summary": "西洋風の異世界でお辞儀や土下座の意味が通じる省略と、ゲーム由来の文化混交、先行する転生者が広めた文化の範囲を収録しました。",
-    "entry_ids": ["japanese-bowing-in-western-style-fantasy"],
-    "entry_titles": ["西洋風の異世界でお辞儀や土下座が通じる"]
+    "entry_ids": [
+      "japanese-bowing-in-western-style-fantasy"
+    ],
+    "entry_titles": [
+      "西洋風の異世界でお辞儀や土下座が通じる"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "人物の役割で変わる最期の長さを追加",
     "summary": "死に役の即座の退場と重要人物の長い最期の会話を対比し、致命傷と心停止、演出時間と作中時間を区別しました。",
-    "entry_ids": ["death-duration-follows-character-importance"],
-    "entry_titles": ["重要人物は致命傷でも長く話す"]
+    "entry_ids": [
+      "death-duration-follows-character-importance"
+    ],
+    "entry_titles": [
+      "重要人物は致命傷でも長く話す"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "外れた銃弾が足元に集まる演出を追加",
     "summary": "銃撃の危険を画面内で見せる着弾表現と射線のずれ、近くの壁への着弾との違い、跳弾への懸念を収録しました。",
-    "entry_ids": ["missed-bullets-hit-near-feet"],
-    "entry_titles": ["外れた銃弾が足元に着弾する"]
+    "entry_ids": [
+      "missed-bullets-hit-near-feet"
+    ],
+    "entry_titles": [
+      "外れた銃弾が足元に着弾する"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "点や線で表す鼻の省略を追加",
     "summary": "主人公と大人で異なる鼻の描写、描き込んでも成立する魅力、等身大の立体化で尖りが目立つ難しさを収録しました。",
-    "entry_ids": ["nose-as-dot-line-or-point"],
-    "entry_titles": ["鼻が点や線で省略される"]
+    "entry_ids": [
+      "nose-as-dot-line-or-point"
+    ],
+    "entry_titles": [
+      "鼻が点や線で省略される"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "頭と体が離れても続く発声を追加",
     "summary": "切り離された頭が喋る恐怖演出と、生存と発声の仕組みの違い、もともと頭部だけの妖怪や念話との区別を収録しました。",
-    "entry_ids": ["severed-head-still-speaks"],
-    "entry_titles": ["頭と体が離れても喋る"]
+    "entry_ids": [
+      "severed-head-still-speaks"
+    ],
+    "entry_titles": [
+      "頭と体が離れても喋る"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "常に小さく低頭身で描かれる老人を追加",
     "summary": "一時的なSD化とは異なる老人の固定的なデフォルメと、若い頃の頭身や美男美女の姿との落差を収録しました。",
-    "entry_ids": ["permanently-chibi-elderly-characters"],
-    "entry_titles": ["おじいちゃん・おばあちゃんだけ極端に小さい"]
+    "entry_ids": [
+      "permanently-chibi-elderly-characters"
+    ],
+    "entry_titles": [
+      "おじいちゃん・おばあちゃんだけ極端に小さい"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "設定年齢より大人に見える学生の造形を追加",
     "summary": "髭面の大男など一人だけ極端に大人びた描き分けと、小中学生の集団全体が高校生以上に見える作風を収録しました。",
-    "entry_ids": ["students-with-adult-appearance"],
-    "entry_titles": ["学生なのに大人の見た目"]
+    "entry_ids": [
+      "students-with-adult-appearance"
+    ],
+    "entry_titles": [
+      "学生なのに大人の見た目"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "重要な言葉だけ聞き逃す展開を追加",
     "summary": "告白などの聞き逃しと言い直せない心理、関係を保留する働き、意図的な聞こえないふりとの違いを収録しました。",
-    "entry_ids": ["conveniently-missed-important-words"],
-    "entry_titles": ["タイミングよく難聴"]
+    "entry_ids": [
+      "conveniently-missed-important-words"
+    ],
+    "entry_titles": [
+      "タイミングよく難聴"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "口の形に左右されない人外の流暢な人語を追加",
     "summary": "動物や魔物の口の構造と人間同様の発音のズレ、会話のテンポと聞き取りやすさのための省略を収録しました。",
-    "entry_ids": ["human-speech-regardless-of-mouth-shape"],
-    "entry_titles": ["口の構造に関係なく人語を流暢に話す"]
+    "entry_ids": [
+      "human-speech-regardless-of-mouth-shape"
+    ],
+    "entry_titles": [
+      "口の構造に関係なく人語を流暢に話す"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "弱い敵として定着したスライムを追加",
     "summary": "序盤モンスターという印象と、不定形の身体が人間にとって脅威になり得る点、その定番を反転させる使い方を収録しました。",
-    "entry_ids": ["slimes-are-weak"],
-    "entry_titles": ["スライムが弱い"]
+    "entry_ids": [
+      "slimes-are-weak"
+    ],
+    "entry_titles": [
+      "スライムが弱い"
+    ]
   },
   {
     "date": "2026-09-28",
     "title": "時代区分で見えなくなる江戸の人物のその後を追加",
     "summary": "明治・大正にも続く江戸の人物の生涯と、後の世代が幼少時に姿を見ていたという接点を収録しました。",
-    "entry_ids": ["edo-figures-disappear-in-meiji"],
-    "entry_titles": ["明治になると江戸時代の有名人がいなくなる"]
+    "entry_ids": [
+      "edo-figures-disappear-in-meiji"
+    ],
+    "entry_titles": [
+      "明治になると江戸時代の有名人がいなくなる"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "意外性そのものが目的になる展開を追加",
     "summary": "誰にも予想されないことを優先し、感情、結末の意味、カタルシスや笑いが置き去りになる作り方を収録しました。",
-    "entry_ids": ["unpredictability-becomes-the-goal"],
-    "entry_titles": ["「誰も予想できない」が目的になる"]
+    "entry_ids": [
+      "unpredictability-becomes-the-goal"
+    ],
+    "entry_titles": [
+      "「誰も予想できない」が目的になる"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "悪役令嬢の名称と作中の役割のズレを追加",
     "summary": "悪役の立場を引き継いだ主人公が善良に行動し、悪役を演じても善行へ転じる展開を収録しました。",
-    "entry_ids": ["villainess-protagonist-is-not-villainous"],
-    "entry_titles": ["悪役令嬢ものの主人公は、作中では悪役ではない"]
+    "entry_ids": [
+      "villainess-protagonist-is-not-villainous"
+    ],
+    "entry_titles": [
+      "悪役令嬢ものの主人公は、作中では悪役ではない"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "長命な少女の年齢と精神的な幼さを追加",
     "summary": "数百年の経験が態度や判断へ表れない人物造形と、普通の少女の方が落ち着いて見える逆転を収録しました。",
-    "entry_ids": ["centuries-old-girl-childlike-mind"],
-    "entry_titles": ["数百歳なのに精神年齢が見た目どおりの少女"]
+    "entry_ids": [
+      "centuries-old-girl-childlike-mind"
+    ],
+    "entry_titles": [
+      "数百歳なのに精神年齢が見た目どおりの少女"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "時間跳躍と救済される世界の違いを追加",
     "summary": "過去の書き換えと別世界への移動で、誰が救われ、どの未来が残るのかという違いを収録しました。",
-    "entry_ids": ["time-travel-rescue-assumes-one-timeline"],
-    "entry_titles": ["過去を変えれば元の未来も救われる"]
+    "entry_ids": [
+      "time-travel-rescue-assumes-one-timeline"
+    ],
+    "entry_titles": [
+      "過去を変えれば元の未来も救われる"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "転入生に都合よく用意された空席を追加",
     "summary": "重要人物の隣だけが空いている教室と、机・椅子の事前準備が転入の予告になるという観察を収録しました。",
-    "entry_ids": ["transfer-student-convenient-empty-seat"],
-    "entry_titles": ["転入生が来ると都合よく途中の席が空いている"]
+    "entry_ids": [
+      "transfer-student-convenient-empty-seat"
+    ],
+    "entry_titles": [
+      "転入生が来ると都合よく途中の席が空いている"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "人間の足元と上下に合わせる幽霊を追加",
     "summary": "位置や姿勢が自由な霊が、人間と同じ床の高さや上下方向を保ってくれる描写と、霊の髪や服まで重力に引かれるように垂れる点を収録しました。",
-    "entry_ids": ["ghosts-follow-human-ground-and-up"],
-    "entry_titles": ["物理に縛られない幽霊が人間の足元と上下に合わせる"]
+    "entry_ids": [
+      "ghosts-follow-human-ground-and-up"
+    ],
+    "entry_titles": [
+      "物理に縛られない幽霊が人間の足元と上下に合わせる"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "汗の感情記号と感電時の骨格表現を追加",
     "summary": "顔の大量の汗・髪の上の大きな一滴と、感電すると骨が見える古典表現を収録しました。",
-    "entry_ids": ["exaggerated-face-sweat", "electric-shock-visible-skeleton"],
-    "entry_titles": ["顔に大量の汗、髪の上に大きな汗一滴", "電流が流れると骨が見える"]
+    "entry_ids": [
+      "exaggerated-face-sweat",
+      "electric-shock-visible-skeleton"
+    ],
+    "entry_titles": [
+      "顔に大量の汗、髪の上に大きな汗一滴",
+      "電流が流れると骨が見える"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "年齢を尋ねる礼儀と定型句を追加",
     "summary": "「レディに歳を聞くもんじゃない」という日常にもある返答と、異世界へ持ち込まれる年齢観を収録しました。",
-    "entry_ids": ["never-ask-a-lady-her-age"],
-    "entry_titles": ["「レディに歳を聞くもんじゃない」"]
+    "entry_ids": [
+      "never-ask-a-lady-her-age"
+    ],
+    "entry_titles": [
+      "「レディに歳を聞くもんじゃない」"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "倒されるためだけに配置された敵を追加",
     "summary": "嫌悪感だけを積み重ねる敵の描写と、敵自身の矜持や守りたいものが対立に与える深みを収録しました。",
-    "entry_ids": ["enemy-as-disposable-punching-bag"],
-    "entry_titles": ["倒されるためだけの醜いサンドバッグになった敵"]
+    "entry_ids": [
+      "enemy-as-disposable-punching-bag"
+    ],
+    "entry_titles": [
+      "倒されるためだけの醜いサンドバッグになった敵"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "日常で使わない語尾と話者識別を追加",
     "summary": "特徴的な語尾と一人称で人物を描き分け、特に小説で話者説明を省ける技法を収録しました。",
-    "entry_ids": ["distinctive-fictional-sentence-endings"],
-    "entry_titles": ["日常で使わない語尾でキャラクターを区別する"]
+    "entry_ids": [
+      "distinctive-fictional-sentence-endings"
+    ],
+    "entry_titles": [
+      "日常で使わない語尾でキャラクターを区別する"
+    ]
   },
   {
     "date": "2026-09-27",
     "title": "時代物の返答「御意。」を追加",
     "summary": "古風な服従を示す定型句と、人物像や状況に応じた返答の描き分けを収録しました。",
-    "entry_ids": ["gyoi"],
-    "entry_titles": ["「御意。」"]
+    "entry_ids": [
+      "gyoi"
+    ],
+    "entry_titles": [
+      "「御意。」"
+    ]
   },
   {
     "date": "2026-09-26",
     "title": "包囲と一斉射撃の演出を追加",
     "summary": "包囲した味方への誤射を考えずに撃つ表現と、素人部隊の描写・コントへの転用を収録しました。",
-    "entry_ids": ["encirclement-fire-ignores-allies"],
-    "entry_titles": ["包囲した部隊が味方への誤射を考えず一斉射撃する"]
+    "entry_ids": [
+      "encirclement-fire-ignores-allies"
+    ],
+    "entry_titles": [
+      "包囲した部隊が味方への誤射を考えず一斉射撃する"
+    ]
   },
   {
     "date": "2026-09-26",
     "title": "台詞・仕草・異世界言語・江戸考証など23項目を追加",
     "summary": "芝居がかった台詞、異世界の言語慣習、江戸時代の考証、人物の状態記号、方言の活字感、人間的な神に加え、人物の記憶が資料庫になる設定を収録しました。",
-    "entry_ids": ["daga", "iya", "da-na-short-agreement", "blow-smoking-gun-barrel", "ice-clinks-in-glass", "trace-glass-rim-with-finger", "body-shaped-impact-crater", "ancient-being-speaks-modern-language", "other-world-speaks-japanese", "elementary-english-magic-names", "selective-borrowing-of-fantasy-names", "edo-women-modern-ohashori", "all-oiran-speak-arinsu", "edo-modern-height-proportions", "edo-equal-length-hours", "nani-o-itte-interrupted", "repeated-syllable-fictional-stammer", "characters-never-forget-information", "closed-eye-character-is-mastermind", "mind-control-obvious-appearance", "dialect-read-like-written-text", "gods-think-and-feel-like-humans", "character-as-offline-wiki"],
-    "entry_titles": ["「だが、」", "「否」", "短く区切る「だな。」", "撃った後の銃口を口で吹く", "グラスの氷がカランと鳴る", "グラスの縁を指でなぞる", "叩きつけられた場所に丸いくぼみとヒビができる", "古代の存在が後世の言語で話す", "異世界で日本語が通じる", "異世界の魔法名が初歩的なカタカナ英語", "他作品から借りる名称の偏り", "江戸時代の女性がみんな現代風のお端折り", "創作の花魁はみんな一人称が「わっち」", "江戸時代の身長と身長差が現代的", "江戸の「一刻」を現代の固定時間として扱う", "「なにをいって……」で台詞が切れる", "「ば、ばかな」「そ、そんな」と同じ音を繰り返す", "登場人物が一度聞いた情報を忘れない", "いつも目を閉じたキャラクターは上位存在", "操られた人物の見た目が露骨に変わる", "方言が活字どおりに読まれる", "神が人間と同じ感情や思考で行動する", "キャラクターの記憶が辞典やWikiになっている"]
+    "entry_ids": [
+      "daga",
+      "iya",
+      "da-na-short-agreement",
+      "blow-smoking-gun-barrel",
+      "ice-clinks-in-glass",
+      "trace-glass-rim-with-finger",
+      "body-shaped-impact-crater",
+      "ancient-being-speaks-modern-language",
+      "other-world-speaks-japanese",
+      "elementary-english-magic-names",
+      "selective-borrowing-of-fantasy-names",
+      "edo-women-modern-ohashori",
+      "all-oiran-speak-arinsu",
+      "edo-modern-height-proportions",
+      "edo-equal-length-hours",
+      "nani-o-itte-interrupted",
+      "repeated-syllable-fictional-stammer",
+      "characters-never-forget-information",
+      "closed-eye-character-is-mastermind",
+      "mind-control-obvious-appearance",
+      "dialect-read-like-written-text",
+      "gods-think-and-feel-like-humans",
+      "character-as-offline-wiki"
+    ],
+    "entry_titles": [
+      "「だが、」",
+      "「否」",
+      "短く区切る「だな。」",
+      "撃った後の銃口を口で吹く",
+      "グラスの氷がカランと鳴る",
+      "グラスの縁を指でなぞる",
+      "叩きつけられた場所に丸いくぼみとヒビができる",
+      "古代の存在が後世の言語で話す",
+      "異世界で日本語が通じる",
+      "異世界の魔法名が初歩的なカタカナ英語",
+      "他作品から借りる名称の偏り",
+      "江戸時代の女性がみんな現代風のお端折り",
+      "創作の花魁はみんな一人称が「わっち」",
+      "江戸時代の身長と身長差が現代的",
+      "江戸の「一刻」を現代の固定時間として扱う",
+      "「なにをいって……」で台詞が切れる",
+      "「ば、ばかな」「そ、そんな」と同じ音を繰り返す",
+      "登場人物が一度聞いた情報を忘れない",
+      "いつも目を閉じたキャラクターは上位存在",
+      "操られた人物の見た目が露骨に変わる",
+      "方言が活字どおりに読まれる",
+      "神が人間と同じ感情や思考で行動する",
+      "キャラクターの記憶が辞典やWikiになっている"
+    ]
   },
   {
     "date": "2026-09-26",
     "title": "最初の15項目を公開",
     "summary": "5つの分類から3項目ずつ、創作文法辞典の最初の観察を収録しました。",
-    "entry_ids": ["cat-meow-hide", "time-stop-resume", "yareyare"],
-    "entry_titles": ["隠れている時の猫の鳴き真似", "時間停止解除後の混乱", "「やれやれ」"]
+    "entry_ids": [
+      "cat-meow-hide",
+      "time-stop-resume",
+      "yareyare"
+    ],
+    "entry_titles": [
+      "隠れている時の猫の鳴き真似",
+      "時間停止解除後の混乱",
+      "「やれやれ」"
+    ]
   }
 ]
