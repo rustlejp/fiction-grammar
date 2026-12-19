@@ -10,7 +10,13 @@
     const entries = hasAdmin
       ? await DictionaryLocalAdmin.loadEntries()
       : await DictionaryData.loadEntries(false);
-    const id = new URLSearchParams(location.search).get("id");
+    const requested = new URLSearchParams(location.search).get("id");
+    const mergedEntries = new Map([
+      ["go-ahead-they-already-left", "you-go-ahead-rearguard"],
+      ["rearguard-outruns-everyone", "you-go-ahead-rearguard"],
+      ["pursuers-realize-and-double-back", "wanted-man-asked-about-himself"]
+    ]);
+    const id = mergedEntries.get(requested) ?? requested;
     const entry = entries.find(item => item.id === id);
     if (!entry) throw new Error("指定された公開項目は見つかりませんでした。");
 
