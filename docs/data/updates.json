@@ -1,6 +1,160 @@
 [
   {
     "date": "2026-12-19",
+    "title": "冒頭と同じ朝から、最後に口にする題名まで",
+    "summary": "一つだけ変わった習慣、墓前の返事、集合写真に添えられる未来の話。",
+    "entry_ids": [
+      "one-change-in-opening-routine",
+      "wind-replies-at-grave",
+      "lives-touched-montage",
+      "group-photo-future-captions",
+      "next-case-before-unpacking",
+      "watches-own-grave",
+      "title-spoken-at-the-end",
+      "answer-before-question"
+    ],
+    "entry_titles": [
+      "ラストで冒頭と同じ朝をもう一度見せ、主人公の行動を一つだけ変える",
+      "墓前に好物を供えて近況を話すと、帰り際に風が吹いて返事をする",
+      "主人公の知らないところで、道中助けた人たちのその後が順に映る",
+      "仲間の集合写真から一人ずつ顔を拾い、その後の人生が字幕で出る",
+      "事件を解決して家に帰った途端、次の事件を知らせる電話が鳴る",
+      "死んだはずの本人が、仲間が墓に花を供える様子を遠くから見ている",
+      "最後の一言で、主人公が初めて作品のタイトルを口にする",
+      "まだ何が謎かもわからない冒頭に、答えを堂々と映しておく"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "扉の向こうの格闘と、一騎打ちを邪魔された二人",
+    "summary": "拳を痛めるのはどちらか。最後の一人はどうするか。勝負を見せる十の場面。",
+    "entry_ids": [
+      "fight-behind-closed-door",
+      "punch-hurts-puncher",
+      "one-finger-pushback",
+      "last-henchman-quietly-leaves",
+      "commander-orders-single-combat",
+      "duelists-repel-interruption",
+      "denies-rescuing-you",
+      "truce-ends-instantly",
+      "dodges-bring-building-down",
+      "hand-from-rubble"
+    ],
+    "entry_titles": [
+      "大勢の敵がいる部屋の扉が閉まり、格闘音がやむと主人公だけが出てくる",
+      "強敵を思い切り殴った側が、拳を抱えて痛がる",
+      "渾身の一撃を片手で受け止められ、指一本で押し返される",
+      "仲間が全員倒されるのを見た最後の一人が、そっと武器を置いて帰る",
+      "敵の大将が「絶対に手を出すな」と部下を下がらせ、一騎打ちを始める",
+      "一騎打ちに割って入ると、戦っていた二人から同時に「邪魔するな！」",
+      "「勘違いするな。お前を助けたわけじゃない」と、助けた直後に言う",
+      "共通の敵を倒した瞬間、共闘していた二人が元の戦いに戻る",
+      "主人公を狙った攻撃がことごとく柱に当たり、敵が自分で建物を崩してしまう",
+      "爆発にのまれた仲間を捜していると、瓦礫の山から手だけが突き出す"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "音や写真で次の場面へ渡る",
+    "summary": "悲鳴がやかんの音に変わる瞬間や、思い出の写真の中で動き始める人たち。",
+    "entry_ids": [
+      "scream-becomes-whistle",
+      "voice-crosses-into-memory",
+      "photograph-comes-to-life",
+      "cut-to-the-answer",
+      "silent-shout-over-score",
+      "laughter-cut-to-lonely-walk",
+      "camera-crosses-soundproof-wall",
+      "last-beat-into-credits",
+      "cut-to-the-impossible"
+    ],
+    "entry_titles": [
+      "悲鳴がそのまま次の場面のやかんの音やブレーキ音になる",
+      "思い出を語り始めた人の声が、そのまま回想の中へ続いていく",
+      "古い写真の中の人が動き始め、撮影した日の場面になる",
+      "「あいつ、今頃どこで何をしてるんだろう」の直後に本人が映る",
+      "声の限り叫んでいる口元が映るのに、聞こえるのは音楽だけ",
+      "みんなで大笑いしている場面から、一人で泣いて帰る姿に切り替わる",
+      "静かな建物にカメラが一歩入った瞬間、大音量の音楽に包まれる",
+      "本編最後の足音や手拍子が、そのままエンドロールの曲の拍子になる",
+      "「まさか、そんなことあるわけない」と言った直後に、その光景へ切り替わる"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "鏡に残る姿と、明かりを消すたびに近づく影",
+    "summary": "覗き穴の向こうの目、見守りモニターに映る手、一台だけ揺れるブランコ。",
+    "entry_ids": [
+      "mirror-stays-behind",
+      "lightning-reveals-figure",
+      "closer-each-blackout",
+      "flashlight-palm-tap",
+      "safe-under-bed",
+      "peephole-other-eye",
+      "nursery-monitor-visitor",
+      "one-swing-moving"
+    ],
+    "entry_titles": [
+      "鏡の中の自分だけが一拍遅れ、本人が去ってもまだそこにいる",
+      "稲妻が光ったほんの一瞬だけ、暗い部屋に立つ人影が見える",
+      "明かりを消すと現れる人影が、つけて消すたびに近づいてくる",
+      "懐中電灯の光が弱まると、手のひらに何度も打ちつける",
+      "ベッドの下に何もいないと安心して顔を上げると、上にいる",
+      "玄関の覗き穴を覗くと、向こうからも目が覗いている",
+      "赤ちゃんの見守りモニターに、いるはずのない人が映る",
+      "誰もいない公園で、ブランコが一台だけ揺れている"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "漏れた情報と、犯人が確かめに戻る証拠",
+    "summary": "一人ずつ違う話を聞かせる罠から、最後まで言えなかった名前まで。",
+    "entry_ids": [
+      "different-secret-for-each",
+      "waiting-by-the-evidence",
+      "only-a-copy",
+      "confession-second-recorder",
+      "watch-stops-at-death",
+      "dying-message-in-blood",
+      "lying-account-true-picture",
+      "knows-culprit-exits"
+    ],
+    "entry_titles": [
+      "一人ずつ違う秘密を教えておき、外に漏れた内容で裏切り者を見つける",
+      "「まだ証拠が残っている」と聞いた犯人が確かめに戻ると、暗闇で探偵が待っている",
+      "目の前で証拠を燃やされたあとに「それ、コピーだよ」",
+      "自白を聞き終えて録音機を取り出す。壊されても、もう一台ある",
+      "現場に残った腕時計が、持ち主の亡くなった時刻で止まっている",
+      "被害者が最期の力で、床に血の文字を残す",
+      "本人が事件の経緯を説明しているのに、映像ではその説明と違うことをしている",
+      "「犯人が分かった」と言った人物が、名前を伝える前に退場する"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "二人の本物と、変装を見抜く人たち",
+    "summary": "思い出の答え方、利き手の癖、いつも喧嘩している相手だからわかる違い。",
+    "entry_ids": [
+      "both-point-at-the-impostor",
+      "impostor-knows-the-answer",
+      "rival-spots-too-kind-impostor",
+      "peel-off-disguise",
+      "pet-recognizes-impostor",
+      "replay-with-true-faces",
+      "wrong-rhythm-double"
+    ],
+    "entry_titles": [
+      "本物と偽物が同時に相手を指さして「こいつが偽物だ！」",
+      "本人にしか答えられない質問に、偽物の方がすらすら答える",
+      "偽物が親切すぎて、本人といつも仲の悪い人にだけばれる",
+      "首元から顔を一枚はがすと、変装していた人の声も体格も元に戻る",
+      "家族全員が本人だと信じているのに、飼い犬だけが寄ってこない",
+      "入れ替わりが明かされると、さっきの場面が中身の人の姿で再生される",
+      "入れ替わった人物は、いつもの曲に合わせる手拍子が違う"
+    ]
+  },
+  {
+    "date": "2026-12-19",
     "title": "監督の再起から決勝点を見届ける表情まで、スポーツ映画の場面を追加",
     "summary": "ハーフタイムの演説、観客席をひと回りする残り二秒、勝者より先に映る敗者の顔。",
     "entry_ids": [
