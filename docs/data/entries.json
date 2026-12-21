@@ -161,10 +161,11 @@
     ],
     "exceptions": [],
     "counterexamples": [],
-    "notes": "落ちた物を拾う手がもう一本、画面に入ってくる。誰が拾ってくれたかを顔より先に見せられるのも、物を落とす芝居の便利なところ。",
+    "notes": "落ちた物を拾う手がもう一本、画面に入ってくる。誰が拾ってくれたかを顔より先に見せられるのも、物を落とす芝居の便利なところ。食事中なら、箸は持ったまま、挟んだ一口だけがぽとりと落ちる。箸まで取り落とす時とは、驚いた瞬間に残る姿勢が違う。",
     "related_ids": [
       "symbolic-break",
-      "dramatic-silence"
+      "dramatic-silence",
+      "overflow-news"
     ],
     "id": "shock-drop-object",
     "title": "ショックで持ち物を落とす",
@@ -180,7 +181,7 @@
     "comedy_flip": "落とす用の物を持っていなかった人物が、わざわざ何かを探して落とす。",
     "status": "published",
     "created_at": "2026-09-25",
-    "updated_at": "2026-12-12"
+    "updated_at": "2026-12-21"
   },
   {
     "schema_version": 1,
@@ -7886,14 +7887,15 @@
     "comedy_flip": "だるまさんがころんだのように、目をこするたびに相手の見た目や位置が変わる。さらにこする動作へガチャの演出が付き、見直すたびに別の姿が出るなど、確認する動作を光景を更新する操作へ変えられる。",
     "exceptions": [],
     "counterexamples": [],
-    "notes": "まぶたを閉じてこすっている数秒間だけ、本人は目の前のものを見張れない。消えたとしたら、見間違えたのか、その隙に逃げたのか。",
+    "notes": "まぶたを閉じてこすっている数秒間だけ、本人は目の前のものを見張れない。消えたとしたら、見間違えたのか、その隙に逃げたのか。眼鏡を外して念入りに拭き、かけ直して同じものを見る型もある。本人がまず疑ったのがレンズだとわかる。",
     "related_ids": [
       "korewa-dramatic-discovery",
-      "pupils-disappear-for-fear-or-awe"
+      "pupils-disappear-for-fear-or-awe",
+      "double-take-reverse"
     ],
     "status": "published",
     "created_at": "2026-11-03",
-    "updated_at": "2026-12-12"
+    "updated_at": "2026-12-21"
   },
   {
     "schema_version": 1,
@@ -19655,16 +19657,17 @@
     "comedy_flip": "「お前、もしかして……」。向かいの友人がおしぼりを広げて顔を覆う。隣の二人も慌ててテーブルの上のスマホをしまう。全員の準備が整うのを待って、口の中のお茶をゆっくり飲み込む。「そこまで知ってるなら、もう聞くなよ」",
     "exceptions": [],
     "counterexamples": [],
-    "notes": "",
+    "notes": "正面でまともに浴びた人まで同じ知らせに驚いていると、顔を拭く手も出ない。顎から雫が落ちるまで二人の沈黙が続く。",
     "related_ids": [
       "badmouths-only-the-actual-crush",
       "cuts-off-the-right-guess",
       "failed-innocent-whistle",
-      "whale-spout-after-rescue"
+      "whale-spout-after-rescue",
+      "borrowed-pain"
     ],
     "status": "published",
     "created_at": "2026-12-19",
-    "updated_at": "2026-12-19"
+    "updated_at": "2026-12-21"
   },
   {
     "schema_version": 1,
@@ -29420,16 +29423,17 @@
     "intentional_use": "周囲で一人だけ事情を察した人物が、両者に同時に書類への署名を求めて引き分けにする。",
     "realistic_alternative": "握手を終えて席に着いた一人が、グラスを左手に持ち替える。",
     "comedy_flip": "「もう少し自然な笑顔でお願いしまーす」。撮り直しのたび握る力が増す。「一度手を離して、楽にしましょうか」。二人が同時に「このままで！」。翌日の新聞には、満面の笑みの二人と「両首脳、異例の長さの握手で友好を確認」。",
-    "notes": "",
+    "notes": "恋敵同士なら、紹介した人の前ではにこやかな初対面を続ける理由がある。その人が手元を見た途端に二人とも力を抜く。",
     "exceptions": [],
     "counterexamples": [],
     "fiction_frequency": "classic",
     "status": "published",
     "created_at": "2026-12-19",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-21",
     "related_ids": [
       "muscle-pose-conversation",
-      "commander-orders-single-combat"
+      "commander-orders-single-combat",
+      "jealousy-chair"
     ]
   },
   {
@@ -30401,7 +30405,7 @@
     "intentional_use": "次の報告では、部下が本人の手からグラスが離れるのを待って悪い知らせを切り出す。",
     "realistic_alternative": "グラスを置いた後も指だけが同じ形に曲がっていて、机の上の水滴を拭こうともしない。",
     "comedy_flip": "部下が次のグラスを差し出す。握ると、ふにゃりと曲がる。「……気を遣わせたな」。笑って手を離すと、側面から小さく「ぷぴっ」。部下が目を閉じる。",
-    "notes": "",
+    "notes": "手元の物が鉛筆なら芯が折れ、紙ならくしゃくしゃになり、恋敵の話を聞きながら飲んでいた紙パックなら中身がストローからあふれる。何を持たせておくかで、音だけで伝えるか、周囲にまで気づかせるかが変わる。",
     "exceptions": [],
     "counterexamples": [],
     "fiction_frequency": "common",
@@ -30410,7 +30414,8 @@
     "updated_at": "2026-12-21",
     "related_ids": [
       "ice-clinks-in-glass",
-      "handshake-strength-contest"
+      "handshake-strength-contest",
+      "emotions-leak-out"
     ]
   },
   {
@@ -37621,6 +37626,3756 @@
     "related_ids": [
       "villain-explains-everything-when-sure-of-victory",
       "protagonist-monologue-explains-situation-to-audience"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "ongoing-motion",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "注意",
+      "手元",
+      "時間"
+    ],
+    "title": "驚いて本人は止まったのに、さっきまでの作業だけが続いている",
+    "summary": "話の途中で信じがたい知らせが入る。聞いた人は相手の顔を見たまま動かない。ところが手元ではまだ胡椒を挽いている。皿の一点にこんもりと山ができるころ、隣の手がそっと手首をつかむ。",
+    "pattern": [
+      "作業の終わりが近づく",
+      "本人の注意だけがよそへ移る",
+      "終える合図を過ぎても手が働く"
+    ],
+    "fiction_function": "固まった表情だけでは測れない時間を、やり過ぎた量で見せられる。本人にとってはたった今聞いた知らせでも、周りはとっくに次の心配を始めている。",
+    "reality_gap": "考え事で手が止まることも、惰性で続くこともある。ここでは目的を忘れた手だけが、妙に正確な速さで同じ仕事を続けてくれる。",
+    "medium_reason": "同じ構図のまま一か所だけ変化させれば、どこで異変に気づくかを読む人に任せられる。",
+    "intentional_use": "何度も同じ字を書いてしまった行を後で見つけ、どの知らせから記憶がないかをたどる。",
+    "realistic_alternative": "呼ばれて一度振り向き、手元に戻ったところで分量を入れたか迷う。",
+    "comedy_flip": "婚約を聞いた父親が無言で鉛筆を削り続ける。短くなっても誰も止めない。最後の一本が消えたところで娘が鞄からもう一ダース出す。「判を押すまで帰らないって、そういう意味じゃないぞ」",
+    "notes": "作業が続いた結果が残ると、本人が我に返るまでどれほど時間が経ったかも見える。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "overflow-news",
+      "ash-clock",
+      "shock-drop-object"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "emotions-leak-out",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "本心",
+      "表情",
+      "仕草"
+    ],
+    "title": "顔も声も完璧に取り繕ったのに、身体の一か所だけが正直に返事をする",
+    "summary": "「別に、嬉しくないよ」。目も口元も動かない。机の下に回ると、さっきまで揃っていた靴の先が弾んでいる。隠すつもりの本人が一番よく気を配った顔から離れるほど、答えが読みやすくなる。",
+    "pattern": [
+      "平気な顔を作る",
+      "別の場所が逆の返事をする",
+      "それを誰が見たかで関係が変わる"
+    ],
+    "fiction_function": "嘘をついた人を責める前に、どうして喜んだ顔を隠す必要があったのかに興味が移る。気づいた相手が黙っていれば、もう一人の気遣いも台詞なしで描ける。",
+    "reality_gap": "一つの仕草から心情を決めつけられるほど、人の癖は揃っていない。作中で同じ人の機嫌のいい日を一度見ておくと、次からは足先だけでも通じる。",
+    "medium_reason": "正面からは隠し通せていることを見せてから、見る位置だけ変えて同じ返事を二度楽しめる。",
+    "intentional_use": "別れ際に初めて相手の靴も同じように動いていたと見せる。",
+    "realistic_alternative": "「どうだった？」と尋ね、言い直すまで待つ。",
+    "comedy_flip": "「顔に出るからポーカーは苦手で」。仮面をつけた男が連勝する。最後の大勝負で全員が降りた。背後の鏡に、椅子の下で両足が小躍りしているのが映っている。男が静かに立つ。隣の男の足だった。",
+    "notes": "顔と手元の両方を見られる読者だけが気づく場合と、話し相手にも見えてしまう場合とで、次の会話が変わる。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "crushing-glass-in-anger",
+      "tail-tells-truth",
+      "ears-over-cover"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "overflow-news",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "驚き",
+      "食卓",
+      "飲み物"
+    ],
+    "title": "衝撃の知らせを聞くと、コップが満杯になってもお茶を注ぎ続ける",
+    "summary": "「来月からここに住むの」。急須を傾けたまま母親が娘を見る。お茶は湯飲みの縁を越え、受け皿を満たし、やがて卓の端から聞かせた本人の膝へ落ちる。",
+    "pattern": [
+      "注ぎ始めたところで告げる",
+      "水位が縁を越える",
+      "先に別の人が被害を受ける"
+    ],
+    "fiction_function": "もう注ぐのをやめてほしい側と、もっと詳しく聞きたい側の用事が食い違う。話の深刻さを保ったまま、見る人の関心を一滴ずつ卓の端へ誘導できる。",
+    "reality_gap": "手が濡れたり注ぐ音が変わったりしても本人には届かない。容器にどれほど残っていたかで、いつまで見ていられるかも決まる。",
+    "medium_reason": "顔を映したまま注ぐ音だけが水はねの音に変わっても伝わる。",
+    "intentional_use": "あふれる直前に急須を支えた家族だけが、あらかじめ事情を知っていたとわかる。",
+    "realistic_alternative": "注ぐ手を止めたまま、どの湯飲みまで入れたか忘れる。",
+    "comedy_flip": "娘が黙って二杯目を差し入れる。父も弟も湯飲みを並べる。全員に行き渡ったところで母が正気に戻る。「で、誰と住むの？」。家族全員が慌てて湯飲みを空にする。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "ongoing-motion",
+      "spit-take-at-a-correct-guess"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "ash-clock",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "煙草",
+      "沈黙",
+      "時間"
+    ],
+    "title": "考え込んでいた長さが、落ちずに伸びた煙草の灰でわかる",
+    "summary": "名前を聞いた男が黙り込む。指に挟んだ煙草の先には、灰皿に落とすのを忘れた長い灰がついている。ようやく男が昔のことを話し出そうと手を動かした途端に折れる。",
+    "pattern": [
+      "火のついた煙草を持つ",
+      "いつもの手の運びが途切れる",
+      "灰が折れて沈黙も切れる"
+    ],
+    "fiction_function": "手が止まっても火は進む。さっきの名前からどれほど遠い記憶へ行っていたのか、返事を待つ人も一緒に測れる。",
+    "reality_gap": "途中で落ちずに残った長さもさることながら、口を開く瞬間まで持ちこたえるところに演出の都合がよく表れる。",
+    "medium_reason": "灰が落ちる小さな音を拾うには、それまで部屋が静かだったことも必要になる。",
+    "intentional_use": "動かない手元を見ていた相手が、そっと灰皿の方を近づける。",
+    "realistic_alternative": "呼ばれて気づき、灰を落としてから聞き返す。",
+    "comedy_flip": "灰がいよいよ折れそうになる。刑事が息を殺して灰皿を差し出す。男が指を動かす。灰が二つに割れ、中から小さな旗が落ちた。張り込んでいた奇術師が「今、拍手のところです」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "ongoing-motion",
+      "ice-clinks-in-glass"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "bouncing-accessories",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "驚き",
+      "眼鏡",
+      "帽子"
+    ],
+    "title": "驚いた本人は座ったまま、眼鏡や帽子だけが顔から飛び上がる",
+    "summary": "目を見開くのと同時に丸眼鏡が前へ飛び出し、頭の上では帽子が浮く。本人が息をのんでいる間に小物がそれぞれ元の位置へ戻り、眼鏡だけ少し鼻先にずれて落ち着く。",
+    "pattern": [
+      "顔は正面を向いたまま",
+      "身につけていた物が離れる",
+      "遅れて元の位置へ収まる"
+    ],
+    "fiction_function": "姿勢を崩さない紳士やいつも目の見えない人でも、どれくらいびっくりしたかが輪郭の外に出る。二度驚けば一度目の落下に追いつける。",
+    "reality_gap": "帽子を飛ばすほど動いたはずの頭が、着地点で律儀に待っている。物の重さより顔に戻る拍子が優先される。",
+    "medium_reason": "飛び上がる高さと戻ってくる順で同じ顔にも驚きの大小をつけられる。",
+    "intentional_use": "人前では平静な顔のまま、少し下がった眼鏡を直す指が二度空を切る。",
+    "realistic_alternative": "顔を上げた拍子にずれた眼鏡を押し上げる。",
+    "comedy_flip": "衝撃の発表に観客全員の帽子が跳ねる。着地を待たず全員が一席ずつ詰めた。司会が封筒を持ち直す。「すみません、同じ発表をもう一度しますので今度は右へ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "facial-features-leap-out-for-emotion",
+      "surprised-finger-pose"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "chair-flip",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "驚き",
+      "椅子",
+      "足"
+    ],
+    "title": "椅子ごと後ろにひっくり返り、机の向こうから靴底だけが出る",
+    "summary": "大きな机の奥でふんぞり返っていた人物が、報告の最後の一言で椅子もろとも消える。入れ替わりに両足が高く上がり、机の上の電話だけがまだ相手の声を流している。",
+    "pattern": [
+      "椅子に深く腰かける",
+      "上半身が机の下へ消える",
+      "顔の位置に靴が出る"
+    ],
+    "fiction_function": "さっきまで机が大きいほど偉そうに見えた人が、その同じ机にすっぽり隠れる。誰に駆け寄ってもらえるかで普段の扱いまでわかる。",
+    "reality_gap": "本当に転倒すれば周りはまず様子を確かめる。靴がぴんと並び、下から会話が続くことで心配を笑いへ戻せる。",
+    "medium_reason": "正面の構図を変えず、何が倒れたかは豪快な音に任せられる。",
+    "intentional_use": "一度沈んだ人が次の報告に備えて椅子を片づけてから顔を出す。",
+    "realistic_alternative": "身を引いた拍子に椅子の脚が鳴り、机に手をつく。",
+    "comedy_flip": "社長がひっくり返り、両足が出る。秘書が内線を取る。「はい、今ちょうど靴底まで見えます。二十六半です」。毎年迷っていた誕生日の贈り物が決まった。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "collective-face-fault",
+      "wide-shot-before-disaster"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "jaw-hand-close",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "驚き",
+      "顎",
+      "無言"
+    ],
+    "title": "開いた口が自分では閉じず、隣の人が顎を押し上げてやる",
+    "summary": "驚きで下顎ががくんと落ちる。ひどい時には床まで届く。話はもう先へ進んでいるのに開いたままの口を、横の人物が本題を話しながら片手でぱたんと閉じてくれる。",
+    "pattern": [
+      "顎が落ちる",
+      "用が済んでも戻らない",
+      "隣から閉める手が出る"
+    ],
+    "fiction_function": "見慣れた側と初めて見た側を横並びにできる。助ける手が慣れたものなら、ここへ来るたび同じことをする仲だと伝わる。",
+    "reality_gap": "驚きが解けるのを待たずに、開いた戸を閉めるように顔の形だけ直せる。目を見開いたままにしておけば、まだ納得していない。",
+    "medium_reason": "口を閉じる小さな音が次の説明の句読点になる。",
+    "intentional_use": "二度目は本人が隣の手を借りずに自分で顎を持ち上げる。",
+    "realistic_alternative": "「口、開いてるよ」と声をかけられて我に返る。",
+    "comedy_flip": "案内人が観光客の顎を順に閉めて回る。最後の一人を閉めたところで最初の一人がまた開く。振り向くと、さっきは裏を向いていた巨大な石像がこっちを見ている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "facial-features-leap-out-for-emotion",
+      "bouncing-accessories"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "frozen-blink",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "硬直",
+      "瞬き",
+      "確認"
+    ],
+    "title": "固まった人の目の前で手を振ると、瞬きだけが二回返ってくる",
+    "summary": "知らせを聞いた途端、相づちの途中の笑顔で止まる。「おーい」と顔の前を手のひらが往復する。目がぱち、ぱち、と動き、また同じ笑顔に戻る。",
+    "pattern": [
+      "返事が途切れる",
+      "誰かが視界を横切る",
+      "まぶただけが動く"
+    ],
+    "fiction_function": "聞こえてはいるのに返事がまだ用意できない。周りが先に反応を確かめ始めることで、止まっている時間の長さも無理なく見せられる。",
+    "reality_gap": "まばたきは普段意識されないほど小さい。ほかの動きを隅々まで止めて、その二回だけに返答の役を持たせている。",
+    "medium_reason": "アニメでは止め絵に手だけ動かし、最後に目を動かすと、どちらが止まっていたかがはっきりする。",
+    "intentional_use": "質問が変わった途端、振られた指を目だけが追い始める。",
+    "realistic_alternative": "呼ばれて半端なところからさっきの返事を続ける。",
+    "comedy_flip": "「聞こえたら二回まばたきして」。ぱち、ぱち。「じゃあこのまま結婚の話進めるよ？」。目が閉じたまま戻ってこない。母が耳元で「式代は出すよ」。片目だけが開く。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "shock-cracks-stone-statue",
+      "jaw-hand-close"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "delayed-echo",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "驚き",
+      "復唱",
+      "時間差"
+    ],
+    "title": "「そうかそうか、結婚するのか。……結婚！？」と、一度祝えるところまで聞き取ってから驚く",
+    "summary": "新聞を読みながら「よかったじゃないか。式はいつだ」と父が答える。娘が日取りを言い始めたあたりで新聞が下がり、「けっ、結婚！？」。さっき自分で口にした単語を聞き直す。",
+    "pattern": [
+      "普通に返事をする",
+      "会話が一つ先へ進む",
+      "驚きが前の単語へ戻る"
+    ],
+    "fiction_function": "あまりに落ち着いた返答で、言い出せずにいた側を一度安心させられる。返答が内容にぴったり合っていたほど、どこまでわかっていたのかがおかしい。",
+    "reality_gap": "上の空で聞き流すならともかく、日取りまで尋ねた人が一番手前の言葉に驚き直す。二度目に強く読む語で本人の引っかかりも選べる。",
+    "medium_reason": "間に相手の台詞を少しだけ挟めば、遅れた声がその出だしを食う。",
+    "intentional_use": "相手の名前の方を繰り返し、交際相手には心当たりがあったと知らせる。",
+    "realistic_alternative": "「うん……ごめん、今、結婚って言った？」",
+    "comedy_flip": "「そうかそうか、結婚か」。式も披露宴も滞りなく終え、花嫁の父の挨拶。「小さかった娘が今日、結婚……結婚！？」。母が席を立つ。「すみません、この人、今日ずっと段取りの方に気を取られてまして」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "repeated-syllable-fictional-stammer",
+      "reaction-wave"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "double-take-reverse",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "二度見",
+      "通行人",
+      "怪異"
+    ],
+    "title": "あり得ない光景を一度通り過ぎ、歩いた道をそのまま後ろ向きに戻ってくる",
+    "summary": "配達員が廊下を横切る。半開きの扉から人魚が手を振り、配達員も手を振り返す。端まで消えたはずの制服が、同じ速さで今度は後ろ向きに画面へ入ってくる。",
+    "pattern": [
+      "通りすがりに反応する",
+      "いったん画面から消える",
+      "逆向きに同じ位置まで戻る"
+    ],
+    "fiction_function": "見た人がいない数秒を使って、こちらが先に異常に気づける。見慣れた住人だと思った人が戻ってくれば、この世界でも珍しい光景だとわかる。",
+    "reality_gap": "気になって立ち止まるよりも、歩調をそろえて巻き戻すように戻る動きに、理解が追いつくまでの距離が表れている。",
+    "medium_reason": "カメラを動かさず、扉と通行人の通り道を残しておくと戻りを待てる。",
+    "intentional_use": "二度目には普通の部屋に戻っていて、最初に手を振ったのが誰かだけ残す。",
+    "realistic_alternative": "角まで歩いてから、首を伸ばして覗き直す。",
+    "comedy_flip": "人魚に手を振った配達員が後ろ向きに戻ってくる。水槽の中でも人魚が尾からすっと戻ってくる。二人とも隣を見ている。廊下の奥を、たった今配達した荷物が自分で歩いて帰っていく。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "rubbing-eyes-before-looking-again",
+      "delayed-echo"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "dream-pinch",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "夢",
+      "確認",
+      "頬"
+    ],
+    "title": "夢かどうか確かめるのに、自分の頬をつねる人と隣の人をつねる人がいる",
+    "summary": "当選番号が全部合っている。黙って頬をつねって「痛い。夢じゃない」。隣から「痛え！」と怒鳴られても、つねった本人が同じように安心することがある。",
+    "pattern": [
+      "望みが突然かなう",
+      "痛みを確かめる",
+      "本当だと喜び直す"
+    ],
+    "fiction_function": "夢であってほしくないほど嬉しい気持ちを、喜び出すのを一度ためらう仕草で見せる。誰の頬へ手が伸びるかで、その場の二人の力関係まで出せる。",
+    "reality_gap": "他人が痛がったことで自分が夢を見ていないと納得するには、少々気持ちが先走っている。",
+    "medium_reason": "番号、つまむ指、横に伸びる頬と寄っていけば、引くまで誰の顔かを伏せられる。",
+    "intentional_use": "夢の中で何度も同じ幸せを見た人が、今日は確かめるのをやめる。",
+    "realistic_alternative": "券を裏返し、抽選日と組番号を一緒に確かめ直す。",
+    "comedy_flip": "隣の頬をつねる。「痛い！」「よかった、夢じゃない」。隣がふっと消える。布団の中で頬を押さえて起きたのはつねられた方。夢に残された男が慌てて自分の頬をつねり始める。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "enter-a-dream-to-rescue-the-sleeper",
+      "pull-cheeks-for-disguise"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "hey-kid-bouzu",
+    "category": "language",
+    "real_world_status": "rare",
+    "tags": [
+      "呼びかけ",
+      "悪漢",
+      "時代"
+    ],
+    "title": "「おい、坊主」と呼び止める。絡んでくる悪漢も、指を鳴らしながら「坊主」",
+    "summary": "道端で子どもに声をかける大人の第一声が「おい、坊主」。仲間の前に立ちはだかった主人公に、拳の関節を鳴らしながら歩み寄る悪漢も「どうした、坊主。迷子か？」と声をかける。",
+    "pattern": [
+      "年下の相手を見つける",
+      "名前を尋ねる前に坊主と呼ぶ",
+      "続く言葉で人懐っこさにも威圧にもなる"
+    ],
+    "fiction_function": "呼び止めるだけで、年上の側から気安く距離を詰められる。とりわけ悪漢には、正面から立ち向かってきた相手をまだ対等に扱っていないことまで一言で伝えられる。",
+    "reality_gap": "今の街角で知らない子を呼ぶなら「おーい、そこの子」「君、ちょっと」くらいで用が足りる。作品で耳にする機会が多いと、現代の大人を描く時にも、いつどこで実際に聞いたか思い出せないほど自然に「坊主」が出てくる。",
+    "medium_reason": "背中から声だけかけても、振り返った子の目線の高さにどんな大人が現れるか想像させられる。",
+    "intentional_use": "初対面で「坊主」と呼んだ悪漢が、負けてから同じ場所で初めて名前を聞く。",
+    "realistic_alternative": "「おい、そこの！　落としたぞ」「君、そこ通してくれる？」",
+    "comedy_flip": "「おい、坊主」。指の関節を鳴らしながら男が迫る。少年が背後を振り返る。男もちらっとそちらを見る。「……いや、今日はお前」。昨日の一件で味をしめた少年の後ろから、助けに入る気満々の住職が静かに引き下がる。",
+    "notes": "「坊主」がその子のいつもの呼び名として定着している間柄は別。ここで目を引くのは、現代が舞台でも見ず知らずの少年への第一声に選ばれるところ。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "hey-young-man",
+      "kowappa-mega",
+      "joint-crack-prelude"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "nodding-no-idea",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "理解",
+      "説明",
+      "相づち"
+    ],
+    "title": "最後まで「なるほど」と頷いていた人ほど、いい笑顔で「さっぱりわからん！」",
+    "summary": "作戦図の前で誰より熱心に頷く一人。説明役も手応えを感じて「じゃあ今のところ、みんなに説明してやってくれ」。胸を張って立ち上がり、さっきと同じ調子で「全然わからん！」と言い切る。",
+    "pattern": [
+      "難しい話を聞く",
+      "相づちで理解したように見せる",
+      "最初からわからなかったと明かす"
+    ],
+    "fiction_function": "長い解説のどこで置いていかれたか言い出しにくい観客に、聞き直してくれる仲間ができる。「要するに逃げろ」と縮めた途端に「最初からそう言え」と立場も逆転する。",
+    "reality_gap": "聞いている合図と理解した合図は紛らわしい。そこへ自信満々の立ち姿まで足して、わからないことだけは確信していると見せる。",
+    "medium_reason": "一度も表情を変えず、最後の一語だけ大きくすると期待が裏返る。",
+    "intentional_use": "一番簡単な言葉に置き換えた人だけが、作戦の穴を見つける。",
+    "realistic_alternative": "図の途中を指して「ごめん、ここからもう一回」。",
+    "comedy_flip": "「さっぱりわからん！」。講師が笑顔で手を握る。「おめでとう。ここまでが人類の成果です」。後ろの幕が落ちる。世界中の研究者が全員同じ顔で頷いている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "steam-or-smoke-from-head",
+      "delayed-echo"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "reaction-wave",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "時間差",
+      "集団",
+      "理解"
+    ],
+    "title": "驚きが隣へ順番に伝わり、最後の一人だけ話が終わってから「えっ！？」",
+    "summary": "全員が同じ話を聞いたはずなのに、端の一人から順に顔が上がっていく。最後の一人だけは平然と食事を続け、次の議題に入ったころ、最初の話で箸を止める。",
+    "pattern": [
+      "一度に知らせる",
+      "理解が列を横切る",
+      "一人だけ前の話に戻る"
+    ],
+    "fiction_function": "同じ情報をどう結びつけたかの差が、反応までの時間になる。最後の一人を冷静な人物とも鈍い人物とも取れる数秒がある。",
+    "reality_gap": "順番が理解力の順と席順にきれいに重なる。間に一人だけ空白ができると、そこが気になって次の話が耳に入りにくい。",
+    "medium_reason": "顔を順に切り替えるほか、一枚の横長の画で伝播する速さを見せられる。",
+    "intentional_use": "遅いと思われた一人だけが、さらに一つ先の意味に驚いている。",
+    "realistic_alternative": "一人が聞き返したのをきっかけに周りも話し始める。",
+    "comedy_flip": "「えっ！？」。ようやく最後の一人に届いた。「待って、じゃあ俺たち全員クビ？」。端から逆向きにもう一度「えっ！？」が戻ってくる。最初に驚いた社長が一番遅く自分の席を確かめる。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "audible-listeners",
+      "delayed-echo"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "counting-in-food",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "数字",
+      "食いしん坊",
+      "換算"
+    ],
+    "title": "大金の桁には反応しないのに、好物が何個買えるかに直すと腰を抜かす",
+    "summary": "賞金額を聞いても指を折るばかりの仲間に、隣から「いつものコロッケなら一日三個、一生食べても余るぞ」。途端に椅子を蹴って立ち上がる。",
+    "pattern": [
+      "大きな数が通じない",
+      "一人専用の単位に直す",
+      "急に重大さが伝わる"
+    ],
+    "fiction_function": "数字に疎い人の紹介と、それでも何には目がないかを一往復で済ませられる。すぐ換算できる友人の方にも、これまで何度も説明してきた気配がある。",
+    "reality_gap": "元の金額がわからない人に何百万個と返しても、やはり大きな数。毎日食べていつまで続くかまで小さくすると驚く理由が届く。",
+    "medium_reason": "一人分の空想に食卓をずらりと並べ、最後が地平線に消えるところまで見せられる。",
+    "intentional_use": "いつもの単位を出しても喜ばず、初めて仲間全員の取り分を尋ねる。",
+    "realistic_alternative": "「今の家賃なら何年払える？」と計算を頼む。",
+    "comedy_flip": "「肉まん百万個分だぞ」。男が崩れ落ちる。「そんなにすごいか」「今朝の依頼、五個で受けてきた」。後ろに控えた王様が、そっと残りの肉まんをマントに隠す。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "floating-nose-first-after-food-aroma",
+      "count-the-zeroes"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "smile-repeat",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "怒り",
+      "笑顔",
+      "聞き返し"
+    ],
+    "title": "本気で怒った人ほどにっこり笑って「もう一回言ってみて？」",
+    "summary": "悪口の途中で背後から声がかかる。振り向くと、呼びかけも笑顔も普段よりずっと優しい。「今のところ、もう一回言ってくれる？」。周りはもう一歩ずつ席を離れている。",
+    "pattern": [
+      "聞かれてしまう",
+      "笑顔で繰り返しを頼まれる",
+      "全員が聞こえていたと悟る"
+    ],
+    "fiction_function": "聞き取れなかったのか、本人の顔を見てもう一度言う度胸があるかを問われているのか。答える側に撤回の機会を一度だけ作れる。",
+    "reality_gap": "ここまで笑顔を整えて言い直しを待つのは手の込んだ怒り方。周りが先に逃げれば、この人の怒り方を皆が知っていると伝わる。",
+    "medium_reason": "声量を落とすほど、それまでの笑い声が急に途切れるのがよく聞こえる。",
+    "intentional_use": "本当に聞こえなかった回にも周りが逃げ出し、本人が普段の印象を知る。",
+    "realistic_alternative": "「今の、私のこと？」と話の途中で遮る。",
+    "comedy_flip": "「もう一回言ってみて？」。青ざめた本人が必死で言い換えるたび、後ろのスマートスピーカーが「先ほどの音声を再生します」。三度目には怒っていた方も一緒に電源コードを探す。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "emotion-symbols-on-face",
+      "anger-behind-smile"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "anger-behind-smile",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "怒り",
+      "般若",
+      "威圧"
+    ],
+    "title": "笑顔の人の背後にだけ般若が現れ、本人より先に髪が怒り出す",
+    "summary": "口元は笑ったままなのに、ゆっくり髪が浮き始め、背後に角の生えた大きな顔が重なる。本人が静かに一歩進むと、さっきまで争っていた敵味方が同じ側へ避難する。",
+    "pattern": [
+      "笑顔を崩さない",
+      "輪郭の外が変わり始める",
+      "敵味方が揃って退く"
+    ],
+    "fiction_function": "当人が守りたい上品さと周囲が受け取った怖さを同時に見せられる。敵まで逃げると、いま一番触れてはいけない人が入れ替わったとわかる。",
+    "reality_gap": "背後の顔が誰の目に映っているのかで話が変わる。魔物が実在する世界なら、本当に何かを呼び出した場面とも読める。",
+    "medium_reason": "手前の小さな笑顔と奥の大きな怒り顔を、ひとつの輪郭に重ねられる。",
+    "intentional_use": "怒らせた人の目からだけ見えていたと、部屋に入ってきた人の視点で明かす。",
+    "realistic_alternative": "声が静かになり、事情を知る人だけが急いで席を立つ。",
+    "comedy_flip": "全員が悲鳴を上げて逃げる。背後の鬼も振り向いて走り出した。「お前はこっちだろ！」。鬼が首を振る。「私が出るのはまだ話が通じる時です」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "emotion-symbols-on-face",
+      "smile-repeat"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "matched-backstep",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怒り",
+      "距離",
+      "後ずさり"
+    ],
+    "title": "怒った人が一歩詰めるたび、弁解する人も一歩下がって二人の距離が変わらない",
+    "summary": "拳の関節をひとつずつ鳴らして近づく。相手は「話せばわかる」と両手を広げ、同じ歩幅で後退する。二人とも画面の中では同じ位置にいるのに、壁の模様だけが横に流れていく。",
+    "pattern": [
+      "怒った側が前に出る",
+      "同じ間隔で後ろへ逃げる",
+      "最後は壁に背中がつく"
+    ],
+    "fiction_function": "どこで言い訳が尽きるかを、部屋の残りの長さに置き換えられる。壁際に何があるかを先に見せれば、本人より少し早く終点に気づける。",
+    "reality_gap": "後ろを見もせずに同じ歩調で下がり続けるには、よほど息が合っている。押す側も一歩で追いつける距離を保ってくれる。",
+    "medium_reason": "横移動の画で声と足音の拍子を揃え、壁に当たる一音で止められる。",
+    "intentional_use": "普段は下がる人物が今日は一歩も動かず、怒っていた側が思わず足を止める。",
+    "realistic_alternative": "机を間に入れて「ちょっと待って」と距離を取る。",
+    "comedy_flip": "追い詰めるたびに壁が後ろへ遠ざかる。横を見ると、宴会場の係が隣の間の仕切りを外している。「お客様、ここから先は延長になります」。下がる男が間髪入れずに「取ってください！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "joint-crack-prelude",
+      "smile-repeat"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "desk-strike",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怒り",
+      "机",
+      "強がり"
+    ],
+    "title": "机を叩いた迫力は天板の上、痛かった手はすぐ机の下へ隠す",
+    "summary": "「もう我慢ならん！」。書類が舞い、湯飲みが跳ね、全員が背筋を伸ばす。怒鳴った本人はそのまま話し続けているが、机の下では真っ赤な手をしきりに振っている。",
+    "pattern": [
+      "大きな音で場を制する",
+      "顔は怖いまま",
+      "手だけが痛みに耐えかねる"
+    ],
+    "fiction_function": "声の通る上司と、思い切り叩きすぎた一人の人間を同時に描ける。威厳がいつ崩れるか、気づいた部下が黙っていられるかに見どころが移る。",
+    "reality_gap": "聞いている人からは手元が見えない大きな机ほど、相手を威圧するのにも痛みを隠すのにも都合がいい。",
+    "medium_reason": "低い視点に替えても叱る声を同じ調子で続けると、上下で別の芝居になる。",
+    "intentional_use": "一番叱られた部下が会議の後、何も聞かずに冷えた缶を置いていく。",
+    "realistic_alternative": "思わず手を引っ込め、少し声の勢いが落ちる。",
+    "comedy_flip": "机の下で手を振った途端、部下が一斉に立ち上がって退出した。秘書が小声で教える。「前の社長の、取引先に悟られず会議を打ち切る合図です」。翌週から社長は痛くない方の手でも振る。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "pain-behind-a-confident-smile",
+      "punch-hurts-puncher"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "angry-return",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "退場",
+      "忘れ物",
+      "扉"
+    ],
+    "title": "怒って扉を叩き閉めた人が、忘れ物を取りに戻ってもう一度怒って出ていく",
+    "summary": "「二度と来るか！」。壁の額が傾くほどの音がしたあと、さっきの扉が細く開く。小声で「……鞄」。取っ手に手をかけ直したところで眉が元の角度に戻り、また大きな音がする。",
+    "pattern": [
+      "決別を宣言する",
+      "用事だけが部屋に残る",
+      "退場をもう一度やり直す"
+    ],
+    "fiction_function": "勢いで言い切った言葉が、日用品ひとつに負ける。取りに来た数秒の気まずさから、さっきの怒りをどこまで本気にしていいかも見えてくる。",
+    "reality_gap": "忘れ物に気づくことはある。わざわざ同じ場所で同じ勢いを作り直すので、本人が別れ際の格好を気にしていたとわかる。",
+    "medium_reason": "一度目と二度目を同じ画角にして、額の傾きまで続きに使える。",
+    "intentional_use": "相手が鞄を持って玄関で待っていたため、勢いを取り戻せず仲直りする。",
+    "realistic_alternative": "携帯で一言頼み、後日送ってもらう。",
+    "comedy_flip": "二度目の音で額がまっすぐに戻った。扉がまた少し開く。「ほら、だから二回で直るって言っただろ」。額の裏から修理業者が顔を出す。「ご主人、あと隣の部屋もお願いします」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "akanbe-after-turn",
+      "desk-strike"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "cheek-ear-tow",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怒り",
+      "耳",
+      "連行"
+    ],
+    "title": "言うことを聞かない大男も、耳をつままれると腰を曲げてついていく",
+    "summary": "大勢を相手に一歩も引かなかった男が、奥から出てきた小柄な人に片耳をつままれる。「ちょっとこっちへ来なさい」。文句を言いながらも、耳の高さに合わせて小走りで退場する。",
+    "pattern": [
+      "誰も止められない",
+      "小さな手が耳を取る",
+      "身体の方が追いかけていく"
+    ],
+    "fiction_function": "力で止められない人が誰には頭が上がらないか、腰の低さで見せられる。連れていく人が前しか見ていないほど、いつものことらしい。",
+    "reality_gap": "あれだけ動ける人なら手を外せそうに見える。ついていく本人にも、この人には逆らわないという了解がある。",
+    "medium_reason": "長く伸びた耳や、文句を言う両頬をつまんで声まで変える描き方もできる。",
+    "intentional_use": "最後の一歩で手が離れても、同じ高さのまま戸口まで歩かせる。",
+    "realistic_alternative": "名前を呼ばれただけで、言いかけた文句をのみ込んで戻る。",
+    "comedy_flip": "「こっち来なさい！」。耳を引かれて小走りの大男を追い、警官隊が商店街を抜ける。そのまま交番に入ると、母親が耳を差し出す。「引き継ぎ、どなた？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "handprint-on-cheek",
+      "short-reach"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "short-reach",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "体格差",
+      "喧嘩",
+      "空振り"
+    ],
+    "title": "額に片手を当てられただけで、小さい方の拳が何発振っても届かない",
+    "summary": "怒って突進した小柄な人物を、背の高い相手が腕一本で受け止める。押さえられた頭の下で両腕が交互に回る。相手は空いた手で本のページまでめくっている。",
+    "pattern": [
+      "勢いよく突進する",
+      "頭だけ定位置に留まる",
+      "両手が同じ所を何度も空振りする"
+    ],
+    "fiction_function": "体格の差と、二人の本気の度合いの差を同じ長さの腕で測れる。殴り返さず相手の気が済むのを待てる関係も伝わる。",
+    "reality_gap": "横へ回ることも、目の前の腕をつかむこともせず、律儀に一番届かない正面で振り続けるところがおかしい。",
+    "medium_reason": "横顔で拳と胴の数センチの隙間を残せば、何度繰り返しても当たらないと見ていられる。",
+    "intentional_use": "積年の再戦で最初の一発がぎりぎり届き、押さえていた方が成長を喜ぶ。",
+    "realistic_alternative": "肩を押さえられた人が身をずらし、横へ抜けようとする。",
+    "comedy_flip": "額を押さえたまま達人が目を閉じる。「百年早い」。弟子が腕を止める。拍手。達人の胴着の袖だけが綺麗にまくり上げられ、手首の重りが二つとも外されている。落ちる音で道場が揺れた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "friendly-pat-sinks-feet",
+      "punch-hurts-puncher"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "projectiles-run-out",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怒り",
+      "投げる",
+      "室内"
+    ],
+    "title": "怒って物を投げ続け、手元が空になると次に何を投げるか冷静に選ぶ",
+    "summary": "枕、雑誌、クッションが次々に飛んでくる。伸ばした手が空を切ると、怒鳴り声も止まる。一度持ち上げた高価な花瓶をそっと戻し、また柔らかいものを探し始める。",
+    "pattern": [
+      "周囲の物が飛ぶ",
+      "弾切れで手が止まる",
+      "品定めが済むと怒りが再開する"
+    ],
+    "fiction_function": "我を忘れたように見える人にも、壊したくない物や傷つけたくない相手がいる。持ち替えた一瞬だけ元の暮らしが顔を出す。",
+    "reality_gap": "投げる前から手の届く範囲に手頃な品が揃っている。途中で選ぶ時間を取ると、怒り方にもその人の生活感が出る。",
+    "medium_reason": "同じ間隔で画面を横切る物が一度途切れると、隠れた側と一緒に顔を出したくなる。",
+    "intentional_use": "唯一手に残した物が相手にもらった贈り物だと気づく。",
+    "realistic_alternative": "掴んだクッションを膝に押しつけたまま言葉を探す。",
+    "comedy_flip": "物音が止んだ。ソファの陰から手が伸び、さっきの枕がそっと返ってくる。「ありがとう！」。また飛ぶ。二人の子が窓の外から友達に説明する。「あれで今、六十往復。仲直りの新記録」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "angry-return",
+      "wide-shot-before-disaster"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "stomach-truce",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "怒り",
+      "空腹",
+      "仲直り"
+    ],
+    "title": "怒って口をきかない人の代わりに、お腹が食事の誘いに返事をする",
+    "summary": "「いらない！」と背を向け、何を言われても答えない。「じゃあ、この焼きたての分も食べちゃうよ」。ちょうど返事の入る間に、長々とお腹が鳴る。",
+    "pattern": [
+      "口では拒む",
+      "好物を一つだけ挙げられる",
+      "身体の返事で交渉が再開する"
+    ],
+    "fiction_function": "先に折れるのが悔しい二人に、どちらからともなく席につくきっかけを作れる。謝ることと一緒に食べることを別々に進められる。",
+    "reality_gap": "空腹の音は出ても、質問を聞き分けているように好物の名前で鳴るのは出来すぎている。",
+    "medium_reason": "鳴り終わるまで差し出した箸を引っ込めずに待てば、一人分の台詞として扱える。",
+    "intentional_use": "二人で食べ終わったところで、元の怒りの話をちゃんと再開する。",
+    "realistic_alternative": "皿を置いたまま離れ、後で空になっているのを見つける。",
+    "comedy_flip": "「餃子食べる？」ぐう。「三つ？」ぐう。「六つ？」ぐうう。「いつまで怒ってるの？」。無音。台所で母がメモを破る。「都合の悪いところだけ黙秘するの、本人と一緒ね」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "stomach-growls-while-hiding",
+      "floating-nose-first-after-food-aroma"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "shoulder-warning",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "恐怖",
+      "背後",
+      "合図"
+    ],
+    "title": "背後に怪物がいると、見えている人は声が出ず、隣の肩だけを猛烈に叩く",
+    "summary": "自慢話に夢中の男の肩を、仲間が無言でとんとん叩く。払われれば回数が増え、最後は震える指が肩越しを指す。舌打ちした男の首が、そこから急にゆっくり回り始める。",
+    "pattern": [
+      "片方だけが気づく",
+      "警告が邪魔扱いされる",
+      "振り向く速度で恐怖が伝染する"
+    ],
+    "fiction_function": "肩を叩く速さと自慢話ののんびりした調子を並べて待たせられる。相手の顔だけで怖さが伝わった瞬間、観客の関心も背後へ移る。",
+    "reality_gap": "名前を一声呼ぶ方が早そうなのに、肩だけに頼り続ける。声を出したくない事情があれば、喋り続ける相手の方が余計に怖い。",
+    "medium_reason": "叩く指だけ残して怪物を枠外に置けば、振り向くまで大きさも正体も隠せる。",
+    "intentional_use": "いつもなら払う手が、仲間の爪が食い込んだところでぴたりと止まる。",
+    "realistic_alternative": "話を遮って相手の袖を引き、出口へ目をやる。",
+    "comedy_flip": "「わかったわかった」。男が叩く手を握る。まだ叩かれる。もう一方も握る。まだ叩かれる。二人で目を合わせ、ゆっくり振り返る。怪物が三本目の手で自分の背後を指している。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "overheard-from-first-line",
+      "whose-hand-in-the-dark"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "monster-manners",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怪物",
+      "挨拶",
+      "逃走"
+    ],
+    "title": "怪物を足元から見上げて目が合うと、いったん挨拶を済ませてから逃げる",
+    "summary": "行く手を塞ぐ足を避けようとして、顔がどこにあるのか見上げていく。牙の間から低い唸り声がする。男は帽子を取って一礼し、帽子を戻した途端に絶叫して走り出す。",
+    "pattern": [
+      "足から顔へ見上げる",
+      "普段の礼儀で一往復する",
+      "向きを変えて悲鳴が出る"
+    ],
+    "fiction_function": "恐怖が追いつく直前に、育ちや職業が真っ先に出る。怪物の方まで会釈を返すと、追われる前に一瞬だけ妙にいい関係になる。",
+    "reality_gap": "危険を理解した後にも挨拶が最後まで滑らかに出る。逃げるために刺激しないよう振る舞う場合とは、走り出した瞬間の慌て方が違う。",
+    "medium_reason": "首が上がるにつれて帽子のつばから顔を少しずつ見せられる。",
+    "intentional_use": "毎回返ってきた挨拶が今日は返らず、同じ姿の別の個体と知る。",
+    "realistic_alternative": "視線を外せずに一歩下がり、仲間の腕を引く。",
+    "comedy_flip": "宅配員が怪物に深々と頭を下げて猛然と逃げる。地響きを立てて追いついた怪物が、細い爪で端末を差し出した。震える画面に「お客様のサインをもらい忘れています」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "delayed-echo",
+      "shoulder-warning"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "close-reopen-monster",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "怪物",
+      "扉",
+      "二度見"
+    ],
+    "title": "開けた先に怪物がいると、静かに閉めて少し考え、同じ扉をもう一度開ける",
+    "summary": "勢いよく開けた扉のすぐ向こうに牙が並ぶ。音を立てないように扉を戻し、取っ手から手を離さずに小首をかしげる。もう数センチ開ける。今度はその隙間に目がある。",
+    "pattern": [
+      "開けた勢いが消える",
+      "扉一枚で日常に戻る",
+      "確認のためにまた境目を開く"
+    ],
+    "fiction_function": "一度目は不意打ち、二度目は開ける人と一緒に中身を予想できる。閉めていた数秒に向こうも動いたのかが小さな謎になる。",
+    "reality_gap": "怪物が扉を押し返してこないため、こちらの判断で恐怖を止めたり再開したりできる。",
+    "medium_reason": "開け閉めのたびに同じ構図が使え、目までの距離だけで二度目を変えられる。",
+    "intentional_use": "二度目には何もいない。安心した手が握っている取っ手の形だけがさっきと違う。",
+    "realistic_alternative": "扉を押さえたまま後ろの人に別の出口を探してもらう。",
+    "comedy_flip": "二度目は向こうの怪物がそっと開け、こちらを見てそっと閉めた。両側で小さく「見た？」。三度目に開いたとき、双方が一番背の高い仲間を先頭に並び替えている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "double-take-reverse",
+      "creaking-mansion-door"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "panic-princess",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "恐怖",
+      "体格差",
+      "抱擁"
+    ],
+    "title": "悲鳴を上げた大男が、小柄な仲間の腕にお姫様抱っこで収まる",
+    "summary": "物陰で音がした瞬間、二人が視界から消える。次に見えるのは小さな仲間の首に両腕を回し、膝を揃えて抱えられた巨漢。二人は恐る恐る互いの顔と足元を見比べる。",
+    "pattern": [
+      "守る側に見えた人が跳ぶ",
+      "小さい方が受け止める",
+      "姿勢に気づくのは二人とも後になる"
+    ],
+    "fiction_function": "怖い時にどちらを頼るかと、誰にそれを支える力があるかが一度に逆転する。抱き合っていた相手に気づき、二人そろって悲鳴を上げ直す型もある。",
+    "reality_gap": "跳ぶ方も受ける方も打ち合わせたように完璧な姿勢を取る。安心した途端に重さを思い出すところまでがひと続きになる。",
+    "medium_reason": "上半身だけでは誰が誰を抱いたかわからず、引いた画で脚の持ち主を明かせる。",
+    "intentional_use": "細い腕がいつまでも揺れないことを、後に明かす怪力の最初の手がかりにする。",
+    "realistic_alternative": "隣の人の鞄にしがみつき、二人でよろける。",
+    "comedy_flip": "「降りろ、重い！」。男が降りると足元にまた虫が出た。軽々と抱き直す。「ちょっと待って」。引っ越し屋が部屋の端に虫を置き、反対側のピアノを指さす。「次、こっちで試してくれる？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "brave-behind-a-strong-ally",
+      "short-reach"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "retreat-through-line",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "怖がり",
+      "隊列",
+      "探検"
+    ],
+    "title": "「俺についてこい」と先頭に立った人が、角を一つ曲がるごとに列の後ろへ下がる",
+    "summary": "懐中電灯を掲げて胸を張り、一番に暗い屋敷へ入っていく。次の廊下では二番目の人の肩越しに指示を出し、階段を上るころには最後尾で前の服を両手で引っ張っている。",
+    "pattern": [
+      "先頭を買って出る",
+      "場面ごとに一人ぶん下がる",
+      "声だけは隊長のまま残る"
+    ],
+    "fiction_function": "強がりが剥がれる過程を台詞に頼らず、並び順で測れる。最後尾も危ないとわかれば、今度はどこを安全だと思うかに関心が移る。",
+    "reality_gap": "狭い通路でどうやって何人にも先を譲ったのか、その気まずいやり取りごと省かれるところが軽快。",
+    "medium_reason": "同じ横並びの構図で場所だけ変えれば、動かした一人に目がいく。",
+    "intentional_use": "無言で最後尾へ移っていたのは、後ろからついてくる足音に一人だけ気づいたから。",
+    "realistic_alternative": "「そっちの壁を照らして」と頼んで並んで進む。",
+    "comedy_flip": "ついに最後尾まで来た隊長が安心して胸を張る。「行き止まりです！」「よし、全員そのまま回れ右！」。口を閉じるのが一瞬遅かった。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "split-up-in-horror",
+      "brave-behind-a-strong-ally"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "rattling-fear",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "恐怖",
+      "音",
+      "隠れ場所"
+    ],
+    "title": "隠れている全員が黙ると、怖がりの歯と膝だけがカタカタ鳴り続ける",
+    "summary": "足音が扉の向こうで止まる。小刻みな硬い音をたどると、仲間の膝が交互にぶつかっている。両手で押さえると今度は口元から同じ拍子が聞こえ始める。",
+    "pattern": [
+      "部屋が静まる",
+      "音源を探す",
+      "一か所止めても別の場所が鳴る"
+    ],
+    "fiction_function": "怖がりが怖がるほど全員の危険が増す。黙れと言われる前から本人が一番止めたいと思っているので、隣の人も一緒に手を貸すしかない。",
+    "reality_gap": "震えを離れた所からもわかる音量と規則正しさに誇張している。何かの機械音に聞こえるところから始めることもできる。",
+    "medium_reason": "暗い画でも、音のする場所を口から膝へ移して探す手を追わせられる。",
+    "intentional_use": "音が急にやんだことで、さっきまで袖をつかんでいた仲間がいないと知る。",
+    "realistic_alternative": "震える鍵束をそっと布で包む。",
+    "comedy_flip": "見張りが耳を澄ませる。奥でカタカタ、カタカタ。壁を同じ調子で叩き返した。「助かった、交代の合図だ」。翌日から隊長が怖がりにだけ今夜の怪談と時刻表を渡してくる。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "stomach-growls-while-hiding",
+      "sneeze-after-pursuers-pass"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "inedible-plea",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "命乞い",
+      "怪物",
+      "食欲"
+    ],
+    "title": "食べられそうになると「僕なんか食べてもおいしくないよ！」と自分の味で交渉する",
+    "summary": "逃げ場を失った人物が、舌なめずりする相手の鼻先で自分の細い腕を見せる。「ほら、骨ばっかり。最近寝不足だし」。相手が食べること自体は受け入れて、献立から自分を外そうとする。",
+    "pattern": [
+      "食欲に気づく",
+      "食材としての欠点を並べる",
+      "相手が品定めを始める"
+    ],
+    "fiction_function": "食べる理由しか通じそうにない相手に話を合わせるので、立場の弱さと頭の回転の速さが一緒に見える。仲間の味にまで話が及べば人柄も出る。",
+    "reality_gap": "さっきまで言葉が通じるかも怪しかった相手が、味や歯ごたえへの自己申告には耳を貸してくれる。",
+    "medium_reason": "牙の内側から見せると、必死に腕を引っ込める動きがよく見える。",
+    "intentional_use": "自分を助けに来た人の欠点まで必死に挙げ、二人で帰ろうとする。",
+    "realistic_alternative": "持っていた弁当へ相手の関心が移った隙に離れる。",
+    "comedy_flip": "「骨だらけで、肉も硬いし、三日風呂にも入ってない！」。怪物が目を潤ませて厨房を振り返る。「お母さん、やっぱり今日のご飯、僕の嫌いなものばっかりだ！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "monster-gets-out-knife-and-fork",
+      "dont-touch-my-food-protector"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tiny-foe",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "強者",
+      "苦手",
+      "小動物"
+    ],
+    "title": "怪物には素手で立ち向かった最強の人が、小さな虫一匹で机の上から降りてこない",
+    "summary": "砦を守り抜いた一行が、宿の奥から響いた悲鳴に駆けつける。剣を抜いた勇者が椅子の上で裾を持ち上げ、さっき助けた子を盾にして床の一点を指している。",
+    "pattern": [
+      "強さを見せた直後",
+      "聞いたことのない悲鳴がする",
+      "視線の先が極端に小さい"
+    ],
+    "fiction_function": "敵の強さで決まらない本人だけの苦手を作れる。保護されていた人にも、恩を返すとは大げさすぎるほど小さな出番が生まれる。",
+    "reality_gap": "虫を怖がる人はいる。戦場ではかすり傷一つ負わなかった人に、帰った直後わざわざ二度目の救出騒ぎが用意される。",
+    "medium_reason": "巨大な影から始め、光源のそばの小さな実物へ視線を移せる。",
+    "intentional_use": "弱点を知った子どもが誰にも話さず、泊まる部屋を先に見て回る。",
+    "realistic_alternative": "視線で助けを求め、相手にだけ場所を譲る。",
+    "comedy_flip": "「動くな、こっちへ来るぞ！」。机の上の勇者が指示を飛ばす。「包囲しろ、退路を断て！」。ようやく捕まえた村人が気づく。魔王戦では一度も聞けなかった具体的な指示だ。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "trembling-with-joy-at-a-strong-rival",
+      "panic-princess"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "scare-back",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "肝試し",
+      "お化け役",
+      "悲鳴"
+    ],
+    "title": "お化け役が客の悲鳴に驚き、二人で一緒に出口まで逃げてくる",
+    "summary": "幕の後ろで待ち構えていたお化けが肩に触れる。振り向いた客の絶叫に、白装束の方が一段高い声を上げる。明るい出口で係員がなだめているのは、どちらを驚かせるはずだったかわからない二人。",
+    "pattern": [
+      "仕掛けが成功する",
+      "反応の大きさに仕掛けた側が驚く",
+      "役から戻れないまま逃げる"
+    ],
+    "fiction_function": "仕掛けの裏側を先に見た観客にも、知らなかった驚きが一つ残る。反射的に拳が出る型では、悲鳴より先にお化け役の安否を気にさせる。",
+    "reality_gap": "怖がる役と怖がらせる役がきれいに入れ替わる。出口で急に職員らしい口調へ戻ると、取り乱した間だけ素だったとわかる。",
+    "medium_reason": "暗転中に声を重ね、明かりの下で先に走っていた方を見せられる。",
+    "intentional_use": "お化け役が本気で逃げた視線の先に、もう一人いたことを後で出す。",
+    "realistic_alternative": "叫び声に思わず笑ってしまい、声で同級生だとばれる。",
+    "comedy_flip": "出口に客が一人、幽霊が七人。最後の一人が震えながら振り返る。「中で『今年も来たよ』って言ったの誰？」。受付で写真を照合する。一番前の客が、毎年開業前の集合写真にだけ写っていた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "ghost-story-catches-up",
+      "shoulder-warning"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "after-touch",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "恋愛",
+      "手",
+      "余韻"
+    ],
+    "title": "好きな人に触れた瞬間は手を引っ込め、別れてからその手を大事そうに持ち帰る",
+    "summary": "同じ本へ伸ばした指が触れ、二人とも弾かれたように手を引く。帰り道、一人になった途端にさっきの手を開いて眺め、もう一方の手でそっと包む。頬にキスをされた日には家まで片手が頬から離れない。",
+    "pattern": [
+      "触れた場では離れる",
+      "別れてから触れた場所を探す",
+      "その部分だけ扱いが変わる"
+    ],
+    "fiction_function": "その場では拒絶に見えた反射が、どれほど嬉しかったかに後から変わる。相手の側には最初の反応しか届かないので、次のすれ違いも生まれる。",
+    "reality_gap": "余韻を味わう時間に加え「もう洗えない」と本人が言い出すと、触れた痕跡を物として取っておくところまで進む。",
+    "medium_reason": "同じ手のアップで二人の場面と一人の場面をつなげられる。",
+    "intentional_use": "帰りの電車の向かいの窓に、同じように手を眺める相手が映っている。",
+    "realistic_alternative": "しばらく握っていたつり革を反対の手に持ち替える。",
+    "comedy_flip": "「この手、もう一生洗えない」。隣の友人が神妙な顔で握手を求める。翌朝から順番待ちの列ができた。本人の教室の前に「本人との握手は終了しました。間接握手は二階へ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "kiss-shown-through-tiptoe-feet",
+      "indirect-kiss-realization"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "kiss-check",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "キス",
+      "早合点",
+      "片目"
+    ],
+    "title": "キスを待って閉じた目は、なかなか来ないと片方だけ開く",
+    "summary": "相手の顔が近づいたところで目を閉じ、少し顎を上げる。いつまでたっても何も触れない。薄く開けた片目に、髪から糸くずを取って満足そうに眺めている相手が映る。",
+    "pattern": [
+      "近づく意味を先読みする",
+      "自分で視界を閉じる",
+      "片目で答え合わせをする"
+    ],
+    "fiction_function": "期待したこと自体を相手に知られたくない。確認のために両目を開けるのさえ惜しむ数秒に、進んでほしい気持ちと引き返す用意が同居する。",
+    "reality_gap": "用件を先に言えば済む相手が黙って近づき、誤解した側も黙って待つ。どちらから見せるかで、待つ楽しみと見守る気恥ずかしさが入れ替わる。",
+    "medium_reason": "暗くした視界が片側だけ細く開く主観の画も使える。",
+    "intentional_use": "二人同時に片目を開けて目が合い、初めて互いの期待に気づく。",
+    "realistic_alternative": "「なんかついてる？」と先に尋ねる。",
+    "comedy_flip": "片目を開けると、相手も片目を閉じている。薄暗い部屋の向こうで画家が親指を立て、二人の距離を測っていた。「そこ、さっきから一人ずつ目を開けないで。もう肖像画が両方ウインクになってる」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "interrupted-almost-kiss",
+      "kiss-shown-through-tiptoe-feet"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "put-hand-back",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "親愛",
+      "撫でる",
+      "強がり"
+    ],
+    "title": "「子ども扱いするな」と頭を撫でる手を払った本人が、離れた手を無言で戻す",
+    "summary": "皆の前で頭を撫でられ、大げさに嫌がって手をどける。二人きりになると、さっきの手首を取って自分の頭の上に置く。相手がまだ迷っていると、自分で左右に二往復させる。",
+    "pattern": [
+      "人前で拒む",
+      "周りがいなくなる",
+      "自分から同じ動きを再開させる"
+    ],
+    "fiction_function": "嫌だったのが撫でられることか、人に見られることか、手を戻す時刻で答えられる。甘えたいと言えない側が主導権だけは手放さずに済む。",
+    "reality_gap": "拒んだ時点で相手が手を引き、本人が改めて求めるから、二度の仕草をそれぞれの気持ちとして読める。",
+    "medium_reason": "同じ手が同じ頭に乗る画を、動かす側だけ入れ替えて繰り返せる。",
+    "intentional_use": "前は背伸びして届いた頭を、今は相手のために低く下げる。",
+    "realistic_alternative": "「さっきはみんながいたから」と言って隣に座り直す。",
+    "comedy_flip": "頭に戻した手が動かない。もう一度持ち上げて乗せ直す。やはり動かない。隣で弟が小声で教える。「お姉ちゃん、それ寝てる時の父さん。手を置いてから『よくできました』まで言うと自動で動くよ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "expressionless-character-full-of-emotions",
+      "tail-tells-truth"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "ears-over-cover",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "赤面",
+      "耳",
+      "照れ"
+    ],
+    "title": "赤い顔を襟で隠すほど、出ている耳の赤さに目がいく",
+    "summary": "褒められた本人が顔をそむけ、マフラーを鼻の上まで引き上げる。目もとまで隠れたところで、こちらを向いた横顔に真っ赤な耳がひとつ残る。フードを絞って覗き穴ほどにする人もいる。",
+    "pattern": [
+      "口元の緩みを隠す",
+      "見えるところが減る",
+      "最後に残った場所から照れが伝わる"
+    ],
+    "fiction_function": "本人の守りたい体面を守ったまま、受け取った嬉しさを見せられる。見えなくしたはずの顔を、相手がどう想像したかも描く余地がある。",
+    "reality_gap": "頬が赤いだけなら本人も気づける。自分から見えない耳を、振り向いた拍子に一番よく見える位置へ持ってきてしまう。",
+    "medium_reason": "色の少ない冬景色に耳の赤だけ残せる。白黒なら耳の輪郭に短い線を寄せられる。",
+    "intentional_use": "気づいた相手が何も指摘せず、そっと耳の方にも布を掛ける。",
+    "realistic_alternative": "一度言い直してから、うつむいてお礼を言う。",
+    "comedy_flip": "マフラーを上げると耳が赤い。耳当てをすると首まで赤い。全部隠して「今日は平気だった」。隣で友人がスマホを伏せる。二人の初デートは、温泉街のサーモグラフィー体験コーナーだった。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "face-turns-literally-bright-red",
+      "emotions-leak-out"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "bashful-circles",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "照れ",
+      "指先",
+      "足先"
+    ],
+    "title": "照れた時は人差し指の先を合わせ、足元に余白があるとつま先で「の」の字を書く",
+    "summary": "聞きたいことがあるのに目を合わせず、左右の人差し指を向かい合わせて何度もつつく。立っていれば片足を内向きに伸ばし、土の上に小さな渦を描きながら返事を待つ。",
+    "pattern": [
+      "言葉をためらう",
+      "視線が下がる",
+      "手足の先だけ同じ動きを続ける"
+    ],
+    "fiction_function": "言葉にするまでの長さを、何往復したかで測れる。荒っぽい人物が急にこの形になると、相手の前だけ扱いが変わることもすぐ伝わる。",
+    "reality_gap": "所在なさで手をいじることはある。左右の人差し指を正確に先端で合わせると、遠目にも読める照れの型になる。",
+    "medium_reason": "指の間に空白を残して近づけたり離したりするだけで、返答を待つ間が持つ。",
+    "intentional_use": "もう一人が地面の線の先に続きを書き足し、黙ったまま返事をする。",
+    "realistic_alternative": "袖の縫い目を指でたどり、言葉を選ぶ。",
+    "comedy_flip": "勇者が足先で「の」の字を描いている。姫が赤くなる。賢者だけが足元を凝視している。「告白を急がせろ。あと二周でまた何か来るぞ」。二人の間に昨日召喚された魔物が正座して待っている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "emotion-symbols-on-face",
+      "ears-over-cover"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "bed-roll-romance",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "恋愛",
+      "回想",
+      "寝室"
+    ],
+    "title": "昼間は平気な顔で別れたのに、夜は思い出すたび枕を抱えてベッドの端から端まで転がる",
+    "summary": "「じゃ、また明日」と手を振ったところでは特に変わった様子もなかった。寝室で今日の一言が頭に戻ると、枕に顔を埋めて足をばたつかせ、右へ左へ転がる。もう一度思い出したところで床に落ちる。",
+    "pattern": [
+      "人前では短く収める",
+      "一人で場面を再生する",
+      "余韻が寝具の幅を越える"
+    ],
+    "fiction_function": "告げた本人には知られないまま、何げない言葉がどれほど届いていたかを後から渡せる。思い出すたび違う部分で止めれば、何が嬉しかったのかも絞れる。",
+    "reality_gap": "横幅には限りがあるのに、同じ勢いで何往復もできる。端が見えていると次のひと転がりが気になる。",
+    "medium_reason": "部屋の外からは静かで、寝室へ戻るたび姿勢が変わっている切り方もできる。",
+    "intentional_use": "床に落ちた音で隣の部屋からも同じ音が返る。",
+    "realistic_alternative": "眠れずに一度だけ届いたメッセージを読み直す。",
+    "comedy_flip": "階下から天井を叩く音。「すみません！」。床に耳をつけると「で、なんて返したの？」。下の部屋の姉は、転がってくるたびに壁越しに聞こえる台詞で三か月分の恋を追っていた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tears-around-the-corner",
+      "after-touch"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "synchronized-avoidance",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "目線",
+      "両思い",
+      "沈黙"
+    ],
+    "title": "好きな人がこちらを見ていない隙を狙う二人が、毎回ぴったり同時に目を合わせる",
+    "summary": "目が合った瞬間、二人が左右にそっぽを向く。しばらく待って、もう見ていないだろうと横目で確かめる。また合う。三度目には首を動かさず、黒目だけが同時に戻ってくる。",
+    "pattern": [
+      "目が合う",
+      "互いに時間を置く",
+      "確かめ直す間まで一致する"
+    ],
+    "fiction_function": "どちらも自分だけが見ていたつもりでいるのに、観客には同じだけ気になっているとわかる。会話がなくても往復の回数がそのまま進展になる。",
+    "reality_gap": "偶然が一度続くだけなら日常でも起きる。違う待ち方を試した後まで秒数が揃うほど、二人の似たところが見えてくる。",
+    "medium_reason": "一度目は顔全体、二度目は目元だけに寄れば、小さくなっていく動きも拾える。",
+    "intentional_use": "片方が目をそらすのを一度だけやめて、会釈できる時間を作る。",
+    "realistic_alternative": "相手が話しかけるまで、違う方向を見たまま返事をする。",
+    "comedy_flip": "三度目に二人が同時に目をそらすと、さっきまで前の席にいた友人が一列近くにいる。四度目はさらに近い。二人が初めて息を合わせて目を開け続ける。友人が中腰のまま囁いた。「あ、やっと協力できたね」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "both-speak-then-you-first",
+      "confession-starting-line"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "seated-reverse-sprint",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "恐怖",
+      "後ずさり",
+      "土煙"
+    ],
+    "title": "腰が抜けて立てないのに、座ったまま土煙を上げて猛スピードで後ずさる",
+    "summary": "目の前に現れた脅威に尻餅をつき、両手を後ろについて見上げる。相手が一歩踏み出した瞬間、手と足をせわしなく動かして一気に後退する。立ち上がる気配はないまま、地面には長い土煙が残る。",
+    "pattern": [
+      "腰が抜けて座り込む",
+      "相手から目を離せない",
+      "四つの手足で後ろへ急発進する"
+    ],
+    "fiction_function": "背中を向けることも立つこともできない怖さと、一刻も早く離れたい勢いが同時に見える。走って逃げると隠れてしまう必死の顔が、いくら離れても正面を向いている。",
+    "reality_gap": "尻餅をついた姿勢から少しずつ下がる動きを、走って追う人も追いつけないほど速くする。手の届く範囲よりひと掻きで進む距離の方がずっと長い。",
+    "medium_reason": "引いた画に切り替えると、近くで見た手足の慌ただしさが一本の長い軌跡に変わる。",
+    "intentional_use": "追う側がまだ最初の一歩を踏み出した姿勢のまま、地平線へ消える顔を見送る。",
+    "realistic_alternative": "後ろについた手で足場を探り、壁際でようやく立ち上がる。",
+    "comedy_flip": "「立てるか！」。走って追いついた仲間が手を貸す。立った途端に敵に追いつかれる。二人が顔を見合わせる。次の曲がり角を、仲間を膝に乗せたままものすごい土煙が後ろ向きに曲がっていく。",
+    "notes": "立てないことと速く動けることを一緒に見せるのが肝。立ち上がってから土煙を残す場合は、走り出しの速さが見せ場になる。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "long-dust-trail",
+      "matched-backstep"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "cartoon-brawl-cloud",
+    "category": "direction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "乱闘",
+      "砂埃",
+      "効果音"
+    ],
+    "title": "取っ組み合いになると丸い砂埃に包まれ、顔や手足だけが時々はみ出す",
+    "summary": "二人が飛びかかると、たちまちひと塊の砂埃になって転がり回る。ぽんと顔が出ては別の手に引っ込められ、反対側から靴底が飛び出す。中からはドカッ、バキッ、ポカポカッと、いかにも取っ組み合いらしい音が立て続けに聞こえる。",
+    "pattern": [
+      "もみ合った途端に輪郭が一つになる",
+      "手足と音で中の騒ぎを伝える",
+      "晴れた時の姿で決着がわかる"
+    ],
+    "fiction_function": "誰が誰のどこを殴ったかを追わせず、騒ぎが大きくなる様子だけを愉快に伝えられる。途中で別の人が飛び込んでも、勝敗や人数の変化は晴れるまで取っておける。",
+    "reality_gap": "磨いた床でも同じ砂埃が立つ。飛び出す拳と響く音が一発ずつ対応していなくても、見慣れた輪郭と音の組み合わせで中の様子を補える。",
+    "medium_reason": "漫画では周囲を囲む書き文字、アニメでは打撃に紛れる金物の音や短い悲鳴までが乱闘の一部になる。",
+    "intentional_use": "どちらにも似合わない靴を一度だけ出し、止めに入った人が巻き込まれていたと後でわからせる。",
+    "realistic_alternative": "見物人の背中に二人が隠れ、もみ合う足元だけが見える。",
+    "comedy_flip": "二人が砂埃から転がり出たあとも、ドカッ、バキッ、ガシャーン！　慌てて二人が砂埃をかき分ける。中で効果音係が一斗缶を振り上げている。「もう仲直りしたって！」「聞こえない！　今すごい喧嘩してるから！」",
+    "notes": "騒ぎを隠す砂埃自体が、もみ合う二人の代わりに伸び縮みしたり、壁にぶつかって跳ね返ったりもする。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "long-dust-trail",
+      "fight-behind-closed-door",
+      "seated-reverse-sprint"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "simultaneous-denial",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "恋愛",
+      "否定",
+      "声"
+    ],
+    "title": "「付き合ってるの？」「違います！」と声が揃い、相手の否定の勢いには二人とも傷つく",
+    "summary": "からかわれた二人が、同じ速さで同じ言葉を返す。次の瞬間どちらも相手の顔を見る。周りには息が合っているようにしか見えないのに、当人たちはそれぞれ「そこまで嫌なのか」と口数が減る。",
+    "pattern": [
+      "揃って否定する",
+      "隣から聞こえた声に驚く",
+      "自分の声量だけ勘定に入れない"
+    ],
+    "fiction_function": "第三者にとっては仲のよさの証明、本人には脈のなさの証明になる。同じ一往復で周囲の期待を膨らませながら、二人をしばらく遠ざけられる。",
+    "reality_gap": "自分が慌てた理由はよく知っているのに、相手にも同じ事情があるかもしれないところには考えが届かない。",
+    "medium_reason": "大きなひとつのフキダシにしっぽを二本つけた直後、小さな心の声を左右に分けられる。",
+    "intentional_use": "片方だけが途中で声を弱め、返事の最後に一人分の声を残す。",
+    "realistic_alternative": "「まだ、そういう話はしてないよ」と顔を見合わせる。",
+    "comedy_flip": "別々に友人へ相談する。「あいつだけ声でかくなかった？」。録音を左右に分け、音量まで測った放送部が首をひねる。「二人とも『違い』までは同じなんだけど、後ろから一人、ものすごい声で『ます！』だけ参加してる」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "both-speak-then-you-first",
+      "confession-starting-line"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "confession-behind",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "告白",
+      "早合点",
+      "指さし"
+    ],
+    "title": "告白された本人がまず後ろを振り返り、ほかに誰もいないか確かめる",
+    "summary": "目の前で差し出された手紙を受け取らず、右肩越しに廊下を見る。左にも誰もいない。自分の鼻先を指し、相手が何度も頷いてからようやく「……ありがとうございます」と深々と頭を下げる。",
+    "pattern": [
+      "真正面から想いを告げられる",
+      "背後に宛先を探す",
+      "自分で合っていると知って慌てる"
+    ],
+    "fiction_function": "まさか自分が選ばれるとは思っていなかった気持ちを、返事より先に身体で伝えられる。相手にとっては無視されたように見える数秒も生まれる。",
+    "reality_gap": "一対一の呼び出しで背後まで確かめるほど予想外だったのか。普段から友達への取次ぎばかり頼まれる人なら、振り向くのが癖にもなる。",
+    "medium_reason": "振り返った先にだだっ広い無人の校庭を置くと、念の入れ方がわかる。",
+    "intentional_use": "いつも背後にいた友達が今日は気を利かせて物陰から親指だけ出す。",
+    "realistic_alternative": "「え、私に？　ごめん、全然考えてなくて」と聞き直す。",
+    "comedy_flip": "後ろを向く。渡り廊下には誰もいない。自分を指さす。相手が頷く。念のためもう一度振り向く。背後の校舎の窓という窓で、全校生徒が一斉に頷いている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "behind-school-summons",
+      "accusation-aimed-at-someone-else"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "romance-audience",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "恋バナ",
+      "友人",
+      "歓声"
+    ],
+    "title": "恋の進展を聞く友人たちが、一文の途中で何度も悲鳴を上げて先へ進ませてくれない",
+    "summary": "「昨日、二人で」「きゃあ！」「駅まで歩いてたら」「えっ、それで？」「あの人が手を……」。続きを促すたび歓声が大きくなり、本人は手をどうしたのかまだ言えていない。",
+    "pattern": [
+      "報告を始める",
+      "途中の言葉で結末を想像される",
+      "話す側より聞く側が盛り上がる"
+    ],
+    "fiction_function": "実際には小さな一歩でも、ずっと経過を見てきた仲間の喜びで大事件にできる。想像がどこまで走ったかで、同じ事実を物足りなくも意外にも見せられる。",
+    "reality_gap": "続きを聞きたい全員が一斉に話し手を遮る。切れ目のたびに全員が同じ先を想像できるほど、二人は周囲から見守られている。",
+    "medium_reason": "同じ席へ身を乗り出すたび顔が近づき、話し手の居場所が小さくなる。",
+    "intentional_use": "一人だけ騒がなかった人が、報告の最後に誰より小さな進展に気づく。",
+    "realistic_alternative": "話し終えるまで聞き、二人になったところで後日談を尋ねる。",
+    "comedy_flip": "「あの人が手を……」「きゃあ！」。隣室の男の子たちが壁に耳を当てる。「今だ。お前も手のところまで喋れ」。告白した二人が別室で、友達に遮られながら同じ話の進み具合を揃えている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "mock-interview-microphone",
+      "audible-listeners"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "instant-angel",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "変わり身",
+      "恋愛",
+      "印象"
+    ],
+    "title": "好きな人が通る数秒だけ、声も姿勢も別人になり、通り過ぎると悪口の続きに戻る",
+    "summary": "椅子に片膝を乗せて仲間と大騒ぎしていた人が、廊下で名前が聞こえた瞬間に居住まいを正す。澄んだ声で挨拶を交わし、足音が遠ざかったところで中断した文の途中から話し直す。",
+    "pattern": [
+      "いつもの調子で話す",
+      "一人の通過中だけ態度を替える",
+      "同じ単語の続きへ戻る"
+    ],
+    "fiction_function": "誰の前でどう見られたいかが、視界に入った時間の短さでわかる。友人たちまで無言で待っていると、もう何度も見せられてきた変化だと伝わる。",
+    "reality_gap": "少し声が変わる程度なら聞き流せる。話の切れ目すら選ばず、前と同じ姿勢と声量まで復元するところが見せ場になる。",
+    "medium_reason": "通る人を映さなくても、廊下の足音の往復で二通りの声を切り替えられる。",
+    "intentional_use": "通り過ぎた相手が友人に向けた自然な声の方を好きだと知る。",
+    "realistic_alternative": "つられて姿勢を直した友人と目が合い、二人で笑う。",
+    "comedy_flip": "「だからあいつは本当っ……ごきげんよう……にさあ！」。廊下で足音が引き返す。友人が窓際に飛びつく。下の階の放送部が好きな人の足音を録音して、階段の踊り場で何度も頭出ししている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "boss-flatters-up-and-barks-down",
+      "emotions-leak-out"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "replay-one-name",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "名前",
+      "恋愛",
+      "反復"
+    ],
+    "title": "好きな人に名前を呼ばれると、用件は消えて名前のところだけ何度も頭の中で再生される",
+    "summary": "「美咲、こっち持って」。一度も下の名前で呼ばれたことがなかった人の動きが止まる。さっきと同じ口元、同じ声で「美咲」「美咲」。目の前の人は荷物の端を持ったまま待っている。",
+    "pattern": [
+      "呼びかけと頼み事が続く",
+      "呼びかけだけを繰り返し聞く",
+      "返事が今の会話に間に合わない"
+    ],
+    "fiction_function": "言った側には前置きだった部分が、聞いた側には今日一番の出来事になる。二人にとって同じ一言の重さが違うことを耳で確かめられる。",
+    "reality_gap": "思い出して味わう時間を、相手がすぐそこにいる短い間に全部入れる。その間の相手の表情まで見せると、本人が何を聞き逃したかが残る。",
+    "medium_reason": "同じ音声を繰り返す間にも、現在の物音だけはだんだん切迫させられる。",
+    "intentional_use": "三度目に音の響きを変え、実際に何度も呼ばれていたと気づかせる。",
+    "realistic_alternative": "「今なんて呼んだ？」と聞いて、次は名字で呼び直される。",
+    "comedy_flip": "「美咲……美咲……」。本人がうっとりしながら口元の記憶をもう一度巻き戻す。背後に小さく「腰が……」と聞こえる。四度目にやっと荷物を持つと、相手はもう別の友人の下の名前を呼び始めていた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "first-name-rehearsal",
+      "flashback-to-seconds-ago"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "jealousy-chair",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "嫉妬",
+      "距離",
+      "椅子"
+    ],
+    "title": "仲よく座る二人の隙間へ、無言で自分の椅子をねじ込む",
+    "summary": "身を寄せて一冊の資料を見る二人。画面の端から椅子を引きずる音が近づく。いくらでも空席があるのに、その一脚は二人が少しずつ左右へずれるまで間に入ってくる。",
+    "pattern": [
+      "近すぎる二人に気づく",
+      "座る場所を自分で運ぶ",
+      "二人の距離を一人分に広げる"
+    ],
+    "fiction_function": "仲間に入れてほしい気持ちと、二人を離したい気持ちを同じ行動で出せる。愛想よく資料を読むほど、場所選びの強引さが残る。",
+    "reality_gap": "空いた椅子を勧められても、そこへ座っては目的を果たせない。何も言わず二人が席を譲るところまで息が合っている。",
+    "medium_reason": "椅子の脚が床を擦る長さで、登場前から意志の強さを聞かせられる。",
+    "intentional_use": "何年後かに同じ並びで、今度は自分から二人に椅子を譲る。",
+    "realistic_alternative": "向かいの席から会話に入って、片方を別の用事に誘う。",
+    "comedy_flip": "椅子を入れた途端、両側から二人が頬を寄せて同じ資料を読み始めた。真ん中でついに気づく。「私、この二人の机になってる」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "jealous-politeness",
+      "simultaneous-denial"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "rival-intercept",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "嫉妬",
+      "食卓",
+      "恋敵"
+    ],
+    "title": "差し出した「はい、あーん」は、横から入ってきた恋敵の口に収まる",
+    "summary": "箸を差し出す方も、口を開けて待つ方も顔が赤い。あと数センチのところへ横から顔が伸び、一口分が消える。「うん、おいしい」。頼んでいない感想まで返ってくる。",
+    "pattern": [
+      "相手を決めて差し出す",
+      "二人の間に隙ができる",
+      "第三者が返事まで引き取る"
+    ],
+    "fiction_function": "誰が誰を意識していて、誰が進展を阻みたいかを一口で見せられる。食べた側が本当に空腹だった可能性を残せば、邪魔された二人の反応も分けられる。",
+    "reality_gap": "口を開けるまでに長い間があり、待つ側も慌てて箸を引かない。横から見ていた人にだけ絶好の進入路が開く。",
+    "medium_reason": "真横から一直線に追った一口を、手前から来た顔でまるごと隠せる。",
+    "intentional_use": "取られた方が平然と次の一口を直接頼んで、さっきより距離を縮める。",
+    "realistic_alternative": "「一口ちょうだい」と自分の小皿を差し出す。",
+    "comedy_flip": "「はい、あーん」。横からぱくり。二口目もぱくり。調理実習の先生が成績表を開く。「な？　煮崩れた芋も、こうやって渡せば食べてくれる」。本命の男子が次の班の前へ椅子ごと移動する。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "indirect-kiss-realization",
+      "jealousy-chair"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "father-newspaper",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "家族",
+      "新聞",
+      "交際"
+    ],
+    "title": "娘が連れてきた相手に無関心を装う父親の新聞が、上下逆さまになっている",
+    "summary": "玄関に男の靴が二足並ぶ。居間の父親は挨拶されても新聞の向こうで「うむ」。娘が友達だと念を押すたびに紙が鳴り、こちらに見えている一面の写真はずっと逆さま。",
+    "pattern": [
+      "来客の声がする",
+      "読んでいるふりをする",
+      "読めていない方が外から見える"
+    ],
+    "fiction_function": "平静を保ちたい父親と事情を知る家族の間に、訪ねてきた本人だけが指摘していいかわからない物を置ける。無関心を装うための道具が緊張の証拠になる。",
+    "reality_gap": "逆に持ったと気づく機会は何度もあるのに、会話が気になって一文字も見ていない。そのまま器用にページまでめくることもある。",
+    "medium_reason": "顔を出さず、紙の上端が揺れる幅で動揺を足せる。",
+    "intentional_use": "娘がそっと新聞を直すまで、訪問者だけは気づかないふりをしている。",
+    "realistic_alternative": "同じページを何度も開き直し、母親に用事を聞き返す。",
+    "comedy_flip": "「お父さん、新聞逆だよ」。父が無言で新聞を回す。「あ、この写真、君だよね？　甲子園の時の！」。娘が日付を見る。「お父さん、今日この人が来るから、わざわざ三年前の新聞出して待ってたの？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "divorced-parents-stop-wedding",
+      "introduced-to-old-enemy"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "chili-flamethrower",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "激辛",
+      "炎",
+      "飲み物"
+    ],
+    "title": "激辛料理は一口遅れて口から火を噴き、火を消す勢いで水差しを空にする",
+    "summary": "一口目には「なんだ、平気じゃないか」。次の瞬間、唇が腫れ、口から天井まで炎が上がる。口元を両手で扇ぎながら走り、水差しに直接かぶりつく。",
+    "pattern": [
+      "余裕を見せる",
+      "辛さが炎になって追いつく",
+      "飲み物を見境なく探す"
+    ],
+    "fiction_function": "どれだけ辛いかを隣の席にも届く大きさで見せられる。目の前の赤い液体をつかんだ時には、本人より先に観客がラベルを読みたくなる。",
+    "reality_gap": "辛さを熱さに、熱さを火事に置き換えている。隣の人の髪だけ焦げていたら、心の中で燃えたのかどうかも変わってくる。",
+    "medium_reason": "一呼吸置いてから一気に赤くすると、最初の感想を言い終える時間ができる。",
+    "intentional_use": "いつも火を噴く二人のうち、一人だけが静かに食べ進める理由を後に残す。",
+    "realistic_alternative": "笑っていた人の返事が途中で短くなり、同じ場所に箸を戻せなくなる。",
+    "comedy_flip": "大きく火を噴くと隣の客が拍手する。水差しをつかんだら店員が「もう一皿だけお願いします」。背後の厨房で料理長が中華鍋を構えて待っている。壁には「当店の火力はお客様の声に支えられています」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "steam-or-smoke-from-head",
+      "soot-white-eyes"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "sour-face-knot",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "酸味",
+      "顔",
+      "味覚"
+    ],
+    "title": "酸っぱいものを食べると、目も鼻も口も顔の真ん中に寄っていく",
+    "summary": "レモンにかじりついた途端、口が米粒ほどにすぼまる。それにつられて鼻も目も中央へ寄り、顔の輪郭を残したまま真ん中に小さな顔がもう一つできたようになる。",
+    "pattern": [
+      "ひとかじりする",
+      "口がすぼまる",
+      "顔全体が一点へ集まる"
+    ],
+    "fiction_function": "辛さが外へ噴き出すなら酸っぱさは内へ縮む。食べ物を伏せたままでも、食べた人の顔だけで次の人が手を出すかどうか決められる。",
+    "reality_gap": "目を細めたり唇を寄せたりした時の皺に引かれて、動かないはずの鼻まで移動してしまう。",
+    "medium_reason": "変化しない輪郭を大きく残すと、空いた頬の広さで強さを競える。",
+    "intentional_use": "味を知っている一人は、誰かが包丁を入れただけで少しずつ寄り始める。",
+    "realistic_alternative": "目をぎゅっと閉じ、しばらく片側の頬だけを押さえる。",
+    "comedy_flip": "似顔絵捜査の最中に目撃者が「もっと目を寄せて、鼻も口も」。描き手が紙の真ん中に点を打つ。「これ以上は無理です」。奥から刑事がレモンの試食会の集合写真を持ってくる。「全員これです」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "facial-features-leap-out-for-emotion",
+      "delicious-food-triggers-fantastic-inner-scenes"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "hot-potato-hands",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "熱さ",
+      "手",
+      "受け渡し"
+    ],
+    "title": "熱いものを手放せず、左右の手でお手玉しながら置き場所を探す",
+    "summary": "焼きたての芋を受け取った瞬間、右手から左手へ放る。左もやっぱり熱い。交互に放り上げながら台所を横切り、最後に誰かの手へ渡すと、まったく同じ動きがそちらへ移る。",
+    "pattern": [
+      "反射で持ち替える",
+      "放っている間に置き場を探す",
+      "受け取った人が続きを引き受ける"
+    ],
+    "fiction_function": "誰の手にも長居できない熱さを、受け渡す速さで見せられる。通りかかっただけの人まで巻き込み、ひとつの食べ物で部屋を一周できる。",
+    "reality_gap": "すぐ下に皿があっても、二度三度と同じ手の上へ戻してしまう。落とせない大切な物ほど動きに理由がつく。",
+    "medium_reason": "渡した側が耳たぶに触れる小さな動きと、新しく受けた側の大騒ぎを並べられる。",
+    "intentional_use": "平然と受け取った人の手を見て、主人公が職人を志す。",
+    "realistic_alternative": "近くの人に皿を寄せてもらい、布ごと置く。",
+    "comedy_flip": "熱い包みが町の人の手を渡っていく。最後に駅員が見事な手つきで列車の窓へ放った。車内で弁当を忘れた夫が受け取る。ほっとした妻が足元を見る。「……お箸も温めなきゃ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "chili-flamethrower",
+      "tailing-pileup-pushes-leader-out"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "last-thumb-up",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "手料理",
+      "気遣い",
+      "失神"
+    ],
+    "title": "手料理の感想を求められ、最後の力で親指を立ててから倒れる",
+    "summary": "ひと口食べた人物の顔から血の気が引いていく。「どう？」と覗き込まれると涙目で笑い、「個性的な……」と声を絞る。言葉が続かず、ぐっと親指を立てるところまで頑張って椅子から崩れる。",
+    "pattern": [
+      "味が顔に出る",
+      "作った人が期待する",
+      "体が倒れても肯定だけは残る"
+    ],
+    "fiction_function": "一生懸命作った人を傷つけたくない思いが、口に入れたものへの大げさな反応と張り合う。作り手が喜ぶほど、残された人の皿が重くなる。",
+    "reality_gap": "涙も震えも見た上で親指だけを信じるには、作り手にも相当な期待が要る。見えた範囲を分ければ誤解が通る。",
+    "medium_reason": "テーブルの下へ姿が消えた後、手だけ少し長く残すと、別れの名場面にも重なる。",
+    "intentional_use": "普段何でも褒める人が無言で二口目を取り、今度の成功を伝える。",
+    "realistic_alternative": "「ちょっとしょっぱいかも。ご飯もらっていい？」",
+    "comedy_flip": "震える親指を立てて倒れる。料理人が感激する。次の一人も親指を立てる。救助にきた隊長だけが真顔になった。「違う、あいつら全員、上の棚を指してる」。砂糖と塩のラベルが逆だった。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "purple-cooking",
+      "little-soul-escapes"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "uneaten-mouthful",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "手料理",
+      "視線",
+      "我慢"
+    ],
+    "title": "まずい手料理を口に含んだまま、作った人が後ろを向くのを待つ",
+    "summary": "「うん、おいしい」と笑い、いつまでも同じひと口を噛んでいる。作った人が台所へ向き直るたびに紙ナプキンを広げ、振り返られるたびに口元を上品に拭う仕草に変える。",
+    "pattern": [
+      "最初の感想は即答する",
+      "飲み込む音だけが来ない",
+      "視線に合わせて手の目的が変わる"
+    ],
+    "fiction_function": "褒めてしまったために苦しくなる。当人は早く口を空にしたいのに、よく味わう姿に見えて作った側はますます熱心に眺めてくる。",
+    "reality_gap": "すぐ飲み込むより手間のかかる芝居を、相手の首が回る速さにぴたりと合わせ続ける。",
+    "medium_reason": "顔の笑みを変えず、紙を開いたり畳んだりする手だけで攻防を続けられる。",
+    "intentional_use": "料理人がそっと空の小皿を置き、自分も最初から気づいていたと伝える。",
+    "realistic_alternative": "ひと口で箸を止め、苦手な材料を正直に話す。",
+    "comedy_flip": "作った人が背を向けた。全員が観葉植物の方へ一斉に顔を向ける。鉢植えの葉が左右に開き、中から顔が出た。「すみません、今日ここで張り込んでるので」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "last-thumb-up",
+      "disguise-voice-breaks"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "sole-second-helping",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "味覚",
+      "おかわり",
+      "仲間"
+    ],
+    "title": "全員がひと口で倒れた食卓で、一人だけ空の皿を差し出して「おかわり」",
+    "summary": "ひとりずつ突っ伏し、助けに入った人まで返事がない。静まり返った食卓で一組のスプーンだけが規則正しく動き、底をこする音のあとに明るく二杯目を頼む声がする。",
+    "pattern": [
+      "同じ料理で全滅に見える",
+      "一人分の食事音が続く",
+      "その一人がさらに欲しがる"
+    ],
+    "fiction_function": "料理のすごさを伝えていた場面が、最後のひと言で食べている人物の紹介に変わる。作り手にとってはたった一人の理解者にもなる。",
+    "reality_gap": "一人だけ別の皿だった可能性もある。同じ鍋の底からよそい直すところまで見届けると、その疑いも晴れる。",
+    "medium_reason": "静かな中で最後のスプーンの音だけ拾えば、生存確認がそのまま食べっぷりの証明になる。",
+    "intentional_use": "故郷ではこれがいつもの味だったと知り、料理人と初めて話が弾む。",
+    "realistic_alternative": "一人だけ好みに合い、残った分を引き受ける。",
+    "comedy_flip": "「おかわり」。調理担当が泣いて喜ぶ。後ろで衛生兵が無言で腕を押さえ、採血の用意を始める。「この人からしか作れないかもしれない、血清が」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "last-thumb-up",
+      "purple-cooking"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "empty-plate-verdict",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "審査員",
+      "料理",
+      "沈黙"
+    ],
+    "title": "「認めん」と言い続ける審査員の皿だけが、きれいに空になっている",
+    "summary": "「香りが強すぎる」。もう一口。「盛りつけもなっていない」。さらに一口。作った若者がうつむくと、端にいた給仕が空の皿と、最後のソースまで拭ったパンに目を留める。",
+    "pattern": [
+      "口では欠点を並べる",
+      "箸は休まず動く",
+      "皿が先に採点を終える"
+    ],
+    "fiction_function": "立場上簡単に褒められない人から、言葉よりも強い賛辞を引き出せる。本人が一番遅く空の皿に気づけば、つい夢中になった瞬間も残る。",
+    "reality_gap": "完食だけでは礼儀や空腹との区別がつかない。いつもは一口で置く人の皿を先に見せておくと、この料理だけが違うとわかる。",
+    "medium_reason": "同じ位置で皿を抜くたびに量が減り、評を聞きながら別の答えを読める。",
+    "intentional_use": "皿に一切れだけ残し、病床の師匠にも味わわせたいと包んでもらう。",
+    "realistic_alternative": "「これは好きだ。ただ、店に出すならここを変えたい」",
+    "comedy_flip": "「このソースは失敗だ」。パンで拭う。「特に端の方はひどい」。皿が真っ白になる。「裏は？」。料理人が黙って皿を返す。次の審査員が自分の皿を両手で守った。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "first-bite-delight",
+      "last-thumb-up"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "puddle-of-drool",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "食欲",
+      "よだれ",
+      "好物"
+    ],
+    "title": "ごちそうを見ているだけで足元によだれの水たまりができる",
+    "summary": "見本の肉料理の前で立ち尽くす人に、店員が値段も営業時間も説明している。返事がないまま口の端から一筋垂れ、やがて店員の靴の先まで水面が広がってくる。",
+    "pattern": [
+      "目が一皿に釘づけになる",
+      "声が届かなくなる",
+      "広がる水面が待ち時間を示す"
+    ],
+    "fiction_function": "空腹を訴えさせなくても、どの料理がどれだけ欲しいかが一目でわかる。先に足元を見せれば、水の出どころを探す短い謎にもできる。",
+    "reality_gap": "本人の体の大きさに収まりそうもない量が、食べ始める前から流れ続けている。気づいた本人が袖で口だけ拭っても床の証拠は消えない。",
+    "medium_reason": "一滴の音から始め、足元に料理の看板が映り込むところまで引ける。",
+    "intentional_use": "いつも床を拭く役の店員が、今日は乾いたままなのを見て味の変化に気づく。",
+    "realistic_alternative": "メニューを閉じても隣の席に運ばれる皿を目で追う。",
+    "comedy_flip": "店の前で立ち止まった探偵が水たまりを見て「まだ遠くへは行っていない」。助手が跡をたどる。次の角の新しい水たまりに捜索中の男が映っている。探偵のすぐ横で同じものを眺めていた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "floating-nose-first-after-food-aroma",
+      "withered-like-a-plant"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "wallet-vs-appetite",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "奢り",
+      "大食い",
+      "会計"
+    ],
+    "title": "「好きなだけ食べなさい」と言った人が、積み上がる皿と財布を交互に見始める",
+    "summary": "遠慮がちな若者を安心させようと年長者が胸を叩く。次の注文から品名が変わり、店員が何度も往復する。本人は笑顔でうなずいたまま、卓の下で同じ札をもう一度数えている。",
+    "pattern": [
+      "上限を外してみせる",
+      "相手がその通りにする",
+      "言った側だけが残りを計算する"
+    ],
+    "fiction_function": "気前よく見せたい人が自分から逃げ道を塞いだ。二人とも約束を守っているので、次の「まだいいですか？」に何と返せるかが見どころになる。",
+    "reality_gap": "財布の中身は何度数えても増えない。さっきまでメニューを相手に向けていた手が、値段の欄だけを自分の方へ向け直すところに本音が出る。",
+    "medium_reason": "皿の山で相手の顔が隠れ、さらに上から注文の手だけが出てくる。",
+    "intentional_use": "財布を見ていた理由が、足りない相手の旅費まで渡すつもりだったとわかる。",
+    "realistic_alternative": "「ここからここまでね」と先に予算を相談する。",
+    "comedy_flip": "店員に必死で目配せする。店員がうなずき、厨房に走る。店じゅうの明かりが消え、花火つきの特大パフェが運ばれてきた。「お客様からの合図で、と承っております！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "washing-dishes-to-pay-for-a-meal",
+      "butterfly-flies-out-of-empty-wallet"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "suddenly-precious",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "値段",
+      "手元",
+      "骨董品"
+    ],
+    "title": "値段を聞いた途端、片手で振り回していた物を両手で迎え直す",
+    "summary": "「それ、うちの家より高いよ」。ひょいと宙へ放ったところで金額を聞かされ、受け止める時には両手どころか膝まで使う。どの台に戻せばいいかも急にわからなくなる。",
+    "pattern": [
+      "気軽に扱う",
+      "手を離したところで価値を知る",
+      "同じ重さを支えきれなくなる"
+    ],
+    "fiction_function": "値段より先に危なっかしい扱いを見ているので、それまで無事だった数秒にまで遡ってひやひやできる。手放したい気持ちが強くなるほど誰も受け取ってくれない。",
+    "reality_gap": "さっきは指先で器用に回していた人が、大切にしようと決めた瞬間から震え始める。重さが変わったような芝居に金額が表れる。",
+    "medium_reason": "投げ上げた弧の頂点で値段を入れると、行きと帰りで同じ物の意味が変わる。",
+    "intentional_use": "値段に驚かなかった人が、誰の形見かを聞いて初めて座り直す。",
+    "realistic_alternative": "動きを止め「どこを持てばいいですか」と持ち主に確かめる。",
+    "comedy_flip": "「国宝です」。全員が一斉に両手を差し出す。壺は無事に受け止められた。直前まで全員で胴上げしていた館長の方が床に落ちた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "shock-drop-object",
+      "count-the-zeroes"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "fee-posture",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "報酬",
+      "交渉",
+      "姿勢"
+    ],
+    "title": "「金の問題じゃない」と断った人が、金額を聞くとまず椅子に座り直す",
+    "summary": "机に足を乗せて依頼人を追い返しかけた男が、提示された報酬を聞いて足を下ろす。もう一桁増えると上着のボタンを留め、さっきまで「あんた」と呼んでいた人に「先生、お茶は？」。",
+    "pattern": [
+      "交渉の余地を否定する",
+      "値が上がるたび姿勢が戻る",
+      "返事の前に接客が始まる"
+    ],
+    "fiction_function": "引き受けると口に出すより先に、どの額から本気になったかを見せられる。信念を曲げた人物にも依頼人にも、まだ金の話とは言わずに済む余地が残る。",
+    "reality_gap": "待遇を知って考え直すことはあっても、金額の桁と礼儀の段階が一つずつ連動するので、客席から本人の値札が読めてしまう。",
+    "medium_reason": "同じ椅子を横から映し続けると、背もたれから背中が離れていく。",
+    "intentional_use": "金額が上がるほど身を乗り出した人が、最後に「そこまで出せるのに、なぜ私を？」と尋ねる。",
+    "realistic_alternative": "「その条件なら一度持ち帰って考えます」",
+    "comedy_flip": "「金の問題じゃない」。札束を一つ積むたび姿勢がよくなる。依頼人が試しに一つ引く。足が机に戻った。交渉を忘れた依頼人が隣室の子どもを呼ぶ。「ほら、こっちの山に移してごらん」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "veteran-takes-the-bait",
+      "boss-flatters-up-and-barks-down"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "count-the-zeroes",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "大金",
+      "契約",
+      "指先"
+    ],
+    "title": "金額が大きすぎると、一、十、百……と右端から指でゼロを数え、途中でもう一度最初から数える",
+    "summary": "差し出された小切手を受け取り、「これだけ？」と眉をひそめる。指が右へ戻り、口と一緒に桁を上がる。最後の一つに触れたところでもう一度右端へ戻る。今度は隣の人も声を揃える。",
+    "pattern": [
+      "最初の見積もりが外れる",
+      "桁を一つずつ声にする",
+      "数え直してから態度が変わる"
+    ],
+    "fiction_function": "ただ驚くより、どの桁が普段使っているお金の上限なのかが見える。途中から声が裏返れば、額面を伏せたまま見る側も金額を追える。",
+    "reality_gap": "区切りの印があっても一の位から丁寧に数える。何度数えても数字は同じで、受け取る人の顔だけが一周ごとに変わる。",
+    "medium_reason": "指先の移動と声に合わせて紙の左端を少しずつ見せられる。",
+    "intentional_use": "数え終えた人が喜ぶより前に、振込先の欄を確かめ直す。",
+    "realistic_alternative": "「一桁、多く入れてませんか」と相手に紙を戻す。",
+    "comedy_flip": "「一、十、百、千、万……」。賞金の額を右から指でたどる優勝者の手を、司会者がそっと止める。「そこから左は準優勝の方のパネルです」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "suddenly-precious",
+      "money-fan-rich"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "broken-vase-balance",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "失敗",
+      "隠蔽",
+      "骨董品"
+    ],
+    "title": "割った壺をその場で元の形に積み直し、最後は指一本だけ離せなくなる",
+    "summary": "足音が近づき、散った破片を大急ぎで寄せ集める。正面からなら傷一つ見えない壺に戻ったが、裏で最後の一片を押さえている指を抜くと全体が傾き始める。",
+    "pattern": [
+      "証拠を元通りに並べる",
+      "見える側だけ完成する",
+      "押さえる本人が立ち去れない"
+    ],
+    "fiction_function": "割った瞬間で終わる失敗を、持ち主がその場を離れるまで続く我慢比べに変えられる。褒めて手に取りそうになるほど切実に止めたくなる。",
+    "reality_gap": "破片が全部揃い、接着もしないうちに外形を支え合う。元の形を一度知っている人でも到底間に合いそうにない速さで組み上がる。",
+    "medium_reason": "正面と裏を交互に見せるだけで、持ち主の安心と支える人の苦しさを分けられる。",
+    "intentional_use": "持ち主がはじめから気づいて、後ろに立つ人の手ごと記念写真を撮る。",
+    "realistic_alternative": "欠けたところを壁側に向け、言い出す機会をうかがう。",
+    "comedy_flip": "持ち主が隣の壺に寄りかかる。「いやあ、わしも一度やったよ」。奥からずっと無言の執事が顔を出す。「旦那様、私そろそろ交代してもよろしいでしょうか」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "suddenly-precious",
+      "face-and-pan-mould"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "pain-needs-notice",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "痛み",
+      "時間差",
+      "自覚"
+    ],
+    "title": "怪我をしても、傷を見せられるまでは平気で走っている",
+    "summary": "「どこか焦げ臭くないか？」と匂いを追って皆の靴を調べ、最後に自分のお尻から出る煙を見つける。そこから猛烈に熱がり、バケツまで走って腰から飛び込む。傷を指さされた途端に痛くて歩けなくなる人もいる。",
+    "pattern": [
+      "異変は先に起きている",
+      "本人だけが原因を探す",
+      "自分のものとわかった瞬間に痛みが届く"
+    ],
+    "fiction_function": "観客と本人が同じ異変に気づくまでの差を遊べる。心配して教えるべきか、今だけは走り切ってもらうべきか、そばにいる人にも判断が生まれる。",
+    "reality_gap": "夢中で傷に気づかない体験を、確認する瞬間が痛みの開始スイッチになるほど明確に区切っている。",
+    "medium_reason": "視線の先を追い、そこに火があると本人が認める一拍を取れる。",
+    "intentional_use": "本人が気づかないうちに仲間が手当てまで済ませ、痛がり始めるきっかけを奪う。",
+    "realistic_alternative": "腰を下ろしてから、さっきまで無理をしていた足をかばい始める。",
+    "comedy_flip": "「お前、足が！」。全員が口を塞ぐ。「ゴールするまで言うな！」。完走後、青ざめた選手が自分の足を確かめる。「……速いって言おうとしたんだけど」。気づいた途端に記録が公認された。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "fall-only-after-looking-down",
+      "pain-behind-a-confident-smile"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "needle-before-after",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "注射",
+      "強がり",
+      "勘違い"
+    ],
+    "title": "注射を怖がる大男が「まだか」と聞けばもう終わっていて、安心すれば「今のは消毒です」",
+    "summary": "さっきまで怪我をものともしなかった男が、細い針を見て腕を隠す。目を閉じ、周りに励まされ、ようやくひと山越えた顔で目を開ける。本人が思っている進み具合と、実際の手元がまるで合っていない。",
+    "pattern": [
+      "針の前で立場が逆転する",
+      "目を閉じて待つ",
+      "本人と違う段階を告げられる"
+    ],
+    "fiction_function": "同じ準備から安心と絶望の両方に振れる。弱音を吐き慣れていない人が、周りの子どもたちから励まされる側になるのも見せ場。",
+    "reality_gap": "怖さは体格で決まらない。目を閉じる直前まで強さを念入りに見せ、ほんの一言でその姿を崩す段取りに落差がある。",
+    "medium_reason": "手元を隠して顔だけを映せば、観客も本人と同じところで答えを待てる。",
+    "intentional_use": "泣きそうな子を励ましている間だけ、自分の順番を忘れていられる。",
+    "realistic_alternative": "苦手だと先に話し、終わったら知らせてもらう。",
+    "comedy_flip": "「終わりましたよ」。大男が目を開けると周りの隊員が総立ちで拍手している。「俺、そんなに騒いだか？」「いえ、待合室のテレビで、あなたが素手で倒した熊の再現ドラマがちょうど」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tiny-foe",
+      "move-my-legs"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "borrowed-pain",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "痛み",
+      "観客",
+      "同期"
+    ],
+    "title": "一人にしか当たっていないのに、見ていた人たちが一斉に同じ場所を押さえる",
+    "summary": "競技中の不意の一撃が急所に入る。客席の一角まで揃って前かがみになり、選手と同じ場所を押さえている。治療の場面では手当てを受ける本人より、手元を見ている仲間が先に顔を歪める。",
+    "pattern": [
+      "痛そうな瞬間を見せる",
+      "別の場所へ視点が移る",
+      "そちらでも同じ姿勢になる"
+    ],
+    "fiction_function": "本人の傷を大きく描かずに、どう痛かったかを知っていそうな人の数で伝えられる。顔色ひとつ変えない本人の強さも周囲に代わって証明してもらえる。",
+    "reality_gap": "見ているだけで思わず力が入ることに加え、全員が同じ角度、同じ手の位置まで揃う。客席のどこだけが平然としているかにも目がいく。",
+    "medium_reason": "打撃音と客席の息が一続きになれば、間の接触を見せずに済む。",
+    "intentional_use": "観客が一人も反応しなかった映像から、見せかけの一撃だと見抜く。",
+    "realistic_alternative": "横の人が反射的に目をそらし、終わったかどうかだけ聞く。",
+    "comedy_flip": "全員が同じ脇腹を押さえた。ところが最前列の男だけ一瞬早い。実況がリプレイで確認する。二発目も三発目も先に痛がる。セコンドが叫ぶ。「相手の肩はいい！　そいつを見ろ！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "audible-listeners",
+      "punch-hurts-puncher"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "blood-thumb-grin",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "決闘",
+      "口元",
+      "余裕"
+    ],
+    "title": "殴られた男が顎を左右に動かし、親指で口元の血を拭ってから笑う",
+    "summary": "頬に一発まともに入る。すぐには殴り返さず、噛み合わせを確かめるように顎を動かし、口の端を親指でぬぐう。指についた赤を眺め、初めて相手に向かってにやりとする。",
+    "pattern": [
+      "攻撃が届く",
+      "手元で効き目を確かめる",
+      "笑顔で次の一戦を受ける"
+    ],
+    "fiction_function": "一発当てた方は喜んでいいのか迷う。傷ついた事実を隠さず、むしろ面白くなったと受け取る相手なら、命中したことで危険が増す。",
+    "reality_gap": "殴った側まで血を確かめ終えるのを待っている。二人の間に仕切り直せる距離があれば、動きが途切れた長さも受け止めやすい。",
+    "medium_reason": "赤い指先から口角へ寄るだけで優勢な側を入れ替えられる。",
+    "intentional_use": "いつも同じ仕草をする男が、指についた色を見た一度だけ笑い損ねる。",
+    "realistic_alternative": "口を動かして短く返事をし、一度距離を取る。",
+    "comedy_flip": "親指の赤を見てにやりと笑う。相手が静かに皿を持ち上げる。「ケチャップです」。無言で反対側も擦る。「そこ、マスタード」。三つ目の皿を出される前にナプキンを要求する。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "first-to-wound-the-invincible",
+      "both-collapse-out-of-sight"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "suit-over-wounds",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "強者",
+      "服装",
+      "怒り"
+    ],
+    "title": "一撃には埃を払うだけで済ませた強敵が、服のほつれを見つけた途端に本気になる",
+    "summary": "瓦礫から無傷で出てくる。肩の土を払って袖を伸ばすところまでは涼しい顔だった。そこで糸が一本ほどけているのに気づき、声が低くなる。「この服、誰にもらったか知ってるか」",
+    "pattern": [
+      "本人は無傷で現れる",
+      "身だしなみを戻す",
+      "直せない一点で形相が変わる"
+    ],
+    "fiction_function": "攻撃が効かなかったことと、効いてほしくなかったところに当たったことを続けて見せられる。相手を動かすのに必要だったのが威力か愛着かもわかる。",
+    "reality_gap": "髪型や袖の乱れが気になるほど本人は余裕がある。身に着けていた物がどこまで無事かに、かえって攻撃の規模が表れる。",
+    "medium_reason": "広く破壊の跡を見せた直後、糸一本に寄って本人の重大事を映せる。",
+    "intentional_use": "縫い直しを申し出た相手に、戦っている間よりずっと慎重に距離を詰める。",
+    "realistic_alternative": "無意識に傷んだ布を畳み、形見を内ポケットにしまう。",
+    "comedy_flip": "「この服、誰にもらったか知ってるか！」。観客席から魔王の母が叫ぶ。「だから今日は汚れてもいい服で行きなさいって言ったでしょう！」。魔王が急に小声になる。「だって今日、絵に残るって……」。宮廷画家がそっと筆を置く。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "cut-clothes-only",
+      "doesnt-hurt-signals-defeat"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "dodging-eyeline",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "嘘",
+      "目線",
+      "追及"
+    ],
+    "title": "「目を見て言って」と覗き込まれるたび、顔だけが反対側へ逃げていく",
+    "summary": "机を挟んで疑われた人が顔を右へ向ける。右へ回り込まれると今度は左。両側から挟まれると顎が上がり、白状するころには天井に向かって返事をしている。",
+    "pattern": [
+      "視線を外す",
+      "相手が視線の先へ入る",
+      "逃げる方向が尽きる"
+    ],
+    "fiction_function": "追及する人が一歩踏み込むたびに、言い訳の余地まで狭くなる。まだ否定を続けていても次はどこを向くのかで追い詰められ方がわかる。",
+    "reality_gap": "視線だけで嘘かどうかは決まらない。ここでは逃がした先に何度も同じ顔が現れ、互いがわざわざその攻防を続けている。",
+    "medium_reason": "体を正面に残し首だけ動かすと、最後の不自然な角度まで一つの画で追える。",
+    "intentional_use": "いつもそらす人が初めて目をまっすぐ見て言ったのが、相手を守るための嘘だったと明かす。",
+    "realistic_alternative": "手元を片づけながら、途切れ途切れに返事をする。",
+    "comedy_flip": "「こっちを見て言いなさい」。右からも左からも顔が出る。ついに正面を向いた。「昨日の晩はどこにいた？」。目を合わせたまま黙っている。「……いま誰の目を見てます？」「後ろの肖像画の、動いてる方」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "cuts-off-the-right-guess",
+      "synchronized-avoidance"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "lying-flat",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "嘘",
+      "棒読み",
+      "声"
+    ],
+    "title": "嘘をつく一文だけ、急に台本を初めて読んだような棒読みになる",
+    "summary": "「おはよう、昨日の試合見た？　ア、ソウイエバ、キノウハ、ズット家ニ、イマシタ」。言い終えると声の抑揚も一息の長さもいつも通りに戻る。用意してきたところだけが耳に残る。",
+    "pattern": [
+      "普通に話し始める",
+      "特定の一文で発音が変わる",
+      "言い切って元に戻る"
+    ],
+    "fiction_function": "問い詰める前から、どこだけが借りてきた言葉かを周りと一緒に探せる。流暢な人ほど、一瞬の下手な芝居が本人の正直さを見せる。",
+    "reality_gap": "嘘に詰まるのと、句読点まで丁寧に原稿を読む声に変わるのとは印象が違う。誰かに覚えさせられた事情があると後者が生きる。",
+    "medium_reason": "漫画ならその一節だけカタカナや別の書体にして、音が変わる場所を揃えられる。",
+    "intentional_use": "下手に聞こえたのは、自分では口にしたことがない本当のお礼だったと後でわかる。",
+    "realistic_alternative": "一度使った言葉を途中で取り消して、もう少し短く言い直す。",
+    "comedy_flip": "「キノウハ、ヒトリデ、イマシタ」。刑事が顔を上げる。「ずいぶん練習したんだね」「はい、三人で朝まで」。そこだけは実に自然に言えた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "disguise-voice-breaks",
+      "failed-innocent-whistle"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tell-blocked",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "嘘",
+      "癖",
+      "推理"
+    ],
+    "title": "嘘をつく癖を指摘された人が、次からその部分だけ押さえて嘘をつく",
+    "summary": "「お前、嘘つくと右の眉が上がるよな」。次に聞かれた時、返事の前に右手がそっと眉に乗る。聞いた人はもう答えを待たずに頷いている。",
+    "pattern": [
+      "特定の癖を見抜かれる",
+      "癖の出る場所を隠す",
+      "隠したことが次の癖になる"
+    ],
+    "fiction_function": "見抜かれた側も一つ学んでいるのに、見抜く側には前よりわかりやすい。二人だけの合図が育っていく様子を繰り返しで楽しめる。",
+    "reality_gap": "実際の癖は別の気分でも出る。特定の嘘で必ず同じ場所が動くという、この人だけの取り決めを先に共有しておく仕掛け。",
+    "medium_reason": "最初の一度だけ台詞で教えれば、後は手が上がりかけただけで会話に割り込める。",
+    "intentional_use": "事情を察してほしい場面で、わざと手を上げて「大丈夫」と言わせる。",
+    "realistic_alternative": "相手が言い直すのを待ち、以前の話と食い違う箇所を尋ねる。",
+    "comedy_flip": "額を押さえた男が「知らん」。探偵が自信満々で「嘘だ」。額から手をどけると、推理の決め手になっていた眉毛が手の方についていく。隣の双子が「ごめん、今朝からこいつの役やってます」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "dodging-eyeline",
+      "tail-tells-truth"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "blame-circle",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "集団",
+      "責任",
+      "指さし"
+    ],
+    "title": "「誰がやった？」に誰も答えず、全員が同じ一人を指すか、その人から一歩離れる",
+    "summary": "監督が壊れた窓を見て振り向く。全員が前を向いたまま、指先だけが列の真ん中を示している。手を出さない場合も、集団が二つに割れて一人分の空き地ができる。",
+    "pattern": [
+      "全員に問いかける",
+      "声だけは上がらない",
+      "一人へ視線が集まる形ができる"
+    ],
+    "fiction_function": "口では絶対に仲間を売らないと言っておける。指された本人が最後まで隣を指していると、孤立に気づく瞬間も一拍遅らせられる。",
+    "reality_gap": "互いに示し合わせる時間もなく、全員が同じ速さで同じ答えを作る。誰に日頃の信用がないかまで伝わる怖い一致になる。",
+    "medium_reason": "正面から撮れば左右対称の矢印に、真上からなら丸く空いた場所そのものが答えになる。",
+    "intentional_use": "外れた指一本を残し、その人だけが本当の現場を見ていたと知る。",
+    "realistic_alternative": "一人が横を見たのにつられて皆もそちらを見る。",
+    "comedy_flip": "「誰がやった？」。全員が一斉に離れた。真ん中に残った男も一歩ずれる。誰もいない場所を囲んだまま、輪がじわじわ非常口へ動く。「透明になったくらいで逃げられると思うなよ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tailing-group-looks-away",
+      "any-objections"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "mouthful-denial",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "盗み食い",
+      "証拠",
+      "否定"
+    ],
+    "title": "「食べた？」に首を振る人の口が、返事もできないほどいっぱいになっている",
+    "summary": "頬を膨らませて冷蔵庫を閉める。「私の分、知らない？」。両手を振り、唇を結び、口を開けるように言われたところで大きく喉が動く。「何も入ってないよ」と今度は堂々と見せる。",
+    "pattern": [
+      "証拠で口が塞がる",
+      "身振りだけで否定する",
+      "証拠が消えた時に初めて喋れる"
+    ],
+    "fiction_function": "犯行を隠すのに必要な時間と、口頭で弁明できるようになる時間が同じ。いつまで待ってくれるか、飲み込む音を聞き逃してもらえるかが小さな攻防になる。",
+    "reality_gap": "口の周りのクリームまで残ったまま本人だけは証拠を消し切った気でいる。どの顔で言い切るかが見せ場。",
+    "medium_reason": "正面からは口元、横からは大きく上下する喉で隠した過程を見せられる。",
+    "intentional_use": "本当は自分の分を食べただけで、盗んだ側が先に堂々と口を開けている。",
+    "realistic_alternative": "空の器を見て「ごめん、一つ残すんだった？」と尋ねる。",
+    "comedy_flip": "「何も入ってないよ」。大きく口を開ける。奥から「助けてー！」。食べられたはずの小さな王様が手を振っている。「こいつ今、私の誕生日ケーキを城ごと食べたぞ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "spit-take-at-a-correct-guess",
+      "unsaid-detail"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "behind-back-orbit",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "隠し事",
+      "背中",
+      "回転"
+    ],
+    "title": "背中に隠した物を覗こうとする二人が、顔を見合わせたままその場で何周もする",
+    "summary": "「後ろに何持ってるの？」。右から回れば右へ、左へ切り返せば左へ回る。隠した人が前を向き続けるため、二人の目だけが普段の会話よりずっとしっかり合っている。",
+    "pattern": [
+      "背後に物を隠す",
+      "横から回り込む",
+      "正面のまま背景だけが回る"
+    ],
+    "fiction_function": "どちらも平気な顔で別の話を続けられる。受け答えの穏やかさと、足元で起きている必死の守り合いが離れるほどおかしい。",
+    "reality_gap": "もう何かあることは双方とも承知しているのに、現物を見られるまで黙っておけるという了解で何周も続く。",
+    "medium_reason": "正面を固定して浴室の鏡や通行人が近づく背景を使えば、どこで見つかるかを待たせられる。",
+    "intentional_use": "背中の贈り物より先に、回るたびに背後へ逃げる仲間の準備が整う。",
+    "realistic_alternative": "「今は見ないで」と部屋の外へ押し戻す。",
+    "comedy_flip": "二人が何周も回り、鏡の前でようやく止まる。鏡の中の二人だけ、勢い余ってもう半周。背中に隠していた紙には「この鏡、偽物」。四人とも同時に気まずい顔になる。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "failed-innocent-whistle",
+      "dodging-eyeline"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "signal-out-loud",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "嘘",
+      "目配せ",
+      "合図"
+    ],
+    "title": "口裏を合わせてほしくて必死にウインクすると、味方が「目、どうした？」と全員に聞こえる声で心配する",
+    "summary": "「昨日は二人でいたよな？」。片目をぎゅっと閉じ、頷くふりで何度も横を向く。ようやく様子に気づいた仲間が顔を寄せる。「なんか入った？　右？　左？」。",
+    "pattern": [
+      "相手の同意が必要になる",
+      "合図がだんだん大きくなる",
+      "届いたのは目の異常だけ"
+    ],
+    "fiction_function": "味方には気づいてほしいのに正面の人には見られたくない。二人の距離が近いほど、小さく始めた合図をどこまで大きくするかに困る。",
+    "reality_gap": "顔を寄せれば気づく相手ほど、普段やらない動きを体調の変化として拾ってしまう。合図の意味を共有したことがない二人に似合う。",
+    "medium_reason": "相手と観客からだけ見える片目を、もう一人が覗き込んだところで全員に公開できる。",
+    "intentional_use": "誰も嘘に乗らなかったと思ったら、目の確認で口元を隠して続きを相談している。",
+    "realistic_alternative": "「あとでちょっと」と呼び出して事情を話す。",
+    "comedy_flip": "「目どうした？　昨日二人でいた時は何ともなかったのに」。男が勢いよく頷く。「あ、いまので合ってた？」。男のまぶたがまた忙しくなる。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "failed-innocent-whistle",
+      "earpiece-repeats-asides"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "eyes-down-in-unison",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "視線",
+      "集団",
+      "指名"
+    ],
+    "title": "「誰か行ってくれるか」と見回すと、全員が急に手元の作業に熱中する",
+    "summary": "さっきまで身を乗り出して行き先に注文をつけていた連中が、行く人を決める段になって一斉に下を向く。教室なら、先生が当てる相手を探している間だけ、全員の鉛筆が猛烈に動く。",
+    "pattern": [
+      "話し合いは盛り上がる",
+      "担当を募る",
+      "全員の手元に急用ができる"
+    ],
+    "fiction_function": "誰一人行きたくないことに加え、目を合わせたら決まりという暗黙の了解まで伝わる。ここでまっすぐ前を見ている人が一人いれば、決意のほどもわかる。",
+    "reality_gap": "全員が同じ拍子で熱心になるので、かえって何のために忙しくしているかが丸わかりになる。",
+    "medium_reason": "ひと通り顔を見せてから同じ構図で頭のてっぺんを並べると、返事を待つ間が生きる。",
+    "intentional_use": "立候補した一人が何を引き受けたかは、ほかの全員がようやく顔を上げた時の表情で伝える。",
+    "realistic_alternative": "押しつけられる前に別の仕事を自分から引き受ける。",
+    "comedy_flip": "「誰か黒板で解いてみるか」。一斉にノートを取り始める。先生が黙って黒板を全部消す。鉛筆の音は止まらない。後ろから覗くと、全員が同じ先生の似顔絵を描いている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "volunteered-by-everyone-stepping-back",
+      "blame-circle"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "heads-swivel-together",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "集団",
+      "視線",
+      "振り向き"
+    ],
+    "title": "信じ難い話を聞いた一同が、首だけ揃えて「大丈夫」と言った人を見る",
+    "summary": "目の前で橋が落ちる。渡るつもりで並んでいた一同の身体は橋の方を向いたまま、首だけがゆっくりと案内人の方へ回る。失敗がわかりきっていた時には、全員が同じ角度で顔を覆う。",
+    "pattern": [
+      "予想が外れる",
+      "一同が現場を見る",
+      "全員の視線が一人に集まる"
+    ],
+    "fiction_function": "先ほどの発言を繰り返さなくても、誰の何を思い出せばいいのかがわかる。言った本人にも弁解を始めるまでの時間がたっぷりある。",
+    "reality_gap": "驚く人、原因を探す人、すぐに問い詰める人に分かれず、全員が同じ結論に同じ速さでたどり着く。",
+    "medium_reason": "視線の行き着く先に一人分の空間を残しておくと、動かない人が一番目立つ。",
+    "intentional_use": "慌てずゆっくり振り向くほど、これまで何度も同じ目に遭った仲間に見える。",
+    "realistic_alternative": "一人が問い返している間に、別の一人が迂回路を探す。",
+    "comedy_flip": "全員がゆっくり案内人を見る。案内人も同じ速さで後ろを見る。全員がその先を見る。誰もいない。もう一度案内人の位置へ首を戻すと、もういない。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "collective-face-fault",
+      "reaction-wave"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tavern-pause",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "酒場",
+      "沈黙",
+      "登場"
+    ],
+    "title": "酒場に一人入ってくると、客の話し声もピアノもぴたりと止まる",
+    "summary": "扉が開き、奥の卓で笑っていた客も、グラスを拭く店主も、背中を向けて弾いていた奏者も入口を見る。人違いとわかると、中断した笑い声まで続きから始まる。舞踏会では楽団ごと演奏を止める。",
+    "pattern": [
+      "店内の賑わいを聞かせる",
+      "入口に注目が集まる",
+      "安全とわかれば賑わいが戻る"
+    ],
+    "fiction_function": "何者かの顔を見せる前に、その町でどれほど警戒されているかを聞かせられる。主人公と一緒に初めて来た客にも、今の町の空気がわかる。",
+    "reality_gap": "騒がしい店の隅々まで扉が開いたことが伝わり、関係ないとわかる時まで揃っている。",
+    "medium_reason": "静まった店に靴音や扉のきしみだけが響く。入ってきた人の歩く速さがそのまま緊張の長さになる。",
+    "intentional_use": "演奏だけ続いていたのが、先客の合図でようやく止まると、町に来たばかりの奏者だとわかる。",
+    "realistic_alternative": "入口に近い卓から順に声が小さくなり、奥の一組の話だけが聞こえる。",
+    "comedy_flip": "扉が開く。曲も談笑も止まる。入ってきた男が入口で固まる。「あ、すみません、もう一回」。外へ出る。曲が戻る。今度はサビの頭で勢いよく扉を開け、自分で歌い出す。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "milk-in-a-saloon",
+      "wildlife-falls-silent"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "growing-applause",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "拍手",
+      "演説",
+      "群衆"
+    ],
+    "title": "静まり返った客席で一人がゆっくり拍手すると、最後には全員が立っている",
+    "summary": "言いたいことを言い切った人に返事がない。やがて一人が立ち上がって手を叩く。もう一人、二人と離れた席から音が重なり、壇上の人が顔を上げる頃には拍手が会場を包んでいる。最初の一人で終わると、かばってくれたことまでわかってしまう。",
+    "pattern": [
+      "客席が黙る",
+      "一人分の拍手が響く",
+      "次の一人が続くかを待つ"
+    ],
+    "fiction_function": "大勢の賛成を得たことと、まだ誰の賛成もないところで味方になってくれた人が誰かを分けて描ける。",
+    "reality_gap": "賛成していた人が大勢いるのに、最初の数人に限って一人ずつ顔を確かめられる間隔で加わる。",
+    "medium_reason": "一人目の乾いた手の音が歓声に紛れるまで、同じ場所から会場の変化を聞かせられる。",
+    "intentional_use": "最後まで座っている人の顔に戻ると、拍手を一番欲しかった相手がわかる。",
+    "realistic_alternative": "拍手はまばらなまま、終演後に一人ずつ声をかけに来る。",
+    "comedy_flip": "一人が立って拍手する。数秒待って座る。少し離れた席でまた一人が立つ。座る。三人目で壇上の新人が気づく。「母さん、席替えてもわかるよ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "persecuted-one-moment-hailed-as-a-hero-the-next",
+      "reaction-wave"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "slow-clap-from-shadows",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "悪役",
+      "拍手",
+      "登場"
+    ],
+    "title": "悪役は姿を見せる前に、暗がりからゆっくり拍手してくる",
+    "summary": "謎を解き、真相を仲間に話し終える。返事に代わって、誰もいないはずの奥から一つずつ間を空けた拍手が響く。「お見事」。手を叩いていた人物が明かりの下へ歩み出る。",
+    "pattern": [
+      "推理を言い終える",
+      "暗がりで手が鳴る",
+      "答えを知る本人が現れる"
+    ],
+    "fiction_function": "答え合わせと、今の話を聞かれていたという危機が同時にやってくる。相手は自分の秘密を暴かれたのに、まだ出来を採点する側にいる。",
+    "reality_gap": "隠れて聞いていた人が、相手の説明が一番きれいに終わるところまで待って自分の居場所を知らせる。",
+    "medium_reason": "顔を見せるまでに、手の音の間隔だけで余裕も皮肉も聞かせられる。",
+    "intentional_use": "拍手が始まった時、推理を披露した本人だけが驚かずに振り向けば、聞かせるために話したことが伝わる。",
+    "realistic_alternative": "暗がりから歩み出ながら、最後の言葉だけを引き取る。",
+    "comedy_flip": "暗闇から、パン、パン、パン。客席の一人が立ち上がってそれに続く。次々と立ち上がる人々。万雷の拍手の中で探偵が何度も頭を下げる。黒幕が舞台袖で「俺、もう出ていい？」",
+    "notes": "祝福の拍手と違い、手を叩く人は一人のまま。周囲が加わらない間が、誰が主導権を握っているかを際立たせる。",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "villain-explains-everything-when-sure-of-victory",
+      "arrival-ends-it"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "late-to-the-cheer",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "集団",
+      "歓声",
+      "同調"
+    ],
+    "title": "みんなと一緒に大笑いしながら、隣に小声で「何が？」",
+    "summary": "歓声とともに拳が上がる。一人だけきょろきょろしてから拳を突き上げ、みんなと同じ顔で喜び始める。笑い声が続くうちに隣へ顔を寄せ、今何が決まったのかを聞く。",
+    "pattern": [
+      "一同が沸く",
+      "周りを見て同じ顔を作る",
+      "表情はそのまま事情を聞く"
+    ],
+    "fiction_function": "聞き逃した人物を目立たせつつ、途中から居合わせた人にも事情を説明するきっかけができる。",
+    "reality_gap": "話がわかる前に、賛成の度合いだけは周囲で一番大きくなる。",
+    "medium_reason": "全景で一拍遅れた腕を見せ、寄った時に歓声の裏の小声を拾うと同じ時間を二度楽しめる。",
+    "intentional_use": "隣も同じ笑顔で尋ね返せば、どこまで話が通じているのかが怪しくなる。",
+    "realistic_alternative": "周囲が静まるまで拍手を続け、あとで内容を確かめる。",
+    "comedy_flip": "「何が決まったの？」「満場一致でお前が行くって」「誰だよ最初に手挙げたの」「お前。伸びしてた時」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "reaction-wave",
+      "nodding-no-idea"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "missed-last-toss",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "胴上げ",
+      "祝勝",
+      "落下"
+    ],
+    "title": "胴上げは最後の一回だけ、上げた人が全員よそ見をする",
+    "summary": "何度も仲間の手に戻ってきた主役が、ひときわ高く放られる。空中で喜びに浸っている間に別の知らせが入り、受け止めるはずの手が一斉に引っ込む。",
+    "pattern": [
+      "同じ高さを往復する",
+      "最後だけ高く上がる",
+      "降りてくる先が空になる"
+    ],
+    "fiction_function": "喜びの頂点にいる人だけが次の出来事に乗り遅れる。仲間が散った理由次第で、勝利そのものが早合点だったことも伝わる。",
+    "reality_gap": "全員が両手で放り上げた人のことを、着地までのほんの一瞬で揃って忘れる。",
+    "medium_reason": "画面の上へ消えている間に地上の事情を変え、同じ笑顔で戻ってくるところを見せられる。",
+    "intentional_use": "掛け声が途中で消え、本人の声だけが上から続くと、顔が戻る前から着地点が気になる。",
+    "realistic_alternative": "胴上げを終えた直後に判定が覆り、下ろした人の肩に手を置いたまま皆が黙る。",
+    "comedy_flip": "胴上げの途中で「監督が来たぞ！」。全員が監督の胴上げに走る。ひと足先に落ちてきた主将が、監督の真下に一人で両手を広げて待っている。「次、校長来ますから！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "fall-only-after-looking-down",
+      "chair-flip"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "reunion-crush",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "再会",
+      "抱擁",
+      "安堵"
+    ],
+    "title": "無事を喜ぶ仲間が次々に抱きつき、助かった本人がまた「助けて……」",
+    "summary": "生きて戻った一人を、まず一番近くにいた仲間が抱きしめる。後から駆けつけた人も外側からまとめて抱え込み、真ん中からかすかに苦しそうな声がする。",
+    "pattern": [
+      "生還を確かめる",
+      "抱擁の輪が厚くなる",
+      "中心から救難の声がする"
+    ],
+    "fiction_function": "何人に帰りを待たれていたかが、人垣の厚みになる。危機の最中に何度も聞いた助けを求める声が、ようやく安心して聞ける。",
+    "reality_gap": "後から来た人は本人に手が届かなくても、先に抱きついた人ごと力いっぱい抱きしめる。",
+    "medium_reason": "中心の顔が埋もれるにつれて声がくぐもり、輪の外の満面の笑みとの落差が広がる。",
+    "intentional_use": "普段距離を置く人が最後にそっと手を添えるだけでも、輪の一員になったことがわかる。",
+    "realistic_alternative": "抱きつこうとした仲間が包帯を見て手を止め、空いている片手を握る。",
+    "comedy_flip": "「助けて……」。救助隊が人垣をかき分けてようやく本人を引き出す。「よかった、無事だったか！」。救助隊員が次々に抱きつく。外へ押し出された仲間がまた通報する。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "you-can-cry-now",
+      "hands-hover-before-hug"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "lapel-repair",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "正体",
+      "悪漢",
+      "身分"
+    ],
+    "title": "相手の名前を聞いた途端、胸ぐらをつかんでいた手で襟をきれいに直してあげる",
+    "summary": "名乗りを聞いて笑いが止まる。肩に回した腕はそっと下り、握り上げた襟は両手で整え直す。振り上げた拳も、開いて肩の埃を払えば、最初から世話を焼いていたような格好になる。",
+    "pattern": [
+      "馴れ馴れしく触れる",
+      "素性を聞く",
+      "同じ手で身なりを整える"
+    ],
+    "fiction_function": "相手との力関係が逆転した瞬間を、一度も手を離さずに描ける。直すしわが多いほど、直前までどれだけ威張っていたかも残る。",
+    "reality_gap": "手を引けば済むところを、さっき自分がしたことを相手の目の前で丁寧に取り消していく。",
+    "medium_reason": "同じ大きさで手元を見せ続けると、力の向きが変わるところまで追える。",
+    "intentional_use": "名前が観客には初耳でも、服の扱いが変われば土地の有力者だとわかる。",
+    "realistic_alternative": "手を離し、連れの顔を見てから呼び方を改める。",
+    "comedy_flip": "「会長でしたか！」。男が襟を整え、しわを伸ばす。「左右、合ってるかね」「少し右が」。もう一度胸ぐらをつかんで引き上げる。「そこです」。後ろで仕立屋が待ち針を打つ。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "janitor-is-the-chairman",
+      "last-henchman-quietly-leaves"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "bow-for-your-subordinate",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "正体",
+      "お辞儀",
+      "上下関係"
+    ],
+    "title": "相手の正体に気づいた上司が、まだ悪態をついている部下の頭まで押さえてお辞儀させる",
+    "summary": "呼び捨てにしていた名前に突然「様」がつく。上司が深々と頭を下げても、さっきまでの勢いで部下はまだ相手を追い払おうとしている。上司は頭を下げたまま片手でその口を塞ぎ、もう片方で隣の頭を押し下げる。",
+    "pattern": [
+      "上司だけが気づく",
+      "部下は指示どおり威張り続ける",
+      "上司が二人分謝る"
+    ],
+    "fiction_function": "今まで上司に忠実だった部下ほど、事情が変わった瞬間に一番困る存在になる。",
+    "reality_gap": "説明が一言もないまま、隣の人も自分と同じ姿勢にさせることが最優先になる。",
+    "medium_reason": "頭の高さが揃うまでを横から見せれば、事情の伝わる順番がわかる。",
+    "intentional_use": "上司の手が届かない列の端からまだ威勢のいい声が聞こえると、組織の大きさが効く。",
+    "realistic_alternative": "相手を役職で呼び直して、部下にもそれとなく知らせる。",
+    "comedy_flip": "頭を押さえられた新人が隣の頭を押さえる。端まできれいに波が走り、最後に会長まで頭を下げる。新人が隣に小声で聞く。「これ、毎朝やるんですか？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "boss-flatters-up-and-barks-down",
+      "lapel-repair"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "oldest-knows-the-name",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "伝説",
+      "名前",
+      "世代"
+    ],
+    "title": "若者が笑っている間に、一番年寄りの一人だけが震えながらその名を口にする",
+    "summary": "くたびれた旅人に若い連中が勝負を挑む。奥で杯を傾けていた老人だけが、構えや古い紋章を見て立ち上がる。「まさか……」。名前を聞いてもきょとんとする若者に、今度は「知らんのか！」と声を荒らげる。",
+    "pattern": [
+      "若者が軽く扱う",
+      "古参だけが見覚えを示す",
+      "名を知る者が挑戦を止める"
+    ],
+    "fiction_function": "偉業が語り継がれるだけの年月と、目の前の姿からは当時の面影が薄れていることが同時に伝わる。",
+    "reality_gap": "土地の誰もが知ると言われる伝説でも、説明を聞かせたい若者たちには揃って初耳になる。",
+    "medium_reason": "若者の笑い声を残して老人の手元だけを映すと、危険を知る側に観客が一足早く加われる。",
+    "intentional_use": "止めに入った老人自身が名のある達人なら、その慌て方が相手の力量を物語る。",
+    "realistic_alternative": "名前は皆が知っているが、当時の呼び名で声をかけられるのは一人だけにする。",
+    "comedy_flip": "「お前たち、この方を知らんのか！」。老人が震える声で昔の武勇伝を語り始める。旅人が袖を引く。「よせ、正体が……」「大丈夫です、ここから先は全員知ってます」。若者たちが声を揃えて続きを語り出す。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "elder-outshines-young-and-encourages-them",
+      "hou-sukoshi-wa-yaru-you-da-na"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "borrowed-glare",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "威圧",
+      "背後",
+      "勘違い"
+    ],
+    "title": "自分のひと睨みで悪漢が逃げたと思っているが、怖い顔をしていたのは後ろの人",
+    "summary": "震え声で言い返した途端、絡んできた相手が真っ青になって逃げ出す。試しにもう一歩出るとさらに後ずさる。得意になった本人の背後に、黙って凄んでいる大男がいる。",
+    "pattern": [
+      "弱気な人が言い返す",
+      "予想以上に効く",
+      "背後まで見せる"
+    ],
+    "fiction_function": "勇気を出した本人には小さな成功体験を、見ている側には陰で支えた人の気遣いを残せる。",
+    "reality_gap": "逃げた相手の目線が自分の頭上を通っていても、手応えを得た本人だけは振り返らない。",
+    "medium_reason": "正面から顔を重ねて撮り、片方が動いた瞬間にもう一人の目を見せると、同じ視線に二つの意味が生まれる。",
+    "intentional_use": "背後の人が本人の振り向くたびに何食わぬ顔をするなら、手柄を譲る気持ちも伝わる。",
+    "realistic_alternative": "相手がこちらの連れを見て引いたことには気づきつつ、本人には礼を言いそびれる。",
+    "comedy_flip": "男が振り返ると、大男も得意げに拳を鳴らしていた。その後ろで小柄な女性が静かに眼鏡を直す。二人が去ったあと、悪漢が彼女にだけ頭を下げる。「先生、同窓会の件、また連絡します」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "brave-behind-a-strong-ally",
+      "shoulder-warning"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "champion-rises",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "強敵",
+      "観戦",
+      "実力"
+    ],
+    "title": "何試合も座ったままの最強の男が、主人公の一手で初めて立ち上がる",
+    "summary": "観客が沸いても肘をついたままの王者がいる。主人公の何げない動きにだけ、その肘が外れる。周囲が何が起きたか飲み込めずにいる中、立ち上がった本人は楽しそうに笑い、側近の方が青ざめている。",
+    "pattern": [
+      "それまでの無関心を見せる",
+      "一手で姿勢が変わる",
+      "主従で喜びと不安が分かれる"
+    ],
+    "fiction_function": "技の難しさを説明する前に、誰なら価値がわかるかを示せる。挑戦者を待っていた人と、王座を守りたい人の違いも出る。",
+    "reality_gap": "一日中座っていることまで実力の物差しになり、腰を浮かせるだけで試合中の選手より注目される。",
+    "medium_reason": "同じ席を何度か同じ構図で挟んでおくほど、小さな姿勢の変化が効く。",
+    "intentional_use": "立った瞬間を見せず、側近が振り向くと空席になっていてもいい。",
+    "realistic_alternative": "隣の解説者に今の場面をもう一度見せてくれと頼む。",
+    "comedy_flip": "王者が立った。客席がどよめく。主人公がもう一度同じ技を出す。王者が右へ二歩動く。主人公も右へ二歩。王者が左へ。ついに王者が叫ぶ。「お前の後ろの試合を見せろ！」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "hou-sukoshi-wa-yaru-you-da-na",
+      "time-to-get-a-little-serious"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "delayed-damage-check",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "達人",
+      "一撃",
+      "時間差"
+    ],
+    "title": "達人とすれ違った相手が、何をされたのかわからず自分の身体を順番に確かめる",
+    "summary": "ひと振りをかわしたはずが、相手はもう武器を収めている。頬に触れ、指先を見て、ゆっくり視線を下げる。ようやく切れた帯が落ち、自分がいつ攻撃を受けたのかを悟る。",
+    "pattern": [
+      "何事もなく通り過ぎる",
+      "仕掛けた側は戦いを終える",
+      "受けた側が結果を探す"
+    ],
+    "fiction_function": "技を受けた本人でさえ見届けられなかった時間を、結果をたどる手の遅さで際立たせる。",
+    "reality_gap": "攻撃が続くかもしれないのに、相手から目を離してじっくり身体を調べる間がある。",
+    "medium_reason": "動作を省いた一瞬の後に、小物が外れる音や指先の寄りで答えを渡せる。",
+    "intentional_use": "武器だけを正確に壊してあれば、速さとともに手加減まで伝わる。",
+    "realistic_alternative": "体勢を立て直そうとして初めて握っていた物がないと気づく。",
+    "comedy_flip": "頬、胸、腰。異常はない。背後の達人が刀を収める。「もっと上だ」。頭にも何もない。「いや、もう少し右……そこ、そこに一本だけ」。白髪が落ちる。「次、後ろ向いて」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "first-to-wound-the-invincible",
+      "pain-needs-notice"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tail-tells-truth",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "獣人",
+      "尻尾",
+      "本音"
+    ],
+    "title": "「別に嬉しくない」と言う獣人の尻尾だけが全力で喜んでいる",
+    "summary": "そっぽを向いたまま、帰ってきた相手に小言を言う。背中では尻尾が左右に大きく振れている。気づいて両手で押さえても、耳は声のする方へ向き、喉も鳴り始める。落ち込んだ時は耳も尻尾も揃って垂れる。",
+    "pattern": [
+      "顔と言葉は取り繕う",
+      "別の部位が反応する",
+      "そこを隠すと次が動く"
+    ],
+    "fiction_function": "素直になれない本人の面目を保ったまま、歓迎されていることを相手や観客に知らせられる。",
+    "reality_gap": "人の言葉で複雑な嘘までつけるのに、毎日つき合っているはずの尻尾の動きは勘定に入っていない。",
+    "medium_reason": "無表情な顔と忙しい尻尾を同じ画面に収めれば、台詞の途中でも気持ちの変化を追える。",
+    "intentional_use": "言い合いの途中で尻尾だけ止まると、本当に触れてほしくない話題だったことがわかる。",
+    "realistic_alternative": "耳の向きを読まれたくない時は帽子を深くかぶる習慣を持たせる。",
+    "comedy_flip": "「会いたくなんかなかった」。両手で尻尾を押さえ、耳まで帽子にしまってある。隣の部屋からドンドンドン。「隣、誰かいるの？」「兄貴。お前が来るって言ったら、俺の分まで喜んでやるって」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "animal-character-tail-is-weak-point",
+      "emotions-leak-out"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "fetch-reflex",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "獣人",
+      "本能",
+      "反射"
+    ],
+    "title": "犬の姿の強敵が「おすわり！」に一度座ってから怒る",
+    "summary": "人の言葉で堂々と名乗りを上げた相手が、放られた球を目で追い、気づけばくわえて戻っている。命令に抗議する時にはもう腰を下ろしている。猫の姿なら会議中に揺れる飾りから目が離れない。",
+    "pattern": [
+      "威厳を見せる",
+      "動物として反応する",
+      "済ませてから我に返る"
+    ],
+    "fiction_function": "人間と同じように見ていた相手に、急に動物の暮らしが透ける。反応の後まで誇りの高さが残るほど落差が出る。",
+    "reality_gap": "敵の命令を聞く義理も、初対面の相手と遊ぶ理由もないのに、遊びの手順だけは最後までこなしてしまう。",
+    "medium_reason": "球を投げた次のコマで既に戻っていれば、途中を描かずに速さまでわかる。",
+    "intentional_use": "命令した本人まで予想外の成功に驚かせると、二度目が通じるかに関心が移る。",
+    "realistic_alternative": "耳や目だけが動き、一瞬途切れた会話をすぐ自分で戻す。",
+    "comedy_flip": "「おすわり！」。魔獣が座ってしまう。「貴様、よくも……」。勇者がもう一度叫ぶ。「おすわり！」。魔獣は動かない。「立て！」。立つ。「おすわり！」。座る。魔獣が悔しそうに唸る。「途中で一回立たせるの、ずるいぞ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tail-tells-truth",
+      "animal-conversation-implies-humanlike-thought"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "pet-voice-switch",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "魔獣",
+      "威厳",
+      "声色"
+    ],
+    "title": "威厳たっぷりの魔獣も、顎の下を撫でられた瞬間だけ飼い猫になる",
+    "summary": "低い声で人間の非礼をとがめていた巨獣が、顎をかかれると目を細め、喉を鳴らす。撫でる方も、誰も見ていないのを確かめてから普段は聞かせない甘い声になる。",
+    "pattern": [
+      "互いに威厳を保つ",
+      "手が顎に届く",
+      "両方の声が変わる"
+    ],
+    "fiction_function": "誰がその距離まで近づけるかで、肩書きからは見えない長いつき合いを示せる。",
+    "reality_gap": "言葉で対等に交渉していた相手との間に、一瞬で飼い主とペットの作法が戻る。",
+    "medium_reason": "大きな牙が見えたまま目だけが細くなると、さっきまでの恐ろしさと今の気持ちよさが同居する。",
+    "intentional_use": "手を止めた時に頭の方から寄ってくれば、昔の関係が今も続いていると伝わる。",
+    "realistic_alternative": "懐かしい声を聞き、警戒していた相手が頭を低くして自分から距離を詰める。",
+    "comedy_flip": "将軍が周囲を確かめて扉を閉める。「今日も頑張りまちたねえ」。扉の外の兵が笑いをこらえる。「お仕事いっぱいでちたか」。小さく「うん」。鍵穴を覗くと、魔獣の肉球が将軍の顎を撫でている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "villain-gentle-only-to-pets",
+      "instant-angel"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "boss-returns-for-hat",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "上司",
+      "緊張",
+      "集団"
+    ],
+    "title": "怖い上司が出ていくと全員が同時にしぼみ、忘れ物を取りに戻ると一瞬で仕事に戻る",
+    "summary": "扉が閉まり、全員の長いため息とともに背もたれが一斉に倒れる。ところが机には帽子が残っている。扉がもう一度開くと、さっきと同じ姿勢で全員が手を動かしている。",
+    "pattern": [
+      "退出まで背筋を伸ばす",
+      "一斉に力が抜ける",
+      "扉ひとつで元に戻る"
+    ],
+    "fiction_function": "上司が本人の前でだけ目にしている職場と、部下がふだん過ごす職場を数秒で往復できる。",
+    "reality_gap": "廊下の足音が遠ざかるのを待つ人もいなければ、不意の再登場に出遅れる人もいない。",
+    "medium_reason": "同じ構図に椅子のきしみと作業音を交互に入れれば、扉が映らなくても出入りがわかる。",
+    "intentional_use": "机の帽子を先に見せておくと、部下が安心して上司の物真似を始める間も緊張が続く。",
+    "realistic_alternative": "扉の近くの人だけが話題を切り替え、奥の数人は気づかない。",
+    "comedy_flip": "閉まった瞬間に全員がぐったりする。開いて全員が働く。閉まる。開く。廊下で上司が新人に扉を渡す。「午後は君がここを担当してくれ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "boss-flatters-up-and-barks-down",
+      "eyes-down-in-unison"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "swap-first-check",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "入れ替わり",
+      "鏡",
+      "声"
+    ],
+    "title": "身体が入れ替わると、二人が互いを指さして「俺がいる！」「私がいる！」",
+    "summary": "聞き慣れない声が自分の口から出て、喉を押さえて「あー、あー」と試す。胸元や手足を見下ろし、鏡の前で片手を上げる。目の前に元の自分を見つけると、そちらも同じ顔でこちらを指さしている。",
+    "pattern": [
+      "声や身体に違和感を覚える",
+      "自分の動きで確かめる",
+      "向こうの自分もこちらを指す"
+    ],
+    "fiction_function": "同じ異変が二人に起きたことを、どちらの視点から入っても一場面で共有できる。",
+    "reality_gap": "二人とも相手が誰かを尋ねる前に、互いに同じ手順を踏んで同じ結論を叫ぶ。",
+    "medium_reason": "映像では声を身体と中身のどちらに合わせるかで、最初に驚く理由も変わる。",
+    "intentional_use": "片方だけが落ち着いて声を試していれば、入れ替わりに慣れていることを示せる。",
+    "realistic_alternative": "いつもの癖で髪を耳にかけようとして、髪の長さが違うことに気づく。",
+    "comedy_flip": "二人が同時に指さす。「俺がいる！」「私がいる！」。鏡の中の二人がほっとして手を下ろす。「よかった、そっちは二人で済んだんだ」。こちらの二人がまだ指をさしている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "replay-with-true-faces",
+      "human-mirror"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "examine-transparent-hand",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "透明",
+      "消失",
+      "手"
+    ],
+    "title": "透明になったと気づくと、見えない手を何度も裏返してみる",
+    "summary": "見えるはずの手のひらがない。顔の前に持ってきて指を開き、表と裏を交互に見る。消えかけている人は手を明かりにかざし、指の向こうに景色が透けていくのを見つめる。",
+    "pattern": [
+      "手元に目を落とす",
+      "掌を返す",
+      "手の向こう側が見える"
+    ],
+    "fiction_function": "力を手に入れた驚きにも、この場にいられる時間が残り少ないと悟る寂しさにも、同じ仕草を使える。",
+    "reality_gap": "完全に透明なら動きも見えないはずの手が、本人の反応を見せる間だけ輪郭や光の揺れで追える。",
+    "medium_reason": "顔のすぐ前まで手を上げれば、透け具合とそれを見ている表情を一緒に映せる。",
+    "intentional_use": "指の間からしか見えなかった相手の顔が、手を閉じても見えるようになる。",
+    "realistic_alternative": "机に触れて抵抗があるか確かめ、袖口が動くのを目で追う。",
+    "comedy_flip": "手を光にかざす。指の向こうに友人が見える。手を裏返す。友人が肩を落とす。「初めて勝ったのに……」。友人の手はグーのままだ。「ちょっと待って。今の俺のチョキ、見えてた？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "invisible-person-visible-clothes",
+      "invisible-man-bandages"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "ghost-check",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "幽霊",
+      "すり抜け",
+      "自覚"
+    ],
+    "title": "幽霊になった本人は、肩を叩いた手がすり抜けてから皆が囲んでいる自分に気づく",
+    "summary": "呼んでも返事がないので、そばの人の肩に手を置く。勢い余って腕が向こうへ抜ける。今度はゆっくり触れてみて、ようやく皆が覗き込んでいるものを上から見下ろす。そこに自分がいる。",
+    "pattern": [
+      "いつも通り話しかける",
+      "触れられずに試し直す",
+      "人垣の中心に自分を見つける"
+    ],
+    "fiction_function": "周囲には既に起きている別れに、当人だけが少しずつ追いつく。観客も返事がない理由を同じ順に知ることができる。",
+    "reality_gap": "床に立ち普段通り歩いてきたので、肩に触れるまで物に触れられないことがわからない。",
+    "medium_reason": "初めは人垣の外から撮り、手が抜けたところで視点を高くすると、身体を二つ同時に見せられる。",
+    "intentional_use": "一人だけ肩を叩かれた方を振り返らせれば、その人との話が始まる。",
+    "realistic_alternative": "自分を呼び続ける声が、答えている自分とは違う方を向いているのに気づく。",
+    "comedy_flip": "何度肩を叩いても手が抜ける。「こういう時だけ無視して！」。相手が振り返る。「さっきからちゃんと相づち打ってるだろ」。二人で足元を見る。担架が二台ある。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "ghosts-follow-human-ground-and-up",
+      "ghost-triangle"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "former-stride",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "縮小",
+      "歩幅",
+      "声"
+    ],
+    "title": "小さくなった本人は元の歩幅で駆け出し、最初の一段でつまずく",
+    "summary": "朝起きていつものようにベッドから足を下ろすが、床が来ない。飛び降りて助けを呼んでも、本人の側では大声なのに、部屋の入口まで離れると声まで小さくなっている。",
+    "pattern": [
+      "日課を始める",
+      "慣れた距離に届かない",
+      "いつもの部屋を広く見せる"
+    ],
+    "fiction_function": "何センチになったかを説明するよりも、毎日できていたことがどこまで難しくなったかで大きさがわかる。",
+    "reality_gap": "体格が変わっても、手足を出す感覚だけは昨日の大きさのまま残っている。",
+    "medium_reason": "本人の目線と部屋全体を交互に見せるたび、段差の高さも声の聞こえ方も変えられる。",
+    "intentional_use": "最初に越えられなかった段差を終盤では身近な道具で越えれば、小さい暮らしに慣れたことが伝わる。",
+    "realistic_alternative": "いきなり走らず、壁に沿って手足が届く範囲を測る。",
+    "comedy_flip": "机の上で懸命に叫んでも届かない。ようやくスマホのマイクまでたどり着く。「助けて！」。画面に文字が出る。部屋の向こうで家族が顔を上げる。天井のスピーカーから家じゅうに響き渡る。「すみません、よく聞き取れませんでした」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "surprised-shout-letters-reach-space",
+      "little-brother-protest"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "strength-doorknob",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "怪力",
+      "覚醒",
+      "日用品"
+    ],
+    "title": "突然怪力になった人は、まず取れたドアノブを握ったまま固まる",
+    "summary": "いつも通り部屋を出ようとすると、扉は開かずノブだけが手元に残る。穴と手の中を見比べ、試しに持ち上げた重い物は、思いきり力を入れたせいで頭上まで飛んでいく。",
+    "pattern": [
+      "普段の力で触る",
+      "物の方が先に壊れる",
+      "力を試してまた加減を誤る"
+    ],
+    "fiction_function": "力を得た喜びより先に、慣れた日用品が一つも安心して使えなくなった戸惑いがくる。",
+    "reality_gap": "強さを誇るための大仕事よりも、朝一番に触る小さな金具が最初の犠牲に選ばれる。",
+    "medium_reason": "手の中に見慣れた形が丸ごと残るので、音が一度しただけでも何が外れたかわかる。",
+    "intentional_use": "人に手を差し伸べられた時に同じ手を引っ込めれば、冒頭の失敗が後まで効く。",
+    "realistic_alternative": "取っ手がきしんだところで力を抜き、指先だけで動かしてみる。",
+    "comedy_flip": "ノブを握ったまま固まる。廊下から「君もか」。隣の部屋からも「俺もだ」。緊急招集をかけた博士が研究所の廊下で頭を抱える。全員、律儀に部屋の中で修理を待っている。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "crushing-glass-in-anger",
+      "suddenly-precious"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "no-flying-brakes",
+    "category": "reaction",
+    "real_world_status": "highly_fictional",
+    "tags": [
+      "飛行",
+      "初挑戦",
+      "着地"
+    ],
+    "title": "初めて空を飛べた人が、手を振って飛び去った直後に「で、どうやって止まるの？」",
+    "summary": "足がふわりと浮き、向きを変えると風を切って進み始める。地上の仲間に余裕で手を振ったところで、行き先が急に迫る。空中で両足を前に突き出し、かかとで地面を探す。",
+    "pattern": [
+      "浮くことに成功する",
+      "勢いよく進む",
+      "減速だけ教わっていない"
+    ],
+    "fiction_function": "憧れがかなう瞬間をたっぷり楽しませた直後、初心者に戻すことができる。見送った側にももうひと仕事が生まれる。",
+    "reality_gap": "浮く、曲がる、加速するところまでは思い通りなのに、最後の一操作だけが抜け落ちている。",
+    "medium_reason": "同じ場所を笑顔で通り過ぎた人が、次は助けを求めて逆から横切れば、一周分の失敗がわかる。",
+    "intentional_use": "離陸の時に聞き流した注意を、通り過ぎるたび少しずつ聞き直す。",
+    "realistic_alternative": "低く浮いたまま着地を何度も練習し、高度を上げる。",
+    "comedy_flip": "「止まり方を教えてくれー！」。次の町の上空で師匠が追いつく。「両手をこう広げてみろ！」。やってみるが止まらない。「じゃあ、今度は両足を……」「師匠、もしかして」。師匠がすがるような顔で隣を飛んでいる。「うまくいったら教えてくれ」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "genre_specific",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "silhouette-hole-in-wall",
+      "slow-slide-down-wall"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "pain-never-arrives",
+    "category": "reaction",
+    "real_world_status": "rare",
+    "tags": [
+      "身代わり",
+      "危機",
+      "視点"
+    ],
+    "title": "「……あれ？　痛くない」と身体を確かめてから、自分をかばった人の背中に気づく",
+    "summary": "もう避けられないと目を閉じる。衝撃の音はしたのに、身構えたままいくら待っても痛みが来ない。胸や腹を触ってから顔を上げると、すぐ前に見慣れた背中がある。",
+    "pattern": [
+      "目を閉じて覚悟する",
+      "自分が無傷だと確かめる",
+      "誰が受けたかを知る"
+    ],
+    "fiction_function": "助かった喜びを一瞬だけ先に味わわせる。その安堵が大きいほど、状況を理解した時に自分をかばわせてしまったという思いが強くなる。",
+    "reality_gap": "すぐそばに誰かが飛び込んだ気配も、目を開けて正面を見るまでは本人に届かない。",
+    "medium_reason": "音だけを聞かせて受けた人を画面の外に置けば、本人が目を閉じた時間を観客も共有できる。",
+    "intentional_use": "前に立つ人の顔を隠していても、何度も見てきた上着の繕い跡だけで誰かを知らせられる。",
+    "realistic_alternative": "身体を押しのけられて転び、起き上がる途中で相手の異変に気づく。",
+    "comedy_flip": "「あれ、痛くない」。目の前に兄の背中。「兄さん！」。兄も胸を触っている。「あれ、痛くない」。その前に父。さらに祖父。先頭で母が矢をつかんで振り返る。「一人ぐらい横に引っ張れなかったの？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "held-back-from-rushing-to-a-friend",
+      "mucha-shiyagatte"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "reunion-before-embrace",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "再会",
+      "平手打ち",
+      "抱擁"
+    ],
+    "title": "生きて帰った相手に飛びつく勢いで駆け寄り、抱きしめる前にひっぱたく",
+    "summary": "帰らないと思っていた人が立っている。駆け寄って頬を両手で挟み、顔を確かめる。そのまま抱きつきそうな距離で平手が飛ぶ。胸を何度も叩くうちに力が抜け、最後はその胸に顔を埋める。",
+    "pattern": [
+      "生きていると確かめる",
+      "待っていた間の怒りが出る",
+      "叩いていた手で抱きしめる"
+    ],
+    "fiction_function": "再会できた嬉しさと、ずっと心配させられたことへの怒りが、片方も消えずに残っていると伝わる。",
+    "reality_gap": "抱擁を待って相手が腕を広げたところに、ひときわ大きな音が一つ入るよう間が合わせてある。",
+    "medium_reason": "勢いよく走る姿から接触の直前まで何をするかわからず、同じ距離のまま感情が何度も変わる。",
+    "intentional_use": "叩く手が弱くなるにつれ、帰った方の笑みも消えていけば、どれだけ待たせたかが伝わる。",
+    "realistic_alternative": "無事を確認して人前では短く迎え、二人になってから連絡がなかったことを責める。",
+    "comedy_flip": "二人が駆け寄る。お互いに片手を振り上げ、寸前で止める。「そっちも遭難してたの？」「ずっと捜してたんだぞ！」。二人の手が所在なげに宙をさまよい、乾いたハイタッチになる。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "presumed-dead-face-over-shoulder",
+      "hands-hover-before-hug"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tears-under-brim",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "涙",
+      "背中",
+      "帽子"
+    ],
+    "title": "泣き顔を帽子のつばで隠すと、顎の先から大粒の涙が落ちる",
+    "summary": "見送る父親が帽子を深くかぶり直す。目元がすっかり隠れたところで、口元が歪み、顎から雫が落ちる。背を向けて顔を全部隠した人は、代わりに両肩が大きく上下する。",
+    "pattern": [
+      "平気な顔で送り出す",
+      "目元を隠す",
+      "隠しきれない場所に涙が出る"
+    ],
+    "fiction_function": "相手には最後まで頼もしい姿を見せたい。その努力と、こらえきれなかった気持ちの両方を見届けられる。",
+    "reality_gap": "顔を隠すのにちょうどいい深さで帽子が止まり、涙の落ちる顎先だけが明るいところに残る。",
+    "medium_reason": "目の芝居を見せなくても、一滴が落ちるまでの静けさで我慢した長さが出る。",
+    "intentional_use": "去る側には見えない角度から一度だけ映せば、振り返らずに行けた理由にもなる。",
+    "realistic_alternative": "声が上ずりそうになり、最後の挨拶を手を振るだけで済ませる。",
+    "comedy_flip": "父が帽子を深く下げる。娘も同じように帽子を下げる。二人ともしばらく動けない。ようやく父が言う。「お前、ちゃんと乗ったか？」「お父さんこそ、もう帰った？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "classic",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tears-around-the-corner",
+      "just-something-in-my-eye",
+      "emotions-leak-out"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "no-usual-retort",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "別れ",
+      "口癖",
+      "沈黙"
+    ],
+    "title": "亡くなった相棒にいつもの冗談を振り、いつものツッコミが返る間を待ってしまう",
+    "summary": "「寝てる場合じゃないだろ」と肩を揺する。何度言っても目を開けない相手に、二人で何度も繰り返した冗談を言う。いつもなら言い終わる前に返ってきた一言がない。そこで初めて声が崩れる。",
+    "pattern": [
+      "いつもの調子で話す",
+      "返事の入る間を空ける",
+      "沈黙で別れを悟る"
+    ],
+    "fiction_function": "観客も返事を覚えていれば、二人のうち一人がいなくなったことを、待つ側とまったく同じ拍子で感じる。",
+    "reality_gap": "悲しみで話しかけることそのものより、以前の場面と台詞も間も揃え、返事のところだけを空白にする構成に特徴がある。",
+    "medium_reason": "同じ構図に戻す、毎回かぶせていた声を一度だけ抜くなど、繰り返した場面がそのまま別れの準備になる。",
+    "intentional_use": "最初は鬱陶しく思われていた口癖ほど、返ってこない時に聞きたくなる。",
+    "realistic_alternative": "返事を待つ途中で何をしているのかに気づき、最後まで言えずに黙る。",
+    "comedy_flip": "相棒の席に向かって、いつもの冗談を言う。案の定、返事はない。舞台を降りようと一礼した時、客席のあちこちから一斉に同じツッコミが飛ぶ。ずっと二人の間だけの決まり事だと思っていた。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "inherited-catchphrase",
+      "turned-back-by-the-dead"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "tomorrow-appointment",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "訃報",
+      "約束",
+      "否認"
+    ],
+    "title": "訃報を聞いて「でも、明日一緒に出かけるんですよ？」と明日の予定を答える",
+    "summary": "知らせに来た人に冗談だと思って笑い返す。相手がもう一度同じことを言うと、明日の約束や予約した席の話を始める。待ち合わせの時間まで決まっているのだから、何かの間違いだと言いたげに。",
+    "pattern": [
+      "訃報を聞く",
+      "具体的な予定を挙げる",
+      "答えを待つ"
+    ],
+    "fiction_function": "亡くなった人がいるはずだった時間を先に見せる。二人の関係を詳しく知らなくても、明日から何がなくなるのかが想像できる。",
+    "reality_gap": "約束の場面を直前に見せておくことで、ごく普通の予定が、その場の誰にも否定できない一言として戻ってくる。",
+    "medium_reason": "手帳に書き込んだ文字や二枚の切符がそのまま残り、台詞を途中で切っても続きを補える。",
+    "intentional_use": "大きな夢を語らせず、明日返すだけの借り物を一つ置いておく。",
+    "realistic_alternative": "聞いた時には事務的な返事をして、後から予定の取り消しを求められて言葉に詰まる。",
+    "comedy_flip": "「明日、二人で行くって約束したんですよ」。知らせに来た人が鞄から二枚の切符を出す。「ええ。あの人から、もしもの時は私が一緒に行くようにって」。一度も会ったことのない兄弟が、初めて並んで座る。",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "no-usual-retort",
+      "if-you-are-reading-this-letter"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "one-extra-place",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "不在",
+      "日課",
+      "食卓"
+    ],
+    "title": "一人いなくなった食卓に、配膳を終えてから一人分多いと気づく",
+    "summary": "いつもの手順で茶碗を並べ、最後の一つを置くところで手が止まる。帰宅の物音に「おかえり」と言う。面白いことがあると、笑ったまま隣を向く。その先に空いた席が映る。",
+    "pattern": [
+      "日課を続ける",
+      "いつも相手がいた方を向く",
+      "空席を見せる"
+    ],
+    "fiction_function": "別れの場面が過ぎてからも、相手が一日のどこに何度いたのかを描ける。悲しみを話していなかった人にも同じ時間が続いていたとわかる。",
+    "reality_gap": "習慣が残ることに加えて、相手の出番だったところまで以前と同じ手順を見せ、そこで初めて空席を画面に入れる。",
+    "medium_reason": "食器の数や玄関からの距離を前の場面と揃えておくと、何が欠けたかを説明せずに済む。",
+    "intentional_use": "同じ物音に次の回は振り向かない。それだけでその間に過ぎた日々が見える。",
+    "realistic_alternative": "多く作ってしまった分を小分けにしてしまう動作が、いつしか新しい日課になる。",
+    "comedy_flip": "一膳多い。片づけようとした父に娘が「置いといて」。向かいの席でも、娘が一人分多くお茶をいれている。「お母さん、ご飯だけでお茶ないと怒るし」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "tears-around-the-corner",
+      "no-usual-retort"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "old-voice-returns",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "再会",
+      "弱音",
+      "親子"
+    ],
+    "title": "皆を率いてきた人が、迎えに来た親の前でだけ子どもの喋り方に戻る",
+    "summary": "怪我人の手配を済ませ、最後まで皆を励ましていた隊長が、昔の呼び名で呼ばれる。振り返った時の返事からもう声が違う。家まで持ちこたえ、迎えに出た飼い犬の前でだけ弱音を吐くこともある。",
+    "pattern": [
+      "人前の役目を果たす",
+      "昔から知る相手に迎えられる",
+      "言葉が幼くなる"
+    ],
+    "fiction_function": "どれだけ無理をしていたかと、どこなら安心して弱さを見せられるかが、同じ一声でわかる。",
+    "reality_gap": "役目を終える一言と甘える一言を続けて聞かせるため、迎えの声が絶妙なところで入る。",
+    "medium_reason": "一人称や語尾を幼い頃の回想と揃えれば、姿が変わっても当時の二人に戻れる。",
+    "intentional_use": "部下に初めてその声を聞かせ、次からは隊長にも休むよう言える関係にする。",
+    "realistic_alternative": "親と話すうちに少しずつ地元の言葉が増え、最後に一度だけ愚痴をこぼす。",
+    "comedy_flip": "「母ちゃん、もう無理ぃ」。隊長を抱きしめた母が部下に指示を飛ばし、事態をてきぱき収める。そこへ祖母が到着する。母が駆け出す。「おかあちゃあん！」。部下が慌てて家系図を広げる。「あと何人いる？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "elder-outshines-young-and-encourages-them",
+      "you-can-cry-now"
+    ]
+  },
+  {
+    "schema_version": 1,
+    "id": "hands-hover-before-hug",
+    "category": "reaction",
+    "real_world_status": "conditional",
+    "tags": [
+      "抱擁",
+      "和解",
+      "手"
+    ],
+    "title": "抱きしめられた人の両手が、しばらく宙に浮いてから相手の背中に回る",
+    "summary": "一方が思いきって抱きつく。抱きしめられた方の手は、相手の背中の少し手前で開いたまま止まっている。指が一度曲がり、おそるおそる服に触れ、最後にしっかりとつかむ。",
+    "pattern": [
+      "片方から抱きつく",
+      "両手が行き場を失う",
+      "抱きしめ返す"
+    ],
+    "fiction_function": "二人の気持ちが通じたのは、身体が触れた時より少し後だったとわかる。最初に抱きついた人にも見えない返事を、見ている側が先に受け取れる。",
+    "reality_gap": "どちらの顔も見えなくなる姿勢で、返事をする手だけは重ならずによく見えるところへ残る。",
+    "medium_reason": "背中越しの手に寄っている間、顔を見せずに迷いやためらいの長さを決められる。",
+    "intentional_use": "以前は下ろしたままだった手を、同じ構図の二度目で初めて背中へ回す。",
+    "realistic_alternative": "相手が離れようとした時、袖口を少しだけつかんで引き止める。",
+    "comedy_flip": "抱きしめられた彼の手が宙に浮く。背中に回りかけて止まり、また浮く。彼女が振り返る。「お父さん、さっきから後ろでセーフとかアウトとかやるのやめてくれる？」",
+    "notes": "",
+    "exceptions": [],
+    "counterexamples": [],
+    "fiction_frequency": "common",
+    "status": "published",
+    "created_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "related_ids": [
+      "reunion-before-embrace",
+      "you-can-cry-now"
     ]
   }
 ]
